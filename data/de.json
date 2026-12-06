@@ -1,0 +1,1356 @@
+{
+  "country": "Deutschland",
+  "countryCode": "DE",
+  "indicators": [
+    {
+      "id": "gdp-growth",
+      "name": "Reales BIP-Wachstum",
+      "unit": "% ggü. Vorjahr",
+      "series": [
+        {
+          "year": 2015,
+          "value": 1.8
+        },
+        {
+          "year": 2016,
+          "value": 2.3
+        },
+        {
+          "year": 2017,
+          "value": 2.9
+        },
+        {
+          "year": 2018,
+          "value": 1.2
+        },
+        {
+          "year": 2019,
+          "value": 1.1
+        },
+        {
+          "year": 2020,
+          "value": -4.0
+        },
+        {
+          "year": 2021,
+          "value": 4.0
+        },
+        {
+          "year": 2022,
+          "value": 1.9
+        },
+        {
+          "year": 2023,
+          "value": -1.0
+        },
+        {
+          "year": 2024,
+          "value": 0.0
+        },
+        {
+          "year": 2025,
+          "value": 0.2
+        }
+      ],
+      "source": "Destatis (VGR, Ursprungswerte)",
+      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html",
+      "note": "Rechenstand Sommerüberarbeitung 2026 (August 2026). 2023-2025 vorläufig. 2024 wurde von -0,5 % auf 0,0 % revidiert; 2011-2021 um je bis zu 0,1 Prozentpunkte angehoben. Kalenderbereinigt weichen die Werte ab (z. B. 2015 +1,5 %, 2020 -4,4 %, 2025 +0,3 %)."
+    },
+    {
+      "id": "gdp-nominal",
+      "name": "Bruttoinlandsprodukt, nominal",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3094.19
+        },
+        {
+          "year": 2016,
+          "value": 3204.87
+        },
+        {
+          "year": 2017,
+          "value": 3345.86
+        },
+        {
+          "year": 2018,
+          "value": 3450.58
+        },
+        {
+          "year": 2019,
+          "value": 3557.63
+        },
+        {
+          "year": 2020,
+          "value": 3477.67
+        },
+        {
+          "year": 2021,
+          "value": 3713.09
+        },
+        {
+          "year": 2022,
+          "value": 4010.63
+        },
+        {
+          "year": 2023,
+          "value": 4254.93
+        },
+        {
+          "year": 2024,
+          "value": 4386.94
+        },
+        {
+          "year": 2025,
+          "value": 4529.71
+        }
+      ],
+      "source": "Destatis (VGR, Verwendung des BIP, lange Reihe ab 1970)",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html",
+      "note": "In jeweiligen Preisen, Stand 30.09.2026. 2025 vorläufig."
+    },
+    {
+      "id": "gdp-per-capita",
+      "name": "BIP je Einwohner",
+      "unit": "EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 38040
+        },
+        {
+          "year": 2016,
+          "value": 39150
+        },
+        {
+          "year": 2017,
+          "value": 40780
+        },
+        {
+          "year": 2018,
+          "value": 42000
+        },
+        {
+          "year": 2019,
+          "value": 43280
+        },
+        {
+          "year": 2020,
+          "value": 42350
+        },
+        {
+          "year": 2021,
+          "value": 45280
+        },
+        {
+          "year": 2022,
+          "value": 48600
+        },
+        {
+          "year": 2023,
+          "value": 51090
+        },
+        {
+          "year": 2024,
+          "value": 52530
+        },
+        {
+          "year": 2025,
+          "value": 54240
+        }
+      ],
+      "source": "Eurostat (nama_10_pc), Ursprung Destatis VGR",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=de",
+      "note": "In jeweiligen Preisen, Datenstand 02.12.2026. Destatis weist für 2023 51 088 EUR und für 2024 52 528 EUR aus (Rundung/Bevölkerungsbasis). Ab 2022 Bevölkerung auf Basis Zensus 2022. 2023-2025 vorläufig."
+    },
+    {
+      "id": "inflation-hvpi",
+      "name": "Inflation (HVPI, Jahresdurchschnitt)",
+      "unit": "% ggü. Vorjahr",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.7
+        },
+        {
+          "year": 2016,
+          "value": 0.4
+        },
+        {
+          "year": 2017,
+          "value": 1.7
+        },
+        {
+          "year": 2018,
+          "value": 1.9
+        },
+        {
+          "year": 2019,
+          "value": 1.4
+        },
+        {
+          "year": 2020,
+          "value": 0.4
+        },
+        {
+          "year": 2021,
+          "value": 3.2
+        },
+        {
+          "year": 2022,
+          "value": 8.7
+        },
+        {
+          "year": 2023,
+          "value": 6.0
+        },
+        {
+          "year": 2024,
+          "value": 2.5
+        },
+        {
+          "year": 2025,
+          "value": 2.3
+        }
+      ],
+      "source": "Eurostat (prc_hicp_aind), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=de",
+      "note": "Harmonisierter Verbraucherpreisindex (HVPI), alle Güter (CP00), Jahresdurchschnitt. Der nationale VPI weicht leicht ab (2025: +2,2 %; 2024: +2,2 %; 2023: +5,9 %; 2022: +6,9 %; 2021: +3,1 %)."
+    },
+    {
+      "id": "unemployment-rate",
+      "name": "Arbeitslosenquote (Eurostat/ILO)",
+      "unit": "% der Erwerbspersonen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.4
+        },
+        {
+          "year": 2016,
+          "value": 3.9
+        },
+        {
+          "year": 2017,
+          "value": 3.5
+        },
+        {
+          "year": 2018,
+          "value": 3.2
+        },
+        {
+          "year": 2019,
+          "value": 2.9
+        },
+        {
+          "year": 2020,
+          "value": 3.6
+        },
+        {
+          "year": 2021,
+          "value": 3.6
+        },
+        {
+          "year": 2022,
+          "value": 3.1
+        },
+        {
+          "year": 2023,
+          "value": 3.1
+        },
+        {
+          "year": 2024,
+          "value": 3.5
+        },
+        {
+          "year": 2025,
+          "value": 3.8
+        }
+      ],
+      "source": "Eurostat (une_rt_a, Arbeitskräfteerhebung)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=de",
+      "note": "Definition ILO/Eurostat: Erwerbslose 15-74 Jahre in % der Erwerbspersonen, Jahresdurchschnitt, nicht saisonbereinigt. Liegt systematisch unter der BA-Arbeitslosenquote (BA: registrierte Arbeitslose in % aller zivilen Erwerbspersonen, 2025 rund 6 %). Methodischer Bruch 2020 (Corona-Erhebung). 2025 vorläufig."
+    },
+    {
+      "id": "ecb-deposit-facility-rate",
+      "name": "EZB-Einlagensatz (Jahresendstand)",
+      "unit": "% p.a.",
+      "series": [
+        {
+          "year": 2015,
+          "value": -0.30
+        },
+        {
+          "year": 2016,
+          "value": -0.40
+        },
+        {
+          "year": 2017,
+          "value": -0.40
+        },
+        {
+          "year": 2018,
+          "value": -0.40
+        },
+        {
+          "year": 2019,
+          "value": -0.50
+        },
+        {
+          "year": 2020,
+          "value": -0.50
+        },
+        {
+          "year": 2021,
+          "value": -0.50
+        },
+        {
+          "year": 2022,
+          "value": 2.00
+        },
+        {
+          "year": 2023,
+          "value": 4.00
+        },
+        {
+          "year": 2024,
+          "value": 3.00
+        },
+        {
+          "year": 2025,
+          "value": 2.00
+        }
+      ],
+      "source": "Europäische Zentralbank (EZB)",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "note": "Leitzins für die Eurozone, Stand am letzten Sitzungstermin des Jahres. Seit 2024 steuert der Einlagensatz die Geldpolitik. 2026: 2,50 % seit 16.09.2026."
+    },
+    {
+      "id": "ecb-main-refinancing-rate",
+      "name": "EZB-Hauptrefinanzierungssatz (Jahresendstand)",
+      "unit": "% p.a.",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.05
+        },
+        {
+          "year": 2016,
+          "value": 0.00
+        },
+        {
+          "year": 2017,
+          "value": 0.00
+        },
+        {
+          "year": 2018,
+          "value": 0.00
+        },
+        {
+          "year": 2019,
+          "value": 0.00
+        },
+        {
+          "year": 2020,
+          "value": 0.00
+        },
+        {
+          "year": 2021,
+          "value": 0.00
+        },
+        {
+          "year": 2022,
+          "value": 2.50
+        },
+        {
+          "year": 2023,
+          "value": 4.50
+        },
+        {
+          "year": 2024,
+          "value": 3.15
+        },
+        {
+          "year": 2025,
+          "value": 2.15
+        }
+      ],
+      "source": "Europäische Zentralbank (EZB)",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "note": "Hauptrefinanzierungsgeschäfte (Fixed Rate Tenders), Stand am Jahresende. 2026: 2,65 % seit 16.09.2026."
+    },
+    {
+      "id": "bund-10y-yield",
+      "name": "Rendite 10-jährige Bundesanleihe (Jahresendstand)",
+      "unit": "% p.a.",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.64
+        },
+        {
+          "year": 2016,
+          "value": 0.19
+        },
+        {
+          "year": 2017,
+          "value": 0.42
+        },
+        {
+          "year": 2018,
+          "value": 0.23
+        },
+        {
+          "year": 2019,
+          "value": -0.21
+        },
+        {
+          "year": 2020,
+          "value": -0.56
+        },
+        {
+          "year": 2021,
+          "value": -0.21
+        },
+        {
+          "year": 2022,
+          "value": 2.51
+        },
+        {
+          "year": 2023,
+          "value": 2.02
+        },
+        {
+          "year": 2024,
+          "value": 2.39
+        },
+        {
+          "year": 2025,
+          "value": 2.85
+        }
+      ],
+      "source": "Deutsche Bundesbank (BBSSY.D.REN.EUR.A630.000000WT1010.A)",
+      "sourceUrl": "https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/zinssaetze-und-renditen/taegliche-renditen-der-jeweils-juengsten-bundeswertpapiere-772218",
+      "note": "Tagesrendite der jeweils jüngsten 10-jährigen Bundesanleihe; Wert des letzten Handelstags des Jahres (2015: 30.12., 2021: 30.12., 2025: 30.12.). Reihe beginnt 2001; Datenstand 04.12.2026."
+    },
+    {
+      "id": "government-deficit",
+      "name": "Staatsdefizit/-überschuss (Finanzierungssaldo)",
+      "unit": "% des BIP",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.9
+        },
+        {
+          "year": 2016,
+          "value": 1.1
+        },
+        {
+          "year": 2017,
+          "value": 1.3
+        },
+        {
+          "year": 2018,
+          "value": 1.9
+        },
+        {
+          "year": 2019,
+          "value": 1.3
+        },
+        {
+          "year": 2020,
+          "value": -4.3
+        },
+        {
+          "year": 2021,
+          "value": -3.2
+        },
+        {
+          "year": 2022,
+          "value": -1.9
+        },
+        {
+          "year": 2023,
+          "value": -2.2
+        },
+        {
+          "year": 2024,
+          "value": -2.7
+        },
+        {
+          "year": 2025,
+          "value": -2.9
+        }
+      ],
+      "source": "Eurostat (gov_10dd_edpt1), Ursprung Destatis-Notifikation",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=de",
+      "note": "Gesamtstaat (Sektor S13), Maastricht-Definition. Werte 2022-2025 stimmen mit Destatis überein (Rechenstand Notifikation vor 01.10.2026; 2025: -132,1 Mrd. EUR). 2025 vorläufig."
+    },
+    {
+      "id": "government-debt",
+      "name": "Schuldenstandsquote des Staates",
+      "unit": "% des BIP",
+      "series": [
+        {
+          "year": 2015,
+          "value": 71.0
+        },
+        {
+          "year": 2016,
+          "value": 68.1
+        },
+        {
+          "year": 2017,
+          "value": 63.7
+        },
+        {
+          "year": 2018,
+          "value": 60.5
+        },
+        {
+          "year": 2019,
+          "value": 58.3
+        },
+        {
+          "year": 2020,
+          "value": 67.5
+        },
+        {
+          "year": 2021,
+          "value": 67.4
+        },
+        {
+          "year": 2022,
+          "value": 64.1
+        },
+        {
+          "year": 2023,
+          "value": 61.8
+        },
+        {
+          "year": 2024,
+          "value": 61.4
+        },
+        {
+          "year": 2025,
+          "value": 62.8
+        }
+      ],
+      "source": "Eurostat (gov_10dd_edpt1), Ursprung Destatis/Bundesbank",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=de",
+      "note": "Konsolidierte Bruttoschulden des Gesamtstaats zum Nominalwert am Jahresende. 2022-2025 wie Destatis (2025: 2 846,0 Mrd. EUR). 2025 vorläufig."
+    },
+    {
+      "id": "gva-share-agriculture",
+      "name": "Bruttowertschöpfung Land-/Forstwirtschaft, Fischerei",
+      "unit": "% der Bruttowertschöpfung",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.8
+        },
+        {
+          "year": 2016,
+          "value": 0.8
+        },
+        {
+          "year": 2017,
+          "value": 1.0
+        },
+        {
+          "year": 2018,
+          "value": 0.8
+        },
+        {
+          "year": 2019,
+          "value": 0.9
+        },
+        {
+          "year": 2020,
+          "value": 0.8
+        },
+        {
+          "year": 2021,
+          "value": 0.8
+        },
+        {
+          "year": 2022,
+          "value": 1.1
+        },
+        {
+          "year": 2023,
+          "value": 1.0
+        },
+        {
+          "year": 2024,
+          "value": 1.0
+        },
+        {
+          "year": 2025,
+          "value": 0.9
+        }
+      ],
+      "source": "Eurostat (nama_10_a10), Ursprung Destatis VGR",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10/default/table?lang=de",
+      "note": "Anteil an der Bruttowertschöpfung zu Herstellungspreisen in jeweiligen Preisen (nicht am BIP). Eigene Berechnung aus Absolutwerten. 2025 vorläufig."
+    },
+    {
+      "id": "gva-share-industry",
+      "name": "Bruttowertschöpfung Industrie inkl. Bau",
+      "unit": "% der Bruttowertschöpfung",
+      "series": [
+        {
+          "year": 2015,
+          "value": 28.9
+        },
+        {
+          "year": 2016,
+          "value": 29.2
+        },
+        {
+          "year": 2017,
+          "value": 29.0
+        },
+        {
+          "year": 2018,
+          "value": 28.8
+        },
+        {
+          "year": 2019,
+          "value": 28.4
+        },
+        {
+          "year": 2020,
+          "value": 27.9
+        },
+        {
+          "year": 2021,
+          "value": 27.9
+        },
+        {
+          "year": 2022,
+          "value": 27.8
+        },
+        {
+          "year": 2023,
+          "value": 29.1
+        },
+        {
+          "year": 2024,
+          "value": 28.5
+        },
+        {
+          "year": 2025,
+          "value": 27.9
+        }
+      ],
+      "source": "Eurostat (nama_10_a10), Ursprung Destatis VGR",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10/default/table?lang=de",
+      "note": "Produzierendes Gewerbe ohne Baugewerbe (B-E) plus Baugewerbe (F), in % der gesamten Bruttowertschöpfung, jeweilige Preise. Eigene Berechnung. 2023 sprungartig wegen Energiepreisen (Mineralölverarbeitung). 2025 vorläufig."
+    },
+    {
+      "id": "gva-share-services",
+      "name": "Bruttowertschöpfung Dienstleistungen",
+      "unit": "% der Bruttowertschöpfung",
+      "series": [
+        {
+          "year": 2015,
+          "value": 70.3
+        },
+        {
+          "year": 2016,
+          "value": 70.0
+        },
+        {
+          "year": 2017,
+          "value": 70.1
+        },
+        {
+          "year": 2018,
+          "value": 70.4
+        },
+        {
+          "year": 2019,
+          "value": 70.7
+        },
+        {
+          "year": 2020,
+          "value": 71.3
+        },
+        {
+          "year": 2021,
+          "value": 71.3
+        },
+        {
+          "year": 2022,
+          "value": 71.1
+        },
+        {
+          "year": 2023,
+          "value": 69.9
+        },
+        {
+          "year": 2024,
+          "value": 70.6
+        },
+        {
+          "year": 2025,
+          "value": 71.2
+        }
+      ],
+      "source": "Eurostat (nama_10_a10), Ursprung Destatis VGR",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10/default/table?lang=de",
+      "note": "Restgröße: gesamte Bruttowertschöpfung minus Landwirtschaft minus Industrie/Bau. Eigene Berechnung. 2025 vorläufig."
+    },
+    {
+      "id": "employment-share-agriculture",
+      "name": "Erwerbstätige Land-/Forstwirtschaft, Fischerei",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 1.3
+        },
+        {
+          "year": 2016,
+          "value": 1.2
+        },
+        {
+          "year": 2017,
+          "value": 1.2
+        },
+        {
+          "year": 2018,
+          "value": 1.2
+        },
+        {
+          "year": 2019,
+          "value": 1.1
+        },
+        {
+          "year": 2020,
+          "value": 1.1
+        },
+        {
+          "year": 2021,
+          "value": 1.2
+        },
+        {
+          "year": 2022,
+          "value": 1.2
+        },
+        {
+          "year": 2023,
+          "value": 1.1
+        },
+        {
+          "year": 2024,
+          "value": 1.0
+        },
+        {
+          "year": 2025,
+          "value": 1.0
+        }
+      ],
+      "source": "Eurostat (lfsa_egan2, Arbeitskräfteerhebung)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_egan2/default/table?lang=de",
+      "note": "Erwerbstätige 15-64 Jahre nach NACE, Anteil an allen Erwerbstätigen; eigene Berechnung. Basis 2025: 40,6 Mio. Erwerbstätige. 2020/2021 Bruch durch Corona-Erhebung. 2025 vorläufig."
+    },
+    {
+      "id": "employment-share-industry",
+      "name": "Erwerbstätige Industrie inkl. Bau",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 27.9
+        },
+        {
+          "year": 2016,
+          "value": 27.6
+        },
+        {
+          "year": 2017,
+          "value": 27.7
+        },
+        {
+          "year": 2018,
+          "value": 27.6
+        },
+        {
+          "year": 2019,
+          "value": 27.5
+        },
+        {
+          "year": 2020,
+          "value": 27.6
+        },
+        {
+          "year": 2021,
+          "value": 27.7
+        },
+        {
+          "year": 2022,
+          "value": 27.2
+        },
+        {
+          "year": 2023,
+          "value": 26.9
+        },
+        {
+          "year": 2024,
+          "value": 26.7
+        },
+        {
+          "year": 2025,
+          "value": 26.4
+        }
+      ],
+      "source": "Eurostat (lfsa_egan2, Arbeitskräfteerhebung)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_egan2/default/table?lang=de",
+      "note": "NACE B-E plus F, Anteil an allen Erwerbstätigen 15-64; eigene Berechnung. 2025 vorläufig."
+    },
+    {
+      "id": "employment-share-services",
+      "name": "Erwerbstätige Dienstleistungen",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 70.8
+        },
+        {
+          "year": 2016,
+          "value": 71.1
+        },
+        {
+          "year": 2017,
+          "value": 71.1
+        },
+        {
+          "year": 2018,
+          "value": 71.2
+        },
+        {
+          "year": 2019,
+          "value": 71.4
+        },
+        {
+          "year": 2020,
+          "value": 71.3
+        },
+        {
+          "year": 2021,
+          "value": 71.1
+        },
+        {
+          "year": 2022,
+          "value": 71.6
+        },
+        {
+          "year": 2023,
+          "value": 72.0
+        },
+        {
+          "year": 2024,
+          "value": 72.2
+        },
+        {
+          "year": 2025,
+          "value": 72.6
+        }
+      ],
+      "source": "Eurostat (lfsa_egan2, Arbeitskräfteerhebung)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_egan2/default/table?lang=de",
+      "note": "Restgröße (NACE G-U), Anteil an allen Erwerbstätigen 15-64; eigene Berechnung. 2025 vorläufig."
+    },
+    {
+      "id": "automotive-employment",
+      "name": "Beschäftigte Herstellung von Kraftwagen und Kraftwagenteilen (WZ 29)",
+      "unit": "Personen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 850817
+        },
+        {
+          "year": 2016,
+          "value": 853858
+        },
+        {
+          "year": 2017,
+          "value": 866365
+        },
+        {
+          "year": 2018,
+          "value": 919002
+        },
+        {
+          "year": 2019,
+          "value": 916159
+        },
+        {
+          "year": 2020,
+          "value": 883314
+        },
+        {
+          "year": 2021,
+          "value": 872448
+        },
+        {
+          "year": 2022,
+          "value": 878850
+        },
+        {
+          "year": 2023,
+          "value": 875396
+        },
+        {
+          "year": 2024,
+          "value": 866678
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (sbs_na_ind_r2 bis 2020, sbs_ovw_act ab 2021), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table?lang=de",
+      "note": "Beschäftigte im Verarbeitenden Gewerbe, WZ 2008 Abteilung 29. 2015-2020 Indikator V16110 der alten SBS-Reihe, 2021-2024 EMP_NR der neuen Reihe (Definitionswechsel, Werte anschlußfähig). 2025 noch nicht veröffentlicht."
+    },
+    {
+      "id": "machinery-employment",
+      "name": "Beschäftigte Maschinenbau (WZ 28)",
+      "unit": "Personen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 1111086
+        },
+        {
+          "year": 2016,
+          "value": 1118193
+        },
+        {
+          "year": 2017,
+          "value": 1139409
+        },
+        {
+          "year": 2018,
+          "value": 1277646
+        },
+        {
+          "year": 2019,
+          "value": 1318208
+        },
+        {
+          "year": 2020,
+          "value": 1244299
+        },
+        {
+          "year": 2021,
+          "value": 1250636
+        },
+        {
+          "year": 2022,
+          "value": 1276900
+        },
+        {
+          "year": 2023,
+          "value": 1277601
+        },
+        {
+          "year": 2024,
+          "value": 1294966
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (sbs_na_ind_r2 bis 2020, sbs_ovw_act ab 2021), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table?lang=de",
+      "note": "WZ 28. Sprung 2018 durch SBS-Revision/Neuzuordnung. 2025 noch nicht veröffentlicht."
+    },
+    {
+      "id": "chemicals-employment",
+      "name": "Beschäftigte Herstellung von chemischen Erzeugnissen (WZ 20)",
+      "unit": "Personen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 332193
+        },
+        {
+          "year": 2016,
+          "value": 339833
+        },
+        {
+          "year": 2017,
+          "value": 362177
+        },
+        {
+          "year": 2018,
+          "value": 377068
+        },
+        {
+          "year": 2019,
+          "value": 390611
+        },
+        {
+          "year": 2020,
+          "value": 380751
+        },
+        {
+          "year": 2021,
+          "value": 391607
+        },
+        {
+          "year": 2022,
+          "value": 403333
+        },
+        {
+          "year": 2023,
+          "value": 396140
+        },
+        {
+          "year": 2024,
+          "value": 390840
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (sbs_na_ind_r2 bis 2020, sbs_ovw_act ab 2021), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table?lang=de",
+      "note": "WZ 20 (ohne Pharma, siehe eigene Kennzahl). 2025 noch nicht veröffentlicht."
+    },
+    {
+      "id": "pharma-employment",
+      "name": "Beschäftigte Herstellung von pharmazeutischen Erzeugnissen (WZ 21)",
+      "unit": "Personen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 128545
+        },
+        {
+          "year": 2016,
+          "value": 130902
+        },
+        {
+          "year": 2017,
+          "value": 121415
+        },
+        {
+          "year": 2018,
+          "value": 157773
+        },
+        {
+          "year": 2019,
+          "value": 174116
+        },
+        {
+          "year": 2020,
+          "value": 173594
+        },
+        {
+          "year": 2021,
+          "value": 164100
+        },
+        {
+          "year": 2022,
+          "value": 166872
+        },
+        {
+          "year": 2023,
+          "value": 169200
+        },
+        {
+          "year": 2024,
+          "value": 168553
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (sbs_na_ind_r2 bis 2020, sbs_ovw_act ab 2021), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table?lang=de",
+      "note": "WZ 21. Sprung 2018 durch SBS-Revision. 2025 noch nicht veröffentlicht."
+    },
+    {
+      "id": "exports-goods-services",
+      "name": "Exporte (Waren und Dienstleistungen)",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 1315.20
+        },
+        {
+          "year": 2016,
+          "value": 1331.03
+        },
+        {
+          "year": 2017,
+          "value": 1407.56
+        },
+        {
+          "year": 2018,
+          "value": 1460.41
+        },
+        {
+          "year": 2019,
+          "value": 1499.00
+        },
+        {
+          "year": 2020,
+          "value": 1351.41
+        },
+        {
+          "year": 2021,
+          "value": 1567.34
+        },
+        {
+          "year": 2022,
+          "value": 1822.96
+        },
+        {
+          "year": 2023,
+          "value": 1826.63
+        },
+        {
+          "year": 2024,
+          "value": 1812.29
+        },
+        {
+          "year": 2025,
+          "value": 1815.98
+        }
+      ],
+      "source": "Destatis (VGR, Verwendung des BIP)",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html",
+      "note": "In jeweiligen Preisen, VGR-Abgrenzung (inkl. Dienstleistungen). Warenausfuhren nach Außenhandelsstatistik 2025: 1 569,6 Mrd. EUR. Wichtigste Exportziele 2025 (Waren, vorläufig): USA 147,1; Frankreich 117,4; Niederlande 112,5; China 81,3 Mrd. EUR. Wichtigster Handelspartner insgesamt: China (251,8 Mrd. EUR Umsatz), dann USA (240,5), Niederlande (209,1)."
+    },
+    {
+      "id": "export-quote",
+      "name": "Exportquote",
+      "unit": "% des BIP",
+      "series": [
+        {
+          "year": 2015,
+          "value": 42.5
+        },
+        {
+          "year": 2016,
+          "value": 41.5
+        },
+        {
+          "year": 2017,
+          "value": 42.1
+        },
+        {
+          "year": 2018,
+          "value": 42.3
+        },
+        {
+          "year": 2019,
+          "value": 42.1
+        },
+        {
+          "year": 2020,
+          "value": 38.9
+        },
+        {
+          "year": 2021,
+          "value": 42.2
+        },
+        {
+          "year": 2022,
+          "value": 45.5
+        },
+        {
+          "year": 2023,
+          "value": 42.9
+        },
+        {
+          "year": 2024,
+          "value": 41.3
+        },
+        {
+          "year": 2025,
+          "value": 40.1
+        }
+      ],
+      "source": "Destatis, eigene Berechnung",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html",
+      "note": "Exporte (Waren und Dienstleistungen) in % des nominalen BIP, berechnet aus den Destatis-Werten derselben Tabelle."
+    },
+    {
+      "id": "renewables-share-electricity",
+      "name": "Erneuerbare Energien am Bruttostromverbrauch",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 30.9
+        },
+        {
+          "year": 2016,
+          "value": 32.3
+        },
+        {
+          "year": 2017,
+          "value": 34.6
+        },
+        {
+          "year": 2018,
+          "value": 37.6
+        },
+        {
+          "year": 2019,
+          "value": 40.6
+        },
+        {
+          "year": 2020,
+          "value": 44.2
+        },
+        {
+          "year": 2021,
+          "value": 44.0
+        },
+        {
+          "year": 2022,
+          "value": 48.0
+        },
+        {
+          "year": 2023,
+          "value": 51.9
+        },
+        {
+          "year": 2024,
+          "value": 54.1
+        },
+        {
+          "year": 2025,
+          "value": 57.9
+        }
+      ],
+      "source": "Eurostat (nrg_ind_ren), Ursprung Destatis/AGEE-Stat",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=de",
+      "note": "Anteil erneuerbarer Energien am Bruttostromverbrauch (nrg_bal REN_ELC). 2025 vorläufig."
+    },
+    {
+      "id": "coal-electricity",
+      "name": "Bruttostromerzeugung aus Kohle",
+      "unit": "TWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 272.2
+        },
+        {
+          "year": 2016,
+          "value": 261.7
+        },
+        {
+          "year": 2017,
+          "value": 241.3
+        },
+        {
+          "year": 2018,
+          "value": 228.2
+        },
+        {
+          "year": 2019,
+          "value": 171.4
+        },
+        {
+          "year": 2020,
+          "value": 134.6
+        },
+        {
+          "year": 2021,
+          "value": 164.7
+        },
+        {
+          "year": 2022,
+          "value": 179.9
+        },
+        {
+          "year": 2023,
+          "value": 124.8
+        },
+        {
+          "year": 2024,
+          "value": 106.3
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (nrg_bal_c), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table?lang=de",
+      "note": "Bruttostromerzeugung (GEP) aus festen fossilen Energieträgern (Stein- und Braunkohle), von GWh in TWh umgerechnet. Anteil an der Bruttostromerzeugung: 2015 42,0 %, 2024 20,7 %. 2025 noch nicht veröffentlicht."
+    },
+    {
+      "id": "energy-import-dependency",
+      "name": "Energieimportabhängigkeit",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 62.1
+        },
+        {
+          "year": 2016,
+          "value": 63.8
+        },
+        {
+          "year": 2017,
+          "value": 64.0
+        },
+        {
+          "year": 2018,
+          "value": 63.5
+        },
+        {
+          "year": 2019,
+          "value": 67.1
+        },
+        {
+          "year": 2020,
+          "value": 63.7
+        },
+        {
+          "year": 2021,
+          "value": 63.4
+        },
+        {
+          "year": 2022,
+          "value": 68.7
+        },
+        {
+          "year": 2023,
+          "value": 66.8
+        },
+        {
+          "year": 2024,
+          "value": 66.8
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (nrg_ind_id)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table?lang=de",
+      "note": "Anteil der Nettoimporte am Bruttoinlandsverbrauch aller Energieträger (siec TOTAL). 2025 noch nicht veröffentlicht."
+    }
+  ]
+}

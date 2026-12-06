@@ -1,0 +1,118 @@
+# Quellen und Definitionen — Wirtschaftsdaten Deutschland 2015–2025
+
+Abrufdatum für alle Angaben: **6. Dezember 2026**. Alle Werte wurden per Webabruf bei der genannten Primärquelle abgerufen (Destatis, Eurostat, EZB, Deutsche Bundesbank). OECD.Stat, IWF und BMF waren nicht nötig. 2025 ist, soweit nicht anders vermerkt, vorläufig.
+
+Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein Jahr noch nicht veröffentlicht ist, steht in `de.json` `null`.
+
+---
+
+## 1. Reales BIP-Wachstum (`gdp-growth`)
+**Definition:** Veränderung des preisbereinigten (verketteten) Bruttoinlandsprodukts gegenüber dem Vorjahr in %, Ursprungswerte (nicht kalenderbereinigt).
+**Quelle:** Destatis, VGR; Tabelle „Neu-Alt-Vergleich“ und Jahreswerte in der Pressemitteilung Nr. 269 vom 30.07.2026.
+**URL:** https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_269_811.html
+**Besonderheiten:** Rechenstand Sommerüberarbeitung 2026 (Veröffentlichung 25.08.2026). Die Jahre 2011–2021 wurden außerplanmäßig überarbeitet und liegen je bis zu 0,1 Prozentpunkte höher; 2024 wurde von −0,5 % auf 0,0 % revidiert (neue Unternehmensstrukturstatistiken). Kalenderbereinigte Werte weichen ab (2015 +1,5 %, 2017 +3,2 %, 2020 −4,4 %, 2025 +0,3 %). Eurostat `nama_10_gdp` liefert dieselben Werte.
+
+## 2. Nominales BIP (`gdp-nominal`)
+**Definition:** Bruttoinlandsprodukt zu Marktpreisen in jeweiligen Preisen, Mrd. EUR.
+**Quelle:** Destatis, VGR, „Verwendung des Bruttoinlandsprodukts – lange Reihen ab 1970“.
+**URL:** https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html
+**Besonderheiten:** Stand 30.09.2026. Deckt sich mit der Sommerüberarbeitung 2026 (2022: 4 010,63; 2023: 4 254,93; 2024: 4 386,94; 2025: 4 529,71 Mrd. EUR).
+
+## 3. BIP je Einwohner (`gdp-per-capita`)
+**Definition:** Nominales BIP je Einwohner, EUR.
+**Quelle:** Eurostat `nama_10_pc` (Ursprung Destatis VGR).
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=de
+**Besonderheiten:** Datenstand 02.12.2026. Destatis weist für 2023 51 088 EUR, für 2024 52 528 EUR und für 2025 54 240 EUR aus; die kleinen Abweichungen sind Rundung bzw. Bevölkerungsabgrenzung. Ab 2022 Bevölkerungsbasis Zensus 2022. 2023–2025 vorläufig.
+
+## 4. Inflation (`inflation-hvpi`)
+**Definition:** Harmonisierter Verbraucherpreisindex (HVPI), alle Güter (CO00), Veränderung des Jahresdurchschnitts gegenüber dem Vorjahr in %.
+**Quelle:** Eurostat `prc_hicp_aind`, Einheit `RCH_A_AVG` (Ursprung Destatis).
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=de
+**Besonderheiten:** HVPI statt nationalem VPI gewählt, weil damit eine konsistente Reihe 2015–2025 aus einer Quelle vorliegt. Der nationale VPI weicht leicht ab (Destatis: 2021 +3,1 %; 2022 +6,9 %; 2023 +5,9 %; 2024 +2,2 %; 2025 +2,2 %). VPI-Basiswechsel 2015→2020 (Februar 2023); HVPI 2025 vorläufig.
+
+## 5. Arbeitslosenquote (`unemployment-rate`)
+**Definition:** Erwerbslosenquote nach ILO/Eurostat: Erwerbslose im Alter 15–74 Jahre in % der Erwerbspersonen, Jahresdurchschnitt, nicht saisonbereinigt.
+**Quelle:** Eurostat `une_rt_a` (Arbeitskräfteerhebung).
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=de
+**Besonderheiten:** **Nicht** die BA-Arbeitslosenquote (registrierte Arbeitslose in % aller zivilen Erwerbspersonen, 2025 rund 6 %). Die Eurostat-Quote liegt systematisch niedriger. Methodischer Bruch 2020 (Corona-Erhebung, Status „b“). Datenstand 06.11.2026; 2025 vorläufig.
+
+## 6./7. EZB-Leitzinsen (`ecb-deposit-facility-rate`, `ecb-main-refinancing-rate`)
+**Definition:** Einlagensatz bzw. Hauptrefinanzierungssatz (Fixed Rate Tenders) der EZB, Stand am Jahresende (letzter Beschluss des Jahres).
+**Quelle:** Europäische Zentralbank, „Key ECB interest rates“.
+**URL:** https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+**Besonderheiten:** Jahresendstand, keine Jahresdurchschnitte. 2015: Einlage −0,30 %, HRF +0,05 %; 2016–2018: −0,40 %/0,00 %; 2019–2021: −0,50 %/0,00 %; 2022: 2,00 %/2,50 %; 2023: 4,00 %/4,50 %; 2024: 3,00 %/3,15 %; 2025: 2,00 %/2,15 %. Seit 2024 ist der Einlagensatz der maßgebliche Steuerungssatz. Fortschreibung 2026: 2,50 %/2,65 % seit 16.09.2026.
+
+## 8. Rendite 10-jährige Bundesanleihe (`bund-10y-yield`)
+**Definition:** Tagesrendite der jeweils jüngsten 10-jährigen Bundesanleihe, Wert des letzten Handelstags des Jahres.
+**Quelle:** Deutsche Bundesbank, Zeitreihe `BBSSY.D.REN.EUR.A630.000000WT1010.A` („Tägliche Renditen der jeweils jüngsten Bundeswertpapiere“).
+**URL:** https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/zinssaetze-und-renditen/taegliche-renditen-der-jeweils-juengsten-bundeswertpapiere-772218
+**Besonderheiten:** Jahresendstände, keine Jahresmittel. Reihe beginnt 2001; Datenstand 04.12.2026. Wegen negativer Renditen 2019–2021 sind Vorzeichen zu beachten. Ab 2026 ist die aktuelle Anleihe eine andere ISIN (Reihenfolge der „jeweils jüngsten“ Anleihe).
+
+## 9. Staatsdefizit (`government-deficit`)
+**Definition:** Finanzierungssaldo des Gesamtstaats (Sektor S13) in % des nominalen BIP, Maastricht-Definition.
+**Quelle:** Eurostat `gov_10dd_edpt1` (Ursprung Destatis-Notifikation); Gegenprüfung Destatis „Daten zur EU-Haushaltsüberwachung“.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=de — https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/eu-stabilitaetspakt-defizit-deutschland.html
+**Besonderheiten:** Werte 2022–2025 stimmen exakt mit Destatis überein (2025: −132,1 Mrd. EUR). Rechenstand der Notifikation: vor 01.10.2026. Überschüsse 2015–2019, Defizite ab 2020; 2025 vorläufig.
+
+## 10. Schuldenstandsquote (`government-debt`)
+**Definition:** Konsolidierte Bruttoschulden des Gesamtstaats zum Nominalwert am Jahresende in % des BIP.
+**Quelle:** Eurostat `gov_10dd_edpt1`; Gegenprüfung Destatis (Schuldenstandquelle: Deutsche Bundesbank).
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=de
+**Besonderheiten:** 2022–2025 identisch mit Destatis (2025: 2 846,0 Mrd. EUR = 62,8 %). Kein Bruch in der Definition, aber Niveauverschiebungen durch Corona (2020) und Revisionen.
+
+## 11.–13. Wertschöpfungsanteile (`gva-share-*`)
+**Definition:** Anteil der Bruttowertschöpfung (BWS) zu Herstellungspreisen in jeweiligen Preisen an der gesamten BWS, in %. Landwirtschaft = NACE A; Industrie inkl. Bau = NACE B–E plus F; Dienstleistungen = Rest (NACE G–U).
+**Quelle:** Eurostat `nama_10_a10` (Ursprung Destatis VGR); Anteile eigene Berechnung aus den Absolutwerten.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10/default/table?lang=de
+**Besonderheiten:** Die Anteile beziehen sich auf die **Bruttowertschöpfung, nicht auf das BIP** (das BIP enthält zusätzlich Gütersteuern minus Subventionen). Deshalb weichen sie von BIP-Anteilen ab. 2023 sprungartiger Industrieanteil durch Energiepreiseffekte (Mineralölverarbeitung). 2025 vorläufig.
+
+## 14.–16. Beschäftigung nach Sektoren (`employment-share-*`)
+**Definition:** Erwerbstätige 15–64 Jahre nach NACE-Abschnitten, Anteil an allen Erwerbstätigen, in %. Landwirtschaft = A; Industrie inkl. Bau = B–E plus F; Dienstleistungen = Rest.
+**Quelle:** Eurostat `lfsa_egan2` (Arbeitskräfteerhebung); Anteile eigene Berechnung.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/lfsa_egan2/default/table?lang=de
+**Besonderheiten:** Basis 2025: 40,6 Mio. Erwerbstätige (15–64). Die LFS-Abgrenzung weicht von der VGR-Erwerbstätigenzahl (45,9 Mio. Inlandskonzept, alle Altersgruppen) ab. Brüche 2020/2021 durch die Corona-Erhebung. 2025 vorläufig.
+
+## 17.–20. Teilsektoren Automobil, Maschinenbau, Chemie, Pharma
+**Definition:** Beschäftigte (Personen) im Verarbeitenden Gewerbe nach WZ 2008: Kraftwagen und Kraftwagenteile (29), Maschinenbau (28), chemische Erzeugnisse (20), pharmazeutische Erzeugnisse (21).
+**Quelle:** Eurostat Strukturstatistik: `sbs_na_ind_r2` (Indikator V16110, 2015–2020) und `sbs_ovw_act` (Indikator EMP_NR, 2021–2024); Ursprung Destatis.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table?lang=de — https://ec.europa.eu/eurostat/databrowser/view/sbs_na_ind_r2/default/table?lang=de
+**Besonderheiten:** Zwei Quellreihen (Definitionswechsel 2021, Werte anschlußfähig, Übergang 2020→2021 plausibel). Sprünge 2018 in Maschinenbau und Pharma gehen auf die SBS-Revision/Neuzuordnung von Unternehmen zurück, nicht auf reale Beschäftigungssprünge. **2025 ist noch nicht veröffentlicht** (SBS-Lag ca. 18 Monate). Umsatzreihen wurden verworfen, weil die alten und neuen SBS-Reihen unterschiedliche Umsatzkonzepte (Umsatz vs. Produktionswert) verwenden.
+
+## 21. Exporte (`exports-goods-services`)
+**Definition:** Ausfuhr von Waren und Dienstleistungen in jeweiligen Preisen, Mrd. EUR (VGR-Abgrenzung).
+**Quelle:** Destatis, VGR, „Verwendung des BIP“.
+**URL:** https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html
+**Besonderheiten:** Enthält Dienstleistungen; die Außenhandelsstatistik weist nur Waren aus (2025: 1 569,6 Mrd. EUR, vorläufig). **Wichtigste Exportziele 2025 (Waren, vorläufig):** USA 147,1 Mrd. EUR, Frankreich 117,4, Niederlande 112,5, China 81,3. **Wichtigster Handelspartner insgesamt 2025** (Exporte plus Importe): China 251,8 Mrd. EUR, USA 240,5, Niederlande 209,1. Quelle: Destatis-Pressemitteilung Nr. 056 vom 12.02.2026, https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_056_51.html.
+
+## 22. Exportquote (`export-quote`)
+**Definition:** Exporte (Waren und Dienstleistungen) in % des nominalen BIP.
+**Quelle:** Destatis, eigene Berechnung aus den Werten der Tabelle „Verwendung des BIP“.
+**URL:** https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html
+**Besonderheiten:** Rechnerische Größe, keine amtlich veröffentlichte Quote. 2022 historischer Höchstwert (45,5 %) durch Energiepreisschub.
+
+## 23. Erneuerbare am Stromverbrauch (`renewables-share-electricity`)
+**Definition:** Anteil erneuerbarer Energien am Bruttostromverbrauch in %.
+**Quelle:** Eurostat `nrg_ind_ren`, `nrg_bal = REN_ELC` (Ursprung Destatis/AGEE-Stat).
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=de
+**Besonderheiten:** Nicht zu verwechseln mit dem Anteil am Bruttoendenergieverbrauch (2025: 23,9 %). 2025 vorläufig.
+
+## 24. Kohleverstromung (`coal-electricity`)
+**Definition:** Bruttostromerzeugung aus festen fossilen Energieträgern (Stein- und Braunkohle) in TWh (aus GWh umgerechnet).
+**Quelle:** Eurostat `nrg_bal_c`, `nrg_bal = GEP`, `siec = C0000X0350-0370` (Ursprung Destatis).
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table?lang=de
+**Besonderheiten:** Anteil an der Bruttostromerzeugung fiel von 42,0 % (2015) auf 20,7 % (2024); Gesamterzeugung 2015: 648,3 TWh, 2024: 514,0 TWh. Kohleausstieg politisch auf 2038 angelegt, durch Markt und CO2-Preis deutlich schneller. **2025 noch nicht veröffentlicht.**
+
+## 25. Energieimportabhängigkeit (`energy-import-dependency`)
+**Definition:** Nettoimporte in % des Bruttoinlandsverbrauchs, alle Energieträger.
+**Quelle:** Eurostat `nrg_ind_id`, `siec = TOTAL` (Ursprung Destatis).
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table?lang=de
+**Besonderheiten:** Sprung 2022 (68,7 %) durch Gaskrise/Bezugswechsel. **2025 noch nicht veröffentlicht.**
+
+---
+
+## Nicht verwendet bzw. nicht verifizierbar
+- **Nationaler VPI 2015–2020:** Für den VPI liegt keine frei abrufbare HTML-Jahresreihe 2015–2020 vor (GENESIS nur interaktiv); deshalb durchgängig HVPI.
+- **BA-Arbeitslosenquote:** Nicht als eigene Reihe abgerufen; die BA-Statistikseite war zum Abrufzeitpunkt nicht erreichbar (404). Ersatz: Eurostat/ILO-Quote (siehe 5).
+- **Umsatzreihen der Teilsektoren:** Keine konsistente 10-Jahres-Reihe aus einer Quelle; stattdessen Beschäftigung (siehe 17–20).
+- **2025er Werte für Kohle, Energieimportabhängigkeit und SBS-Beschäftigung:** noch nicht veröffentlicht, in `de.json` als `null` markiert.
+- **Schuldenstand in Mrd. EUR:** Nur für 2022–2025 aus Destatis vorhanden; die Quote ist vollständig.

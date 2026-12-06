@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>Wirtschaft im Vergleich: Deutschland &amp; Schweiz — 10 Jahre in Zahlen</title>
+  <meta name="description" content="Kennzahlen 2015–2025 für Deutschland und die Schweiz: Wachstum, Inflation, Arbeitsmarkt, Geldpolitik, Staatshaushalt, Sektoren und Außenhandel.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f7f8fa'/%3E%3Crect x='7' y='15' width='7' height='10' fill='%231f3a6e'/%3E%3Crect x='18' y='8' width='7' height='17' fill='%23b4232a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
+          integrity="sha384-vsrfeLOOY6KuIYKDlmVH5UiBmgIdB1oEf7p01YgWHuqmOHfZr374+odEv96n9tNC"
+          crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Wirtschaft im Vergleich</p>
+      <h1>Deutschland &amp; Schweiz <span>10 Jahre in Zahlen</span></h1>
+      <p class="lede">Kennzahlen 2015–2025 aus offiziellen Primärquellen.</p>
+      <div id="cards" class="country-cards" aria-label="Kernwerte 2025"></div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div id="load-error" class="load-error" role="alert" hidden>
+      <strong>Die Daten konnten nicht geladen werden.</strong>
+      <span id="load-error-text"></span>
+    </div>
+    <noscript>
+      <div class="load-error">
+        <strong>Diese Seite lädt die Daten per JavaScript.</strong>
+        Bitte JavaScript aktivieren, um die Kennzahlen und Charts zu sehen.
+      </div>
+    </noscript>
+
+    <section aria-labelledby="h-wachstum">
+      <h2 id="h-wachstum">Wirtschaftswachstum</h2>
+      <p class="explain">Reales BIP, Veränderung zum Vorjahr. Deutschland kommt seit 2023 nicht vom Fleck, die Schweiz wächst moderat weiter.</p>
+      <div class="chart-card">
+        <div class="chart-box">
+          <canvas id="chart-growth" role="img" aria-label="Liniendiagramm: reales BIP-Wachstum in Deutschland und der Schweiz 2015 bis 2025"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-inflation">
+      <h2 id="h-inflation">Inflation</h2>
+      <p class="explain">Verbraucherpreise, Jahresdurchschnitt. Deutschland nutzt den HVPI, die Schweiz den Landesindex der Konsumentenpreise.</p>
+      <div class="chart-card">
+        <div class="chart-box">
+          <canvas id="chart-inflation" role="img" aria-label="Liniendiagramm: Inflationsrate in Deutschland und der Schweiz 2015 bis 2025"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-arbeit">
+      <h2 id="h-arbeit">Arbeitslosigkeit</h2>
+      <p class="explain">Anteil der Arbeitslosen an den Erwerbspersonen. Die beiden Länder messen unterschiedlich.</p>
+      <div class="chart-card">
+        <div class="chart-box">
+          <canvas id="chart-unemployment" role="img" aria-label="Liniendiagramm: Arbeitslosenquote in Deutschland und der Schweiz 2015 bis 2025"></canvas>
+        </div>
+        <p class="footnote">Deutschland: ILO/Eurostat, Arbeitslose 15–74 Jahre in % der Erwerbspersonen; die BA-Quote (registrierte Arbeitslose) liegt rund zwei Prozentpunkte höher. Schweiz: registrierte Arbeitslose bei den RAV in % der Erwerbspersonen. Die Quoten sind deshalb nur eingeschränkt vergleichbar.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-geld">
+      <h2 id="h-geld">Geldpolitik</h2>
+      <p class="explain">Leitzinsen am Jahresende und Renditen zehnjähriger Staatsanleihen. Beide Notenbanken senkten nach dem Zinsgipfel 2023.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Leitzinsen</h3>
+          <div class="chart-box">
+            <canvas id="chart-policy-rates" role="img" aria-label="Liniendiagramm: EZB-Einlagensatz und SNB-Leitzins 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Renditen 10-jähriger Staatsanleihen</h3>
+          <div class="chart-box">
+            <canvas id="chart-yields" role="img" aria-label="Liniendiagramm: Renditen zehnjähriger Bundesanleihen und Eidgenossen 2015 bis 2025"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Jahresendstände. EZB: Einlagensatz; SNB: Leitzins, 2015–2018 Mitte des Zielbands für den Dreimonats-Libor. Renditen: letzter Handelstag des Jahres; der Schweizer Wert 2025 ist provisorisch (31.07.2025).</p>
+    </section>
+
+    <section aria-labelledby="h-haushalt">
+      <h2 id="h-haushalt">Staatshaushalt</h2>
+      <p class="explain">Schulden und Finanzierungssaldo des Staates in Prozent des BIP. Die Schweizer Schuldenquote liegt deutlich tiefer — sie misst aber nur den Bund, nicht den Gesamtstaat.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Schuldenquote</h3>
+          <div class="chart-box">
+            <canvas id="chart-debt" role="img" aria-label="Liniendiagramm: Schuldenquote in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Defizit / Überschuss</h3>
+          <div class="chart-box">
+            <canvas id="chart-deficit" role="img" aria-label="Balkendiagramm: Finanzierungssaldo in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Deutschland: Bruttoschulden des Gesamtstaats (Maastricht-Definition); Defizit negativ, Überschuss positiv. Schweiz: Nettoschulden des Bundes; der Gesamtstaat lag 2025 bei 24,2 %. 2023 stieg die Bundesquote durch das neue Rechnungsmodell (FHG-Revision) von 10,1 % auf 16,9 %.</p>
+    </section>
+
+    <section aria-labelledby="h-sektoren">
+      <h2 id="h-sektoren">Sektoren</h2>
+      <p class="explain">Anteil der Sektoren an der Bruttowertschöpfung. Für die Schweiz liegen die Werte nur bis 2024 vor.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Deutschland</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-sectors-de" role="img" aria-label="Gestapeltes Balkendiagramm: Wertschöpfungsanteile von Landwirtschaft, Industrie und Dienstleistungen in Deutschland 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Schweiz</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-sectors-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Wertschöpfungsanteile von Landwirtschaft, Industrie und Dienstleistungen in der Schweiz 2015 bis 2024"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Anteile an der Bruttowertschöpfung, nicht am BIP. Die Schweizer Tabelle endet 2024; deshalb bleibt der Balken für 2025 leer.</p>
+    </section>
+
+    <section aria-labelledby="h-handel">
+      <h2 id="h-handel">Außenhandel</h2>
+      <p class="explain">Exporte in Landeswährung und Exportquote. Die Schweizer Reihe enthält Gold, was 2025 stark verzerrt.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Exportvolumen</h3>
+          <div class="chart-box">
+            <canvas id="chart-exports" role="img" aria-label="Balkendiagramm: Exportvolumen Deutschlands in Euro und der Schweiz in Franken 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Exportquote</h3>
+          <div class="chart-box">
+            <canvas id="chart-export-quote" role="img" aria-label="Liniendiagramm: Exportquote in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Deutschland: Waren und Dienstleistungen (VGR) in Euro. Schweiz: Warenausfuhren in Franken, inklusive Gold; 2025 trieben Goldlieferungen in die USA den Wert auf 461 Mrd. CHF. Exportquote: Ausfuhren in % des nominalen BIP.</p>
+    </section>
+
+    <section class="reading" aria-labelledby="h-lesen">
+      <h2 id="h-lesen">Wie die Zahlen zu lesen sind</h2>
+      <ul>
+        <li><strong>Schweizer VGR-Revision 2025:</strong> Das BFS hat die Volkswirtschaftliche Gesamtrechnung total revidiert. Alle BIP-Werte folgen der neuen Reihe; ältere Publikationen weichen ab.</li>
+        <li><strong>Schuldenbruch Bund 2023:</strong> Das neue Rechnungsmodell (FHG-Revision) hebt die ausgewiesenen Nettoschulden des Bundes von 10,1 % auf 16,9 % des BIP.</li>
+        <li><strong>Beschäftigungsbruch 2019:</strong> Die Schweizer Erwerbstätigenstatistik wechselte die Erhebungsgrundlage; die Landwirtschaft fiel von 152&nbsp;000 auf 133&nbsp;000 Erwerbstätige.</li>
+        <li><strong>Zwei Inflationsmaße:</strong> Deutschland nutzt den HVPI (2025: 2,3 %), der nationale VPI liegt bei 2,2 %. Die Schweiz nutzt den LIK.</li>
+        <li><strong>2025 ist vorläufig:</strong> Viele Werte sind erste Schätzungen und können revidiert werden. Für die Schweizer Sektoren fehlen 2025 noch die Daten.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="quellen">
+    <div class="wrap">
+      <h2>Quellen</h2>
+      <p class="footer-lede">Alle Werte wurden am 6. Dezember 2026 bei den genannten Primärquellen abgerufen. Die vollständigen Definitionen und Hinweise stehen in den Quelldateien.</p>
+
+      <details class="source" data-src="data/de-quellen.md">
+        <summary>Deutschland: Quellen und Definitionen</summary>
+        <div class="source-body"><p class="loading">Wird geladen …</p></div>
+      </details>
+
+      <details class="source" data-src="data/ch-quellen.md">
+        <summary>Schweiz: Quellen und Definitionen</summary>
+        <div class="source-body"><p class="loading">Wird geladen …</p></div>
+      </details>
+
+      <p class="footer-meta">Stand: Dezember 2026 · <a href="data/de-quellen.md">Rohdatei Deutschland</a> · <a href="data/ch-quellen.md">Rohdatei Schweiz</a></p>
+    </div>
+  </footer>
+</body>
+</html>

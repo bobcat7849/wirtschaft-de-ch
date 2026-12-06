@@ -1,0 +1,1356 @@
+{
+  "country": "Schweiz",
+  "countryCode": "CH",
+  "indicators": [
+    {
+      "id": "gdp-growth",
+      "name": "Reales BIP-Wachstum",
+      "unit": "% ggü. Vorjahr",
+      "series": [
+        {
+          "year": 2015,
+          "value": 1.5
+        },
+        {
+          "year": 2016,
+          "value": 1.9
+        },
+        {
+          "year": 2017,
+          "value": 1.4
+        },
+        {
+          "year": 2018,
+          "value": 3.3
+        },
+        {
+          "year": 2019,
+          "value": 1.1
+        },
+        {
+          "year": 2020,
+          "value": -2.3
+        },
+        {
+          "year": 2021,
+          "value": 6.2
+        },
+        {
+          "year": 2022,
+          "value": 3.5
+        },
+        {
+          "year": 2023,
+          "value": 1
+        },
+        {
+          "year": 2024,
+          "value": 1.5
+        },
+        {
+          "year": 2025,
+          "value": 1.6
+        }
+      ],
+      "source": "BFS – Volkswirtschaftliche Gesamtrechnung (VGR)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.01.08",
+      "note": "Zu Preisen des Vorjahres (kettengewichtet). Reihe nach der VGR-Totalrevision 2025 (Publikation 25.08.2026); 2025 = erste Schätzung."
+    },
+    {
+      "id": "gdp-nominal",
+      "name": "Bruttoinlandprodukt, nominal",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 679.6
+        },
+        {
+          "year": 2016,
+          "value": 688.4
+        },
+        {
+          "year": 2017,
+          "value": 695.8
+        },
+        {
+          "year": 2018,
+          "value": 724.4
+        },
+        {
+          "year": 2019,
+          "value": 731.8
+        },
+        {
+          "year": 2020,
+          "value": 709.9
+        },
+        {
+          "year": 2021,
+          "value": 768.3
+        },
+        {
+          "year": 2022,
+          "value": 819.7
+        },
+        {
+          "year": 2023,
+          "value": 837.2
+        },
+        {
+          "year": 2024,
+          "value": 860.9
+        },
+        {
+          "year": 2025,
+          "value": 881.6
+        }
+      ],
+      "source": "BFS – VGR",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.01.08",
+      "note": "Zu laufenden Preisen. 2025 = erste Schätzung."
+    },
+    {
+      "id": "gdp-per-capita",
+      "name": "BIP pro Kopf",
+      "unit": "CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 82058
+        },
+        {
+          "year": 2016,
+          "value": 82214
+        },
+        {
+          "year": 2017,
+          "value": 82330
+        },
+        {
+          "year": 2018,
+          "value": 85078
+        },
+        {
+          "year": 2019,
+          "value": 85338
+        },
+        {
+          "year": 2020,
+          "value": 82177
+        },
+        {
+          "year": 2021,
+          "value": 88262
+        },
+        {
+          "year": 2022,
+          "value": 93059
+        },
+        {
+          "year": 2023,
+          "value": 93783
+        },
+        {
+          "year": 2024,
+          "value": 95483
+        },
+        {
+          "year": 2025,
+          "value": 96923
+        }
+      ],
+      "source": "BFS – VGR / Wachstums- und Produktivitätsstatistik",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/36814403",
+      "note": "Zu laufenden Preisen. 2024 und 2025 provisorisch."
+    },
+    {
+      "id": "inflation",
+      "name": "Teuerung (Landesindex der Konsumentenpreise)",
+      "unit": "% p.a.",
+      "series": [
+        {
+          "year": 2015,
+          "value": -1.1
+        },
+        {
+          "year": 2016,
+          "value": -0.4
+        },
+        {
+          "year": 2017,
+          "value": 0.5
+        },
+        {
+          "year": 2018,
+          "value": 0.9
+        },
+        {
+          "year": 2019,
+          "value": 0.4
+        },
+        {
+          "year": 2020,
+          "value": -0.7
+        },
+        {
+          "year": 2021,
+          "value": 0.6
+        },
+        {
+          "year": 2022,
+          "value": 2.8
+        },
+        {
+          "year": 2023,
+          "value": 2.1
+        },
+        {
+          "year": 2024,
+          "value": 1.1
+        },
+        {
+          "year": 2025,
+          "value": 0.2
+        }
+      ],
+      "source": "BFS – Landesindex der Konsumentenpreise (LIK)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/37071049",
+      "note": "Jahresteuerung = Veränderung des Jahresmittelwerts des LIK Totalindex (Basis Dez. 2025 = 100)."
+    },
+    {
+      "id": "unemployment-rate",
+      "name": "Arbeitslosenquote (SECO)",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.2
+        },
+        {
+          "year": 2016,
+          "value": 3.3
+        },
+        {
+          "year": 2017,
+          "value": 3.1
+        },
+        {
+          "year": 2018,
+          "value": 2.5
+        },
+        {
+          "year": 2019,
+          "value": 2.3
+        },
+        {
+          "year": 2020,
+          "value": 3.2
+        },
+        {
+          "year": 2021,
+          "value": 3
+        },
+        {
+          "year": 2022,
+          "value": 2.2
+        },
+        {
+          "year": 2023,
+          "value": 2
+        },
+        {
+          "year": 2024,
+          "value": 2.4
+        },
+        {
+          "year": 2025,
+          "value": 2.8
+        }
+      ],
+      "source": "SECO – Arbeitsmarktstatistik (amstat.ch)",
+      "sourceUrl": "https://www.seco.admin.ch/dam/de/sd-web/0zOP2k0fJrJj/2025-12_Die_Lage_auf_dem_Arbeitsmarkt_DE.pdf",
+      "note": "Registrierte Arbeitslose bei den RAV im Verhältnis zu den Erwerbspersonen (Jahresdurchschnitt). Nenner wird alle drei Jahre an die Strukturerhebung angepasst; jüngste Anpassung senkte die Werte 2023–2025 um rund 0,06 Prozentpunkte."
+    },
+    {
+      "id": "snb-policy-rate",
+      "name": "SNB-Leitzins (Jahresendstand)",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": -0.75
+        },
+        {
+          "year": 2016,
+          "value": -0.75
+        },
+        {
+          "year": 2017,
+          "value": -0.75
+        },
+        {
+          "year": 2018,
+          "value": -0.75
+        },
+        {
+          "year": 2019,
+          "value": -0.75
+        },
+        {
+          "year": 2020,
+          "value": -0.75
+        },
+        {
+          "year": 2021,
+          "value": -0.75
+        },
+        {
+          "year": 2022,
+          "value": 1
+        },
+        {
+          "year": 2023,
+          "value": 1.75
+        },
+        {
+          "year": 2024,
+          "value": 0.5
+        },
+        {
+          "year": 2025,
+          "value": 0
+        }
+      ],
+      "source": "Schweizerische Nationalbank (SNB), Datenportal, Tabelle snboffzisa",
+      "sourceUrl": "https://data.snb.ch/api/cube/snboffzisa/data/csv/de",
+      "note": "2015–2018: Mitte des Zielbands für den Dreimonats-Libor (-1,25 bis -0,25 %); ab 2019 SNB-Leitzins. 2022 Wechsel auf positives Niveau."
+    },
+    {
+      "id": "confed-10y-yield",
+      "name": "Rendite zehnjährige Eidgenossen (Jahresendstand)",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": -0.039
+        },
+        {
+          "year": 2016,
+          "value": -0.135
+        },
+        {
+          "year": 2017,
+          "value": -0.095
+        },
+        {
+          "year": 2018,
+          "value": -0.154
+        },
+        {
+          "year": 2019,
+          "value": -0.456
+        },
+        {
+          "year": 2020,
+          "value": -0.525
+        },
+        {
+          "year": 2021,
+          "value": -0.127
+        },
+        {
+          "year": 2022,
+          "value": 1.565
+        },
+        {
+          "year": 2023,
+          "value": 0.656
+        },
+        {
+          "year": 2024,
+          "value": 0.317
+        },
+        {
+          "year": 2025,
+          "value": 0.378
+        }
+      ],
+      "source": "SNB, Datenportal, Tabelle rendoblid (Kassazinssätze Eidgenössische Obligationen)",
+      "sourceUrl": "https://data.snb.ch/api/cube/rendoblid/data/csv/de",
+      "note": "Letzter Handelstag des Jahres. 2025 provisorisch: letzter verfügbarer Wert vom 31.07.2025 (0,378 %), kein Jahresendstand verfügbar."
+    },
+    {
+      "id": "fiscal-balance-general-government",
+      "name": "Finanzierungssaldo Gesamtstaat",
+      "unit": "% BIP",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.5
+        },
+        {
+          "year": 2016,
+          "value": 0.3
+        },
+        {
+          "year": 2017,
+          "value": 0.9
+        },
+        {
+          "year": 2018,
+          "value": 1.2
+        },
+        {
+          "year": 2019,
+          "value": 1.1
+        },
+        {
+          "year": 2020,
+          "value": -2.6
+        },
+        {
+          "year": 2021,
+          "value": -1.1
+        },
+        {
+          "year": 2022,
+          "value": 1.2
+        },
+        {
+          "year": 2023,
+          "value": 0.3
+        },
+        {
+          "year": 2024,
+          "value": 0.3
+        },
+        {
+          "year": 2025,
+          "value": 0.2
+        }
+      ],
+      "source": "BFS – VGR, Kontensequenz Sektor Staat (S13)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.02.01",
+      "note": "Überschuss positiv. Gesamtstaat = Bund, Kantone, Gemeinden und Sozialversicherungen (ESVG 2010). Abweichungen zu EFV-GFS-Werten wegen unterschiedlicher Abgrenzung."
+    },
+    {
+      "id": "debt-ratio-confederation",
+      "name": "Nettoschuldenquote Bund",
+      "unit": "% BIP",
+      "series": [
+        {
+          "year": 2015,
+          "value": 10.5
+        },
+        {
+          "year": 2016,
+          "value": 11.1
+        },
+        {
+          "year": 2017,
+          "value": 9.9
+        },
+        {
+          "year": 2018,
+          "value": 8.7
+        },
+        {
+          "year": 2019,
+          "value": 7.5
+        },
+        {
+          "year": 2020,
+          "value": 9.9
+        },
+        {
+          "year": 2021,
+          "value": 9.9
+        },
+        {
+          "year": 2022,
+          "value": 10.1
+        },
+        {
+          "year": 2023,
+          "value": 16.9
+        },
+        {
+          "year": 2024,
+          "value": 16.4
+        },
+        {
+          "year": 2025,
+          "value": 15.9
+        }
+      ],
+      "source": "EFV (Nettoschulden) und BFS (BIP); Quote berechnet",
+      "sourceUrl": "https://www.efv.admin.ch/de/zeitreihen",
+      "note": "Nettoschulden des Bundes (Fremdkapital minus Finanzvermögen) geteilt durch nominales BIP. Bruch 2023: neues Rechnungsmodell (Revision FHG) erhöht die ausgewiesenen Nettoschulden; EFV publiziert 2023–2025 17,0 / 16,6 / 16,1 %. Gesamtstaat (Maastricht) 2025: 24,2 %."
+    },
+    {
+      "id": "gva-agriculture",
+      "name": "Bruttowertschöpfung Landwirtschaft",
+      "unit": "% der Gesamt-BWS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.6
+        },
+        {
+          "year": 2016,
+          "value": 0.7
+        },
+        {
+          "year": 2017,
+          "value": 0.7
+        },
+        {
+          "year": 2018,
+          "value": 0.6
+        },
+        {
+          "year": 2019,
+          "value": 0.7
+        },
+        {
+          "year": 2020,
+          "value": 0.7
+        },
+        {
+          "year": 2021,
+          "value": 0.6
+        },
+        {
+          "year": 2022,
+          "value": 0.6
+        },
+        {
+          "year": 2023,
+          "value": 0.6
+        },
+        {
+          "year": 2024,
+          "value": 0.6
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "BFS – Produktionskonto nach Branchen (NOGA)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.03.01",
+      "note": "Anteil an der Bruttowertschöpfung zu laufenden Preisen (nicht am BIP). 2025 noch nicht verfügbar (Tabelle bis 2024)."
+    },
+    {
+      "id": "gva-industry",
+      "name": "Bruttowertschöpfung Industrie und Bau",
+      "unit": "% der Gesamt-BWS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 25.5
+        },
+        {
+          "year": 2016,
+          "value": 25.6
+        },
+        {
+          "year": 2017,
+          "value": 25.7
+        },
+        {
+          "year": 2018,
+          "value": 25.8
+        },
+        {
+          "year": 2019,
+          "value": 26.5
+        },
+        {
+          "year": 2020,
+          "value": 26.5
+        },
+        {
+          "year": 2021,
+          "value": 27.5
+        },
+        {
+          "year": 2022,
+          "value": 26.7
+        },
+        {
+          "year": 2023,
+          "value": 26.3
+        },
+        {
+          "year": 2024,
+          "value": 26.2
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "BFS – Produktionskonto nach Branchen (NOGA)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.03.01",
+      "note": "NOGA-Abschnitte B–F (verarbeitendes Gewerbe, Bergbau, Energie, Bau). 2025 noch nicht verfügbar."
+    },
+    {
+      "id": "gva-services",
+      "name": "Bruttowertschöpfung Dienstleistungen",
+      "unit": "% der Gesamt-BWS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 73.8
+        },
+        {
+          "year": 2016,
+          "value": 73.7
+        },
+        {
+          "year": 2017,
+          "value": 73.6
+        },
+        {
+          "year": 2018,
+          "value": 73.5
+        },
+        {
+          "year": 2019,
+          "value": 72.8
+        },
+        {
+          "year": 2020,
+          "value": 72.7
+        },
+        {
+          "year": 2021,
+          "value": 71.8
+        },
+        {
+          "year": 2022,
+          "value": 72.7
+        },
+        {
+          "year": 2023,
+          "value": 73.1
+        },
+        {
+          "year": 2024,
+          "value": 73.2
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "BFS – Produktionskonto nach Branchen (NOGA)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.03.01",
+      "note": "NOGA-Abschnitte G–T. 2025 noch nicht verfügbar."
+    },
+    {
+      "id": "gva-pharma",
+      "name": "Bruttowertschöpfung Pharma",
+      "unit": "% der Gesamt-BWS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.6
+        },
+        {
+          "year": 2016,
+          "value": 5.1
+        },
+        {
+          "year": 2017,
+          "value": 5.4
+        },
+        {
+          "year": 2018,
+          "value": 5.6
+        },
+        {
+          "year": 2019,
+          "value": 5.7
+        },
+        {
+          "year": 2020,
+          "value": 5.9
+        },
+        {
+          "year": 2021,
+          "value": 7.1
+        },
+        {
+          "year": 2022,
+          "value": 6.5
+        },
+        {
+          "year": 2023,
+          "value": 6.1
+        },
+        {
+          "year": 2024,
+          "value": 6.6
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "BFS – Produktionskonto nach Branchen (NOGA 21)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.03.01",
+      "note": "NOGA 21 (Herstellung von pharmazeutischen Erzeugnissen). 2025 noch nicht verfügbar."
+    },
+    {
+      "id": "gva-financial-sector",
+      "name": "Bruttowertschöpfung Finanzsektor",
+      "unit": "% der Gesamt-BWS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 9.5
+        },
+        {
+          "year": 2016,
+          "value": 9.2
+        },
+        {
+          "year": 2017,
+          "value": 8.7
+        },
+        {
+          "year": 2018,
+          "value": 9
+        },
+        {
+          "year": 2019,
+          "value": 8.8
+        },
+        {
+          "year": 2020,
+          "value": 8.8
+        },
+        {
+          "year": 2021,
+          "value": 8.3
+        },
+        {
+          "year": 2022,
+          "value": 8.5
+        },
+        {
+          "year": 2023,
+          "value": 8.8
+        },
+        {
+          "year": 2024,
+          "value": 8.7
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "BFS – Produktionskonto nach Branchen (NOGA 64–66)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.03.01",
+      "note": "Finanzdienstleistungen, Versicherungen und verbundene Tätigkeiten. 2025 noch nicht verfügbar."
+    },
+    {
+      "id": "employment-agriculture",
+      "name": "Erwerbstätige Landwirtschaft",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.4
+        },
+        {
+          "year": 2016,
+          "value": 3.3
+        },
+        {
+          "year": 2017,
+          "value": 3.1
+        },
+        {
+          "year": 2018,
+          "value": 3
+        },
+        {
+          "year": 2019,
+          "value": 2.6
+        },
+        {
+          "year": 2020,
+          "value": 2.6
+        },
+        {
+          "year": 2021,
+          "value": 2.4
+        },
+        {
+          "year": 2022,
+          "value": 2.2
+        },
+        {
+          "year": 2023,
+          "value": 2.3
+        },
+        {
+          "year": 2024,
+          "value": 2.3
+        },
+        {
+          "year": 2025,
+          "value": 2.2
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (Inlandkonzept)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-03.02.01.08",
+      "note": "Jahresdurchschnitt. Bruch 2019 (Wechsel der Erhebungsgrundlage, Landwirtschaft springt von 152 000 auf 133 000)."
+    },
+    {
+      "id": "employment-industry",
+      "name": "Erwerbstätige Industrie und Bau",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 21.5
+        },
+        {
+          "year": 2016,
+          "value": 21
+        },
+        {
+          "year": 2017,
+          "value": 20.9
+        },
+        {
+          "year": 2018,
+          "value": 20.8
+        },
+        {
+          "year": 2019,
+          "value": 20.7
+        },
+        {
+          "year": 2020,
+          "value": 20.7
+        },
+        {
+          "year": 2021,
+          "value": 20.4
+        },
+        {
+          "year": 2022,
+          "value": 20.3
+        },
+        {
+          "year": 2023,
+          "value": 20.1
+        },
+        {
+          "year": 2024,
+          "value": 19.8
+        },
+        {
+          "year": 2025,
+          "value": 19.7
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (Inlandkonzept)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-03.02.01.08",
+      "note": "Sektoren B–F. Jahresdurchschnitt."
+    },
+    {
+      "id": "employment-services",
+      "name": "Erwerbstätige Dienstleistungen",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 75.1
+        },
+        {
+          "year": 2016,
+          "value": 75.7
+        },
+        {
+          "year": 2017,
+          "value": 76
+        },
+        {
+          "year": 2018,
+          "value": 76.2
+        },
+        {
+          "year": 2019,
+          "value": 76.7
+        },
+        {
+          "year": 2020,
+          "value": 76.7
+        },
+        {
+          "year": 2021,
+          "value": 77.3
+        },
+        {
+          "year": 2022,
+          "value": 77.5
+        },
+        {
+          "year": 2023,
+          "value": 77.6
+        },
+        {
+          "year": 2024,
+          "value": 77.8
+        },
+        {
+          "year": 2025,
+          "value": 78.1
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (Inlandkonzept)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-03.02.01.08",
+      "note": "Sektoren G–T. Jahresdurchschnitt."
+    },
+    {
+      "id": "exports-goods",
+      "name": "Warenausfuhren",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 279.2
+        },
+        {
+          "year": 2016,
+          "value": 298.4
+        },
+        {
+          "year": 2017,
+          "value": 294.9
+        },
+        {
+          "year": 2018,
+          "value": 303.9
+        },
+        {
+          "year": 2019,
+          "value": 312
+        },
+        {
+          "year": 2020,
+          "value": 299.5
+        },
+        {
+          "year": 2021,
+          "value": 347.7
+        },
+        {
+          "year": 2022,
+          "value": 382.7
+        },
+        {
+          "year": 2023,
+          "value": 377.8
+        },
+        {
+          "year": 2024,
+          "value": 393.8
+        },
+        {
+          "year": 2025,
+          "value": 461
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandelsstatistik",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "Total inkl. Gold und Edelmetallen. Goldbewegungen (v. a. 2024/2025) verzerren die Reihe; das konjunkturelle Total ohne Gold ist deutlich tiefer."
+    },
+    {
+      "id": "export-share-pharma-chem",
+      "name": "Anteil Chemie und Pharma an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 30.2
+        },
+        {
+          "year": 2016,
+          "value": 31.4
+        },
+        {
+          "year": 2017,
+          "value": 33.3
+        },
+        {
+          "year": 2018,
+          "value": 34.2
+        },
+        {
+          "year": 2019,
+          "value": 36.6
+        },
+        {
+          "year": 2020,
+          "value": 38.7
+        },
+        {
+          "year": 2021,
+          "value": 37.5
+        },
+        {
+          "year": 2022,
+          "value": 35
+        },
+        {
+          "year": 2023,
+          "value": 35.8
+        },
+        {
+          "year": 2024,
+          "value": 37.8
+        },
+        {
+          "year": 2025,
+          "value": 33
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Chemische und Pharmazeutische Erzeugnisse'. In den meisten Jahren die grösste Exportgruppe; 2025 übertrafen Metalle inkl. Gold (38,5 %) wegen der Goldlieferungen in die USA."
+    },
+    {
+      "id": "export-share-machinery",
+      "name": "Anteil Maschinen, Elektronik und Apparate an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 17.2
+        },
+        {
+          "year": 2016,
+          "value": 16.4
+        },
+        {
+          "year": 2017,
+          "value": 17.3
+        },
+        {
+          "year": 2018,
+          "value": 17.6
+        },
+        {
+          "year": 2019,
+          "value": 16.7
+        },
+        {
+          "year": 2020,
+          "value": 15.6
+        },
+        {
+          "year": 2021,
+          "value": 14.9
+        },
+        {
+          "year": 2022,
+          "value": 14.3
+        },
+        {
+          "year": 2023,
+          "value": 14.3
+        },
+        {
+          "year": 2024,
+          "value": 13.4
+        },
+        {
+          "year": 2025,
+          "value": 11.4
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "Näherung für die MEM-Industrie; Metalle (ebenfalls MEM) sind in einer eigenen, golddominierten Gruppe enthalten."
+    },
+    {
+      "id": "export-quota",
+      "name": "Exportquote",
+      "unit": "% BIP",
+      "series": [
+        {
+          "year": 2015,
+          "value": 63.3
+        },
+        {
+          "year": 2016,
+          "value": 66.2
+        },
+        {
+          "year": 2017,
+          "value": 65.6
+        },
+        {
+          "year": 2018,
+          "value": 66.7
+        },
+        {
+          "year": 2019,
+          "value": 66.1
+        },
+        {
+          "year": 2020,
+          "value": 63.6
+        },
+        {
+          "year": 2021,
+          "value": 69.9
+        },
+        {
+          "year": 2022,
+          "value": 75
+        },
+        {
+          "year": 2023,
+          "value": 70.5
+        },
+        {
+          "year": 2024,
+          "value": 71.2
+        },
+        {
+          "year": 2025,
+          "value": 78
+        }
+      ],
+      "source": "BFS – VGR, BIP nach Verwendungsarten",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-04.02.01.02",
+      "note": "Ausfuhr von Waren und Dienstleistungen (P6) in % des nominalen BIP. 2025 durch Goldlieferungen in die USA stark erhöht."
+    },
+    {
+      "id": "electricity-hydro-share",
+      "name": "Wasserkraftanteil an der Stromerzeugung",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 59.9
+        },
+        {
+          "year": 2016,
+          "value": 59
+        },
+        {
+          "year": 2017,
+          "value": 59.6
+        },
+        {
+          "year": 2018,
+          "value": 55.4
+        },
+        {
+          "year": 2019,
+          "value": 56.4
+        },
+        {
+          "year": 2020,
+          "value": 57.7
+        },
+        {
+          "year": 2021,
+          "value": 60.8
+        },
+        {
+          "year": 2022,
+          "value": 51.9
+        },
+        {
+          "year": 2023,
+          "value": 56.1
+        },
+        {
+          "year": 2024,
+          "value": 59.6
+        },
+        {
+          "year": 2025,
+          "value": 55.5
+        }
+      ],
+      "source": "BFS – Elektrizitätserzeugung (Daten BFE)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/36758955",
+      "note": "Anteil an der Brutto-Landeserzeugung."
+    },
+    {
+      "id": "electricity-nuclear-share",
+      "name": "Kernkraftanteil an der Stromerzeugung",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 33.5
+        },
+        {
+          "year": 2016,
+          "value": 32.8
+        },
+        {
+          "year": 2017,
+          "value": 31.7
+        },
+        {
+          "year": 2018,
+          "value": 36.1
+        },
+        {
+          "year": 2019,
+          "value": 35.2
+        },
+        {
+          "year": 2020,
+          "value": 32.7
+        },
+        {
+          "year": 2021,
+          "value": 28.5
+        },
+        {
+          "year": 2022,
+          "value": 35.8
+        },
+        {
+          "year": 2023,
+          "value": 32.1
+        },
+        {
+          "year": 2024,
+          "value": 28.4
+        },
+        {
+          "year": 2025,
+          "value": 27.2
+        }
+      ],
+      "source": "BFS – Elektrizitätserzeugung (Daten BFE)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/36758955",
+      "note": "Anteil an der Brutto-Landeserzeugung."
+    },
+    {
+      "id": "electricity-renewables-share",
+      "name": "Übrige Erneuerbare an der Stromerzeugung",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.6
+        },
+        {
+          "year": 2016,
+          "value": 3.2
+        },
+        {
+          "year": 2017,
+          "value": 4
+        },
+        {
+          "year": 2018,
+          "value": 4
+        },
+        {
+          "year": 2019,
+          "value": 4.2
+        },
+        {
+          "year": 2020,
+          "value": 5.2
+        },
+        {
+          "year": 2021,
+          "value": 6.3
+        },
+        {
+          "year": 2022,
+          "value": 8.1
+        },
+        {
+          "year": 2023,
+          "value": 8.4
+        },
+        {
+          "year": 2024,
+          "value": 8.9
+        },
+        {
+          "year": 2025,
+          "value": 13.6
+        }
+      ],
+      "source": "BFS – Elektrizitätserzeugung (Daten BFE)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/36758955",
+      "note": "Photovoltaik, Wind, Biogas, Holz u. a.; ohne Wasserkraft. Anteil an der Brutto-Landeserzeugung."
+    },
+    {
+      "id": "electricity-net-imports",
+      "name": "Stromaussenhandel netto",
+      "unit": "GWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": -1035
+        },
+        {
+          "year": 2016,
+          "value": 3923
+        },
+        {
+          "year": 2017,
+          "value": 5550
+        },
+        {
+          "year": 2018,
+          "value": -1587
+        },
+        {
+          "year": 2019,
+          "value": -6260
+        },
+        {
+          "year": 2020,
+          "value": -5560
+        },
+        {
+          "year": 2021,
+          "value": 2413
+        },
+        {
+          "year": 2022,
+          "value": 3383
+        },
+        {
+          "year": 2023,
+          "value": -6394
+        },
+        {
+          "year": 2024,
+          "value": -14399
+        },
+        {
+          "year": 2025,
+          "value": 21
+        }
+      ],
+      "source": "BFS – Ausfuhr und Einfuhr elektrischer Energie (Daten BFE/Swissgrid)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/36758954",
+      "note": "Einfuhr minus Ausfuhr (physikalisch, Kalenderjahr). Positiv = Nettoimport, negativ = Nettoexport."
+    }
+  ]
+}

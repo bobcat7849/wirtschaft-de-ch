@@ -1,0 +1,654 @@
+"use strict";
+
+/* ---------- Konstanten ---------- */
+
+const YEARS = Array.from({ length: 11 }, (_, index) => 2015 + index);
+
+const COLOR = {
+  de: "#1f3a6e",
+  ch: "#b4232a",
+  text: "#2c3442",
+  muted: "#687283",
+  grid: "rgba(24, 36, 56, 0.07)",
+  zero: "rgba(24, 36, 56, 0.3)"
+};
+
+const SECTOR_COLORS = {
+  de: ["#1f3a6e", "#6e89b6", "#c4d2e6"],
+  ch: ["#b4232a", "#d97a80", "#f0c9cc"]
+};
+
+const SECTOR_LABELS = ["Landwirtschaft", "Industrie inkl. Bau", "Dienstleistungen"];
+
+const SECTOR_IDS = {
+  de: ["gva-share-agriculture", "gva-share-industry", "gva-share-services"],
+  ch: ["gva-agriculture", "gva-industry", "gva-services"]
+};
+
+const CORE = {
+  de: {
+    note: "Werte 2025 · vorläufig",
+    items: [
+      { id: "gdp-growth", label: "BIP-Wachstum", unit: "%", decimals: 1 },
+      { id: "inflation-hvpi", label: "Inflation (HVPI)", unit: "%", decimals: 1 },
+      { id: "unemployment-rate", label: "Arbeitslosigkeit", unit: "%", decimals: 1 },
+      { id: "government-deficit", label: "Defizit / Überschuss", unit: "% BIP", decimals: 1 },
+      { id: "government-debt", label: "Schuldenquote", unit: "% BIP", decimals: 1 }
+    ]
+  },
+  ch: {
+    note: "Werte 2025 · erste Schätzung / provisorisch",
+    items: [
+      { id: "gdp-growth", label: "BIP-Wachstum", unit: "%", decimals: 1 },
+      { id: "inflation", label: "Inflation (LIK)", unit: "%", decimals: 1 },
+      { id: "unemployment-rate", label: "Arbeitslosigkeit", unit: "%", decimals: 1 },
+      { id: "fiscal-balance-general-government", label: "Defizit / Überschuss", unit: "% BIP", decimals: 1 },
+      { id: "debt-ratio-confederation", label: "Schuldenquote Bund (netto)", unit: "% BIP", decimals: 1 }
+    ]
+  }
+};
+
+const state = { de: null, ch: null };
+const formatters = new Map();
+
+/* ---------- Hilfsfunktionen ---------- */
+
+function fmt(value, decimals = 1) {
+  if (!formatters.has(decimals)) {
+    formatters.set(decimals, new Intl.NumberFormat("de-DE", {
+      minimumFractionDigits: decimals,
+      maximumFractionDigits: decimals
+    }));
+  }
+  return formatters.get(decimals).format(value);
+}
+
+function axisLabel(value) {
+  return fmt(value, Number.isInteger(value) ? 0 : 1);
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function indicator(country, id) {
+  const item = state[country].indicators.get(id);
+  if (!item) {
+    throw new Error(`Kennzahl "${id}" fehlt in ${country}.json`);
+  }
+  return item;
+}
+
+function valueFor(item, year) {
+  const row = item.series.find((entry) => entry.year === year);
+  if (!row || row.value === null || !Number.isFinite(row.value)) {
+    return null;
+  }
+  return row.value;
+}
+
+function points(item) {
+  return YEARS.map((year) => ({ x: year, y: valueFor(item, year) }));
+}
+
+function values(item) {
+  return YEARS.map((year) => valueFor(item, year));
+}
+
+/* ---------- Daten laden ---------- */
+
+async function loadCountry(path) {
+  const response = await fetch(path, { cache: "no-store" });
+  if (!response.ok) {
+    throw new Error(`${path}: HTTP ${response.status}`);
+  }
+  const payload = await response.json();
+  if (!payload || !Array.isArray(payload.indicators)) {
+    throw new Error(`${path}: unerwartetes Datenformat`);
+  }
+  return {
+    name: payload.country,
+    code: payload.countryCode,
+    indicators: new Map(payload.indicators.map((item) => [item.id, item]))
+  };
+}
+
+function showError(error) {
+  const box = document.getElementById("load-error");
+  const text = document.getElementById("load-error-text");
+  if (box && text) {
+    text.textContent = ` ${error.message || error}`;
+    box.hidden = false;
+  }
+}
+
+/* ---------- Länder-Karten ---------- */
+
+function renderCards() {
+  const host = document.getElementById("cards");
+  host.textContent = "";
+
+  ["de", "ch"].forEach((country) => {
+    const config = CORE[country];
+    const card = document.createElement("article");
+    card.className = `country-card ${country}`;
+
+    const head = document.createElement("header");
+    head.className = "country-card-head";
+
+    const name = document.createElement("h2");
+    name.textContent = state[country].name;
+
+    const code = document.createElement("span");
+    code.className = "country-code";
+    code.textContent = state[country].code;
+
+    head.append(name, code);
+
+    const list = document.createElement("dl");
+    list.className = "metrics";
+
+    config.items.forEach((entry) => {
+      const item = indicator(country, entry.id);
+      const yearValue = valueFor(item, 2025);
+
+      const row = document.createElement("div");
+      row.className = "metric";
+
+      const label = document.createElement("dt");
+      label.textContent = entry.label;
+
+      const value = document.createElement("dd");
+      const strong = document.createElement("span");
+      strong.className = "metric-value";
+      strong.textContent = yearValue === null ? "–" : fmt(yearValue, entry.decimals).replace("-", "−");
+
+      const unit = document.createElement("span");
+      unit.className = "metric-unit";
+      unit.textContent = entry.unit;
+
+      value.append(strong, unit);
+      row.append(label, value);
+      list.append(row);
+    });
+
+    const note = document.createElement("p");
+    note.className = "card-note";
+    note.textContent = config.note;
+
+    card.append(head, list, note);
+    host.append(card);
+  });
+}
+
+/* ---------- Chart-Bausteine ---------- */
+
+function configureCharts() {
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.font.size = 12;
+  Chart.defaults.color = COLOR.text;
+  Chart.defaults.borderColor = COLOR.grid;
+  Chart.defaults.plugins.legend.labels.usePointStyle = true;
+  Chart.defaults.plugins.legend.labels.boxWidth = 8;
+  Chart.defaults.plugins.legend.labels.boxHeight = 8;
+  Chart.defaults.plugins.legend.labels.padding = 14;
+  Chart.defaults.plugins.tooltip.backgroundColor = "rgba(28, 36, 48, 0.94)";
+  Chart.defaults.plugins.tooltip.padding = 10;
+  Chart.defaults.plugins.tooltip.cornerRadius = 6;
+  Chart.defaults.plugins.tooltip.titleFont = { weight: "600" };
+}
+
+function lineDataset(country, id, label) {
+  const item = indicator(country, id);
+  return {
+    label: label || item.name,
+    data: points(item),
+    borderColor: COLOR[country],
+    backgroundColor: COLOR[country],
+    borderWidth: 2,
+    pointRadius: 2.5,
+    pointHoverRadius: 4.5,
+    pointBorderWidth: 1,
+    pointBorderColor: "#ffffff",
+    tension: 0.25,
+    spanGaps: false,
+    fill: false
+  };
+}
+
+function barDataset(country, id, label, extra = {}) {
+  const item = indicator(country, id);
+  return Object.assign({
+    label: label || item.name,
+    data: values(item),
+    backgroundColor: COLOR[country],
+    borderColor: COLOR[country],
+    borderWidth: 0,
+    borderRadius: 3,
+    maxBarThickness: 24,
+    categoryPercentage: 0.78,
+    barPercentage: 0.9
+  }, extra);
+}
+
+function lineOptions({ yTitle, unit = "%", decimals = 1, beginAtZero = false }) {
+  return {
+    responsive: true,
+    maintainAspectRatio: false,
+    interaction: { mode: "index", intersect: false, axis: "x" },
+    plugins: {
+      legend: { position: "bottom" },
+      tooltip: {
+        filter: (item) => item.parsed.y !== null && item.parsed.y !== undefined,
+        callbacks: {
+          title: (items) => (items.length ? String(items[0].parsed.x) : ""),
+          label: (context) => `${context.dataset.label}: ${fmt(context.parsed.y, decimals)} ${unit}`
+        }
+      }
+    },
+    scales: {
+      x: {
+        type: "linear",
+        min: 2015,
+        max: 2025,
+        grid: { display: false },
+        border: { display: false },
+        ticks: {
+          color: COLOR.muted,
+          font: { size: 11 },
+          stepSize: 1,
+          autoSkip: true,
+          maxTicksLimit: 12,
+          maxRotation: 0,
+          callback: (value) => (Number.isInteger(value) ? String(value) : "")
+        }
+      },
+      y: {
+        beginAtZero,
+        grid: {
+          color: (context) => (context.tick && context.tick.value === 0 ? COLOR.zero : COLOR.grid),
+          drawTicks: false
+        },
+        border: { display: false },
+        ticks: {
+          color: COLOR.muted,
+          font: { size: 11 },
+          padding: 6,
+          callback: axisLabel
+        },
+        title: {
+          display: Boolean(yTitle),
+          text: yTitle,
+          color: COLOR.muted,
+          font: { size: 11 }
+        }
+      }
+    }
+  };
+}
+
+function barOptions({ yTitle, unit = "%", decimals = 1, dual = false, yRightTitle = "", stacked = false, max = null }) {
+  const scales = {
+    x: {
+      grid: { display: false },
+      border: { display: false },
+      ticks: {
+        color: COLOR.muted,
+        font: { size: 11 },
+        autoSkip: true,
+        maxTicksLimit: 6,
+        maxRotation: 0
+      }
+    },
+    y: {
+      beginAtZero: true,
+      stacked,
+      max,
+      grid: {
+        color: (context) => (context.tick && context.tick.value === 0 ? COLOR.zero : COLOR.grid),
+        drawTicks: false
+      },
+      border: { display: false },
+      ticks: {
+        color: COLOR.muted,
+        font: { size: 11 },
+        padding: 6,
+        callback: axisLabel
+      },
+      title: {
+        display: Boolean(yTitle),
+        text: yTitle,
+        color: COLOR.muted,
+        font: { size: 11 }
+      }
+    }
+  };
+
+  if (dual) {
+    scales.y1 = {
+      beginAtZero: true,
+      position: "right",
+      grid: { display: false },
+      border: { display: false },
+      ticks: {
+        color: COLOR.muted,
+        font: { size: 11 },
+        padding: 6,
+        callback: axisLabel
+      },
+      title: {
+        display: Boolean(yRightTitle),
+        text: yRightTitle,
+        color: COLOR.muted,
+        font: { size: 11 }
+      }
+    };
+  }
+
+  return {
+    responsive: true,
+    maintainAspectRatio: false,
+    interaction: { mode: "index", intersect: false, axis: "x" },
+    plugins: {
+      legend: { position: "bottom" },
+      tooltip: {
+        filter: (item) => item.parsed.y !== null && item.parsed.y !== undefined,
+        callbacks: {
+          title: (items) => (items.length ? String(items[0].label) : ""),
+          label: (context) => `${context.dataset.label}: ${fmt(context.parsed.y, decimals)} ${context.dataset.unit || unit}`
+        }
+      }
+    },
+    scales
+  };
+}
+
+function lineChart(canvasId, datasets, options) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) {
+    throw new Error(`Canvas #${canvasId} fehlt`);
+  }
+  return new Chart(canvas, {
+    type: "line",
+    data: { datasets },
+    options
+  });
+}
+
+function barChart(canvasId, datasets, options) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) {
+    throw new Error(`Canvas #${canvasId} fehlt`);
+  }
+  return new Chart(canvas, {
+    type: "bar",
+    data: {
+      labels: YEARS.map(String),
+      datasets
+    },
+    options
+  });
+}
+
+/* ---------- Charts ---------- */
+
+function buildCharts() {
+  lineChart("chart-growth", [
+    lineDataset("de", "gdp-growth", "Deutschland"),
+    lineDataset("ch", "gdp-growth", "Schweiz")
+  ], lineOptions({ yTitle: "% ggü. Vorjahr", unit: "% ggü. Vorjahr" }));
+
+  lineChart("chart-inflation", [
+    lineDataset("de", "inflation-hvpi", "Deutschland (HVPI)"),
+    lineDataset("ch", "inflation", "Schweiz (LIK)")
+  ], lineOptions({ yTitle: "% ggü. Vorjahr", unit: "% ggü. Vorjahr" }));
+
+  lineChart("chart-unemployment", [
+    lineDataset("de", "unemployment-rate", "Deutschland (ILO)"),
+    lineDataset("ch", "unemployment-rate", "Schweiz (SECO)")
+  ], lineOptions({ yTitle: "% der Erwerbspersonen", unit: "%" }));
+
+  lineChart("chart-policy-rates", [
+    lineDataset("de", "ecb-deposit-facility-rate", "EZB-Einlagensatz"),
+    lineDataset("ch", "snb-policy-rate", "SNB-Leitzins")
+  ], lineOptions({ yTitle: "% p.a.", unit: "% p.a.", decimals: 2 }));
+
+  lineChart("chart-yields", [
+    lineDataset("de", "bund-10y-yield", "Bundesanleihe 10 J."),
+    lineDataset("ch", "confed-10y-yield", "Eidgenossen 10 J.")
+  ], lineOptions({ yTitle: "% p.a.", unit: "% p.a.", decimals: 2 }));
+
+  lineChart("chart-debt", [
+    lineDataset("de", "government-debt", "Deutschland (Gesamtstaat)"),
+    lineDataset("ch", "debt-ratio-confederation", "Schweiz (Bund, netto)")
+  ], lineOptions({ yTitle: "% des BIP", unit: "% des BIP" }));
+
+  barChart("chart-deficit", [
+    barDataset("de", "government-deficit", "Deutschland", { unit: "% BIP" }),
+    barDataset("ch", "fiscal-balance-general-government", "Schweiz", { unit: "% BIP" })
+  ], barOptions({ yTitle: "% des BIP", unit: "% BIP" }));
+
+  barChart("chart-sectors-de", sectorDatasets("de"), barOptions({
+    yTitle: "% der BWS",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  barChart("chart-sectors-ch", sectorDatasets("ch"), barOptions({
+    yTitle: "% der BWS",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  barChart("chart-exports", [
+    barDataset("de", "exports-goods-services", "Deutschland (Mrd. EUR)", {
+      unit: "Mrd. EUR",
+      yAxisID: "y"
+    }),
+    barDataset("ch", "exports-goods", "Schweiz (Mrd. CHF)", {
+      unit: "Mrd. CHF",
+      yAxisID: "y1"
+    })
+  ], barOptions({
+    yTitle: "Mrd. EUR",
+    yRightTitle: "Mrd. CHF",
+    unit: "Mrd. EUR",
+    decimals: 0,
+    dual: true
+  }));
+
+  lineChart("chart-export-quote", [
+    lineDataset("de", "export-quote", "Deutschland"),
+    lineDataset("ch", "export-quota", "Schweiz")
+  ], lineOptions({ yTitle: "% des BIP", unit: "% des BIP" }));
+}
+
+function sectorDatasets(country) {
+  return SECTOR_IDS[country].map((id, index) => {
+    const item = indicator(country, id);
+    return {
+      label: SECTOR_LABELS[index],
+      data: values(item),
+      backgroundColor: SECTOR_COLORS[country][index],
+      borderColor: SECTOR_COLORS[country][index],
+      borderWidth: 0,
+      stack: "sectors",
+      maxBarThickness: 26,
+      categoryPercentage: 0.78,
+      barPercentage: 0.9,
+      unit: "%"
+    };
+  });
+}
+
+/* ---------- Quelldateien (Markdown) ---------- */
+
+function renderMarkdown(text) {
+  const lines = text.replace(/\r\n/g, "\n").split("\n");
+  const out = [];
+  let paragraph = [];
+  let list = [];
+  let table = [];
+
+  const flushParagraph = () => {
+    if (paragraph.length) {
+      out.push(`<p>${inline(paragraph.join(" "))}</p>`);
+      paragraph = [];
+    }
+  };
+
+  const flushList = () => {
+    if (list.length) {
+      out.push(`<ul>${list.map((item) => `<li>${inline(item)}</li>`).join("")}</ul>`);
+      list = [];
+    }
+  };
+
+  const flushTable = () => {
+    if (!table.length) {
+      return;
+    }
+    const rows = table.map((line) => line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim()));
+    table = [];
+    if (!rows.length) {
+      return;
+    }
+    const header = rows[0];
+    const body = rows.slice(1).filter((row) => !row.every((cell) => /^:?-{2,}:?$/.test(cell)));
+    const headHtml = header.map((cell) => `<th>${inline(cell)}</th>`).join("");
+    const bodyHtml = body.map((row) => `<tr>${row.map((cell) => `<td>${inline(cell)}</td>`).join("")}</tr>`).join("");
+    out.push(`<div class="table-wrap"><table><thead><tr>${headHtml}</tr></thead><tbody>${bodyHtml}</tbody></table></div>`);
+  };
+
+  const flushAll = () => {
+    flushParagraph();
+    flushList();
+    flushTable();
+  };
+
+  for (const rawLine of lines) {
+    const line = rawLine.trimEnd();
+
+    if (!line.trim()) {
+      flushAll();
+      continue;
+    }
+
+    const heading = line.match(/^(#{1,6})\s+(.+)$/);
+    if (heading) {
+      flushAll();
+      const level = Math.min(heading[1].length + 2, 6);
+      out.push(`<h${level}>${inline(heading[2].trim())}</h${level}>`);
+      continue;
+    }
+
+    if (/^-{3,}\s*$/.test(line)) {
+      flushAll();
+      out.push("<hr>");
+      continue;
+    }
+
+    if (line.startsWith("|")) {
+      flushParagraph();
+      flushList();
+      table.push(line);
+      continue;
+    }
+
+    if (/^\s*[-*]\s+/.test(line)) {
+      flushParagraph();
+      flushTable();
+      list.push(line.replace(/^\s*[-*]\s+/, ""));
+      continue;
+    }
+
+    if (/^\s{2,}\S/.test(line) && list.length) {
+      list[list.length - 1] += ` ${line.trim()}`;
+      continue;
+    }
+
+    flushTable();
+    paragraph.push(line.trim());
+  }
+
+  flushAll();
+  return out.join("\n");
+}
+
+function inline(text) {
+  return escapeHtml(text)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2">$1</a>')
+    .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, (match, prefix, url) => {
+      let trailing = "";
+      const punctuation = url.match(/[.,;:]+$/);
+      if (punctuation) {
+        trailing = punctuation[0];
+        url = url.slice(0, -trailing.length);
+      }
+      return `${prefix}<a href="${url}">${url}</a>${trailing}`;
+    });
+}
+
+function wireSources() {
+  document.querySelectorAll("details.source").forEach((details) => {
+    details.addEventListener("toggle", async () => {
+      if (!details.open || details.dataset.loaded === "true") {
+        return;
+      }
+      details.dataset.loaded = "true";
+      const body = details.querySelector(".source-body");
+      try {
+        const response = await fetch(details.dataset.src, { cache: "no-store" });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const text = await response.text();
+        body.innerHTML = `<div class="md">${renderMarkdown(text)}</div>`;
+      } catch (error) {
+        details.dataset.loaded = "false";
+        body.innerHTML = `<p class="loading">Die Quelldatei konnte nicht geladen werden (${escapeHtml(error.message || error)}).</p>`;
+      }
+    });
+  });
+}
+
+/* ---------- Start ---------- */
+
+async function init() {
+  wireSources();
+
+  try {
+    if (typeof Chart === "undefined") {
+      throw new Error("Chart.js konnte nicht geladen werden. Bitte die Internetverbindung prüfen.");
+    }
+
+    const [de, ch] = await Promise.all([
+      loadCountry("data/de.json"),
+      loadCountry("data/ch.json")
+    ]);
+
+    state.de = de;
+    state.ch = ch;
+
+    configureCharts();
+    renderCards();
+    buildCharts();
+  } catch (error) {
+    showError(error);
+    console.error(error);
+  }
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", init, { once: true });
+} else {
+  init();
+}
