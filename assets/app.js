@@ -202,9 +202,9 @@ function configureCharts() {
   Chart.defaults.plugins.tooltip.titleFont = { weight: "600" };
 }
 
-function lineDataset(country, id, label) {
+function lineDataset(country, id, label, extra = {}) {
   const item = indicator(country, id);
-  return {
+  return Object.assign({
     label: label || item.name,
     data: points(item),
     borderColor: COLOR[country],
@@ -217,7 +217,7 @@ function lineDataset(country, id, label) {
     tension: 0.25,
     spanGaps: false,
     fill: false
-  };
+  }, extra);
 }
 
 function barDataset(country, id, label, extra = {}) {
@@ -246,7 +246,7 @@ function lineOptions({ yTitle, unit = "%", decimals = 1, beginAtZero = false }) 
         filter: (item) => item.parsed.y !== null && item.parsed.y !== undefined,
         callbacks: {
           title: (items) => (items.length ? String(items[0].parsed.x) : ""),
-          label: (context) => `${context.dataset.label}: ${fmt(context.parsed.y, decimals)} ${unit}`
+          label: (context) => `${context.dataset.label}: ${fmt(context.parsed.y, decimals)} ${context.dataset.unit || unit}`
         }
       }
     },
@@ -445,6 +445,35 @@ function buildCharts() {
     stacked: true,
     max: 101
   }));
+
+  lineChart("chart-production", [
+    lineDataset("de", "industrial-production-index", "Deutschland"),
+    lineDataset("ch", "industrial-production-index", "Schweiz")
+  ], lineOptions({ yTitle: "Index 2015 = 100", unit: "Index" }));
+
+  lineChart("chart-power-household", [
+    lineDataset("de", "electricity-price-household", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
+    lineDataset("ch", "electricity-price-household", "Schweiz (Rp./kWh)", { unit: "Rp./kWh" })
+  ], lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 }));
+
+  lineChart("chart-power-industry", [
+    lineDataset("de", "electricity-price-industry", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
+    lineDataset("ch", "electricity-price-industry", "Schweiz (Rp./kWh)", { unit: "Rp./kWh" })
+  ], lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 }));
+
+  lineChart("chart-insolvencies", [
+    lineDataset("de", "insolvencies-companies", "Deutschland"),
+    lineDataset("ch", "insolvencies-companies", "Schweiz")
+  ], lineOptions({ yTitle: "Verfahren", unit: "Verfahren", decimals: 0 }));
+
+  lineChart("chart-orders", [
+    lineDataset("de", "orders-manufacturing", "Deutschland")
+  ], lineOptions({ yTitle: "Index 2015 = 100", unit: "Index" }));
+
+  lineChart("chart-gdp-per-capita", [
+    lineDataset("de", "gdp-per-capita", "Deutschland (EUR)", { unit: "EUR" }),
+    lineDataset("ch", "gdp-per-capita", "Schweiz (CHF)", { unit: "CHF" })
+  ], lineOptions({ yTitle: "je Einwohner (EUR / CHF)", unit: "EUR", decimals: 0 }));
 
   barChart("chart-exports", [
     barDataset("de", "exports-goods-services", "Deutschland (Mrd. EUR)", {

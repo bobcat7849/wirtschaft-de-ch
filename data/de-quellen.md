@@ -1,6 +1,6 @@
 # Quellen und Definitionen — Wirtschaftsdaten Deutschland 2015–2025
 
-Abrufdatum für alle Angaben: **6. Dezember 2026**. Alle Werte wurden per Webabruf bei der genannten Primärquelle abgerufen (Destatis, Eurostat, EZB, Deutsche Bundesbank). OECD.Stat, IWF und BMF waren nicht nötig. 2025 ist, soweit nicht anders vermerkt, vorläufig.
+Abrufdatum für alle Angaben: **6. Dezember 2026**. Alle Werte wurden per Webabruf bei der genannten Primärquelle abgerufen (Destatis, Eurostat, EZB, Deutsche Bundesbank). OECD.Stat, IWF und BMF waren nicht nötig. 2025 ist, soweit nicht anders vermerkt, vorläufig. Für die Kennzahlen 26–30 gilt das Abrufdatum **7. Dezember 2026**.
 
 Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein Jahr noch nicht veröffentlicht ist, steht in `de.json` `null`.
 
@@ -108,9 +108,45 @@ Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein J
 **URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table?lang=de
 **Besonderheiten:** Sprung 2022 (68,7 %) durch Gaskrise/Bezugswechsel. **2025 noch nicht veröffentlicht.**
 
+## 26. Produktionsindex Verarbeitendes Gewerbe (`industrial-production-index`)
+**Definition:** Volumenindex der Produktion (preisbereinigt) im Verarbeitenden Gewerbe, WZ 2008 Abschnitt C; die Energieversorgung (Abschnitt D) ist nicht enthalten. Jahresdurchschnitt der unbereinigten Monatswerte, 2015 = 100.
+**Quelle:** Destatis-Produktionsindex über Eurostat `sts_inpr_a` (`indic_bt = PRD`, `nace_r2 = C`, `s_adj = NSA`, `unit = I21`); Gegenprobe: Destatis-Tabelle „Produktionsindex Verarbeitendes Gewerbe 2021=100“.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table?lang=de — https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Produktion/kpi112.html
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Destatis hat den Index 2024 auf die Basis 2021=100 umgestellt; die Reihe 2015=100 endet 2023. Umrechnung mit Faktor 100/103 (Jahreswert 2015 der Reihe 2021=100); die eingestellte 2015=100-Reihe weicht um höchstens 0,2 Indexpunkte ab (z. B. 2023: 95,6 statt 95,8). Gegenprobe: Jahresmittel der Destatis-Monatswerte 2025 = 92,75 (2021=100), Eurostat 92,9. Datenstand Eurostat 05.12.2026.
+
+## 27. Strompreis Industrie (`electricity-price-industry`)
+**Definition:** Strompreis für nicht-häusliche Verbraucher, Band ID (2 000–19 999 MWh/Jahr), in ct/kWh, ohne Steuern und Abgaben. Abgrenzung `tax = X_TAX`: alle Steuern und Abgaben (u. a. Stromsteuer, Umlagen) ausgeschlossen, Netzentgelte und Beschaffung enthalten. Jahreswert = ungewichtetes Mittel der beiden Halbjahreswerte.
+**Quelle:** Eurostat `nrg_pc_205` (Ursprung Destatis, Preisstatistik); Rohwerte in EUR/kWh, hier × 100 in ct/kWh.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Band ID gewählt (mittlerer Industrieverbrauch); Band IC (500–1 999 MWh) liegt 2023 bei 18,97 ct/kWh und 2025 bei 18,28 ct/kWh. Mit allen Steuern und Abgaben (`I_TAX`) kostete Band ID 2023 25,4 ct/kWh. Datenstand 19.10.2026.
+
+## 28. Strompreis Haushalte (`electricity-price-household`)
+**Definition:** Strompreis für Haushalte, Band DC (2 500–4 999 kWh/Jahr), in ct/kWh, ohne Steuern und Abgaben (`tax = X_TAX`, wie bei der Industrie): ohne Mehrwertsteuer und alle Abgaben/Umlagen, mit Netzentgelten. Jahreswert = ungewichtetes Mittel der beiden Halbjahreswerte.
+**Quelle:** Eurostat `nrg_pc_204` (Ursprung Destatis, Preisstatistik); Rohwerte in EUR/kWh, hier × 100 in ct/kWh.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Gleiche Abgrenzung wie bei der Industrie, damit beide Reihen vergleichbar sind. Mit allen Steuern und Abgaben lag Band DC 2023 bei 40,7 ct/kWh und 2025 bei 38,5 ct/kWh. Datenstand 19.10.2026.
+
+## 29. Unternehmensinsolvenzen (`insolvencies-companies`)
+**Definition:** Anzahl der je Jahr beantragten Unternehmensinsolvenzen. Gezählt wird der Zugang nach der ersten Entscheidung des Insolvenzgerichts; enthalten sind eröffnete Verfahren, mangels Masse abgelehnte Anträge und angenommene Schuldenbereinigungspläne. Nicht enthalten: Verbraucherinsolvenzen, Verfahren ehemals Selbstständiger und Nachtragsverfahren.
+**Quelle:** Destatis, Insolvenzstatistik, Tabelle 52411 „Insolvenzen nach Jahren“; Pressemitteilung Nr. 085 vom 13.03.2026.
+**URL:** https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/Gewerbemeldungen-Insolvenzen/Tabellen/lrins01.html — https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_085_52411.html
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Tiefpunkt 2021 mit 13 993 Verfahren, danach +22,1 % (2023), +22,4 % (2024) und +10,3 % (2025) auf 24 064 – der höchste Wert seit 2014 (24 085). 2020/2021 durch die ausgesetzte Insolvenzantragspflicht und Nachholeffekte verzerrt. Tabellenstand 13.03.2026; die Jahreswerte können von älteren Veröffentlichungen abweichen.
+
+## 30. Auftragseingang Verarbeitendes Gewerbe (`orders-manufacturing`)
+**Definition:** Volumenindex des Auftragseingangs (preisbereinigt, in Preisen des Basisjahres 2021) für ausgewählte Wirtschaftszweige des Verarbeitenden Gewerbes, Jahresmittel, 2015 = 100.
+**Quelle:** Destatis, Volumenindex des Auftragseingangs (2021=100), Monatswerte aus der Interaktiv-Grafik; Gegenprobe Tabelle kae211.
+**URL:** https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Industrie-Verarbeitendes-Gewerbe/_Grafik/_Interaktiv/auftragseingangsindex.html — https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Auftragseingang/kae211.html
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Jahreswert = Mittel der kalender- und saisonbereinigten Monatswerte (X13 JDemetra+); die Abweichung zu den Jahresmitteln der Originalwerte liegt 2021–2025 unter 0,5 %. Umbasierung von 2021=100 auf 2015=100 mit Faktor 100/89,22 (Jahresmittel 2015). Chartdaten bis Oktober 2026. Der Index deckt „ausgewählte Wirtschaftszweige“ des Abschnitts C ab, nicht alle Branchen.
+
 ---
 
 ## Nicht verwendet bzw. nicht verifizierbar
+- **GENESIS-Online-Export-API:** Für die Tabellen 42153 (Produktion) und 52411 (Insolvenzen) war die REST-Schnittstelle am 7. Dezember 2026 nicht erreichbar (Timeout). Die Produktionsreihe stammt deshalb aus Eurostat, die Insolvenzzahlen direkt aus der Destatis-Tabelle `lrins01`.
 - **Nationaler VPI 2015–2020:** Für den VPI liegt keine frei abrufbare HTML-Jahresreihe 2015–2020 vor (GENESIS nur interaktiv); deshalb durchgängig HVPI.
 - **BA-Arbeitslosenquote:** Nicht als eigene Reihe abgerufen; die BA-Statistikseite war zum Abrufzeitpunkt nicht erreichbar (404). Ersatz: Eurostat/ILO-Quote (siehe 5).
 - **Umsatzreihen der Teilsektoren:** Keine konsistente 10-Jahres-Reihe aus einer Quelle; stattdessen Beschäftigung (siehe 17–20).

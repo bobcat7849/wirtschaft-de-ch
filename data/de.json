@@ -1351,6 +1351,276 @@
       "source": "Eurostat (nrg_ind_id)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table?lang=de",
       "note": "Anteil der Nettoimporte am Bruttoinlandsverbrauch aller Energieträger (siec TOTAL). 2025 noch nicht veröffentlicht."
+    },
+    {
+      "id": "industrial-production-index",
+      "name": "Produktionsindex Verarbeitendes Gewerbe (ohne Energie)",
+      "unit": "Index 2015=100",
+      "series": [
+        {
+          "year": 2015,
+          "value": 100.0
+        },
+        {
+          "year": 2016,
+          "value": 101.1
+        },
+        {
+          "year": 2017,
+          "value": 103.8
+        },
+        {
+          "year": 2018,
+          "value": 105.0
+        },
+        {
+          "year": 2019,
+          "value": 101.7
+        },
+        {
+          "year": 2020,
+          "value": 92.6
+        },
+        {
+          "year": 2021,
+          "value": 97.1
+        },
+        {
+          "year": 2022,
+          "value": 96.9
+        },
+        {
+          "year": 2023,
+          "value": 95.8
+        },
+        {
+          "year": 2024,
+          "value": 91.2
+        },
+        {
+          "year": 2025,
+          "value": 90.2
+        }
+      ],
+      "source": "Destatis (Produktionsindex), via Eurostat sts_inpr_a",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_a/default/table?lang=de",
+      "note": "Volumenindex (preisbereinigt) des Verarbeitenden Gewerbes (WZ 2008 Abschnitt C, ohne Energieversorgung D), Jahresdurchschnitt der unbereinigten Monatswerte. Offizielle Reihe auf Basis 2021=100, mit Faktor 100/103 auf 2015=100 umbasiert; die eingestellte 2015=100-Reihe weicht um höchstens 0,2 Indexpunkte ab. Datenstand 05.12.2026."
+    },
+    {
+      "id": "electricity-price-industry",
+      "name": "Strompreis Industrie (ohne Steuern und Abgaben)",
+      "unit": "ct/kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 6.96
+        },
+        {
+          "year": 2016,
+          "value": 6.74
+        },
+        {
+          "year": 2017,
+          "value": 6.37
+        },
+        {
+          "year": 2018,
+          "value": 6.36
+        },
+        {
+          "year": 2019,
+          "value": 6.7
+        },
+        {
+          "year": 2020,
+          "value": 7.19
+        },
+        {
+          "year": 2021,
+          "value": 8.16
+        },
+        {
+          "year": 2022,
+          "value": 15.85
+        },
+        {
+          "year": 2023,
+          "value": 17.98
+        },
+        {
+          "year": 2024,
+          "value": 17.79
+        },
+        {
+          "year": 2025,
+          "value": 16.06
+        }
+      ],
+      "source": "Eurostat (nrg_pc_205), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de",
+      "note": "Band ID (2 000-19 999 MWh/Jahr), Jahresmittel aus den beiden Halbjahreswerten. Abgrenzung tax=X_TAX: ohne alle Steuern und Abgaben (inkl. Stromsteuer und Umlagen), mit Netzentgelten und Beschaffung. Mit allen Steuern und Abgaben 2023: 25,4 ct/kWh. Datenstand 19.10.2026."
+    },
+    {
+      "id": "electricity-price-household",
+      "name": "Strompreis Haushalte (ohne Steuern und Abgaben)",
+      "unit": "ct/kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 14.29
+        },
+        {
+          "year": 2016,
+          "value": 13.85
+        },
+        {
+          "year": 2017,
+          "value": 13.86
+        },
+        {
+          "year": 2018,
+          "value": 13.79
+        },
+        {
+          "year": 2019,
+          "value": 13.97
+        },
+        {
+          "year": 2020,
+          "value": 14.41
+        },
+        {
+          "year": 2021,
+          "value": 15.79
+        },
+        {
+          "year": 2022,
+          "value": 21.16
+        },
+        {
+          "year": 2023,
+          "value": 29.28
+        },
+        {
+          "year": 2024,
+          "value": 28.02
+        },
+        {
+          "year": 2025,
+          "value": 26.12
+        }
+      ],
+      "source": "Eurostat (nrg_pc_204), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=de",
+      "note": "Band DC (2 500-4 999 kWh/Jahr), Jahresmittel aus den beiden Halbjahreswerten. Gleiche Abgrenzung wie Industrie: tax=X_TAX, ohne Mehrwertsteuer und alle Abgaben/Umlagen, mit Netzentgelten. Mit allen Steuern und Abgaben 2023: 40,7 ct/kWh, 2025: 38,5 ct/kWh. Datenstand 19.10.2026."
+    },
+    {
+      "id": "insolvencies-companies",
+      "name": "Unternehmensinsolvenzen",
+      "unit": "Verfahren",
+      "series": [
+        {
+          "year": 2015,
+          "value": 23101
+        },
+        {
+          "year": 2016,
+          "value": 21518
+        },
+        {
+          "year": 2017,
+          "value": 20093
+        },
+        {
+          "year": 2018,
+          "value": 19302
+        },
+        {
+          "year": 2019,
+          "value": 18749
+        },
+        {
+          "year": 2020,
+          "value": 15841
+        },
+        {
+          "year": 2021,
+          "value": 13993
+        },
+        {
+          "year": 2022,
+          "value": 14590
+        },
+        {
+          "year": 2023,
+          "value": 17814
+        },
+        {
+          "year": 2024,
+          "value": 21812
+        },
+        {
+          "year": 2025,
+          "value": 24064
+        }
+      ],
+      "source": "Destatis (Insolvenzstatistik, Tabelle 52411)",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/Gewerbemeldungen-Insolvenzen/Tabellen/lrins01.html",
+      "note": "Beantragte Unternehmensinsolvenzen (eröffnete Verfahren, mangels Masse abgelehnte Anträge, angenommene Schuldenbereinigungspläne), Zählung nach erster Gerichtsentscheidung. Ohne Verbraucherinsolvenzen, ohne Verfahren ehemals Selbstständiger, ohne Nachtragsverfahren. Tiefpunkt 2021, Anstieg ab 2022; 2025 höchster Wert seit 2014. Stand 13.03.2026."
+    },
+    {
+      "id": "orders-manufacturing",
+      "name": "Auftragseingang Verarbeitendes Gewerbe (real)",
+      "unit": "Index 2015=100",
+      "series": [
+        {
+          "year": 2015,
+          "value": 100.0
+        },
+        {
+          "year": 2016,
+          "value": 101.5
+        },
+        {
+          "year": 2017,
+          "value": 107.7
+        },
+        {
+          "year": 2018,
+          "value": 108.2
+        },
+        {
+          "year": 2019,
+          "value": 101.9
+        },
+        {
+          "year": 2020,
+          "value": 94.7
+        },
+        {
+          "year": 2021,
+          "value": 111.5
+        },
+        {
+          "year": 2022,
+          "value": 106.4
+        },
+        {
+          "year": 2023,
+          "value": 99.4
+        },
+        {
+          "year": 2024,
+          "value": 95.9
+        },
+        {
+          "year": 2025,
+          "value": 98.6
+        }
+      ],
+      "source": "Destatis (Volumenindex des Auftragseingangs, Monatswerte)",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Industrie-Verarbeitendes-Gewerbe/_Grafik/_Interaktiv/auftragseingangsindex.html",
+      "note": "Volumenindex (preisbereinigt, in Preisen des Basisjahres 2021) für ausgewählte Wirtschaftszweige des Verarbeitenden Gewerbes. Jahresmittel der kalender- und saisonbereinigten Monatswerte (X13 JDemetra+), von 2021=100 auf 2015=100 umbasiert (Faktor 100/89,22). Abweichung zu Jahresmitteln der Originalwerte unter 0,5 %. Chartdaten bis Oktober 2026."
     }
   ]
 }

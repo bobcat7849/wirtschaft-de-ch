@@ -1351,6 +1351,222 @@
       "source": "BFS – Ausfuhr und Einfuhr elektrischer Energie (Daten BFE/Swissgrid)",
       "sourceUrl": "https://www.statistik.admin.ch/de/asset/36758954",
       "note": "Einfuhr minus Ausfuhr (physikalisch, Kalenderjahr). Positiv = Nettoimport, negativ = Nettoexport."
+    },
+    {
+      "id": "industrial-production-index",
+      "name": "Produktionsindex Verarbeitendes Gewerbe",
+      "unit": "Index 2015 = 100",
+      "series": [
+        {
+          "year": 2015,
+          "value": 100.0
+        },
+        {
+          "year": 2016,
+          "value": 100.5
+        },
+        {
+          "year": 2017,
+          "value": 106.5
+        },
+        {
+          "year": 2018,
+          "value": 111.5
+        },
+        {
+          "year": 2019,
+          "value": 115.9
+        },
+        {
+          "year": 2020,
+          "value": 111.9
+        },
+        {
+          "year": 2021,
+          "value": 123.3
+        },
+        {
+          "year": 2022,
+          "value": 132.1
+        },
+        {
+          "year": 2023,
+          "value": 132.2
+        },
+        {
+          "year": 2024,
+          "value": 134.1
+        },
+        {
+          "year": 2025,
+          "value": 140.3
+        }
+      ],
+      "source": "BFS – Produktionsindex (Monatsindizes in der Industrie)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/je-d-06.03.01.02.01-00",
+      "note": "Jahresdurchschnitt der unbereinigten Monatsindizes (BFS-Basis Jahresdurchschnitt 2021 = 100), auf 2015 = 100 umbasiert. Aggregat C (NOGA 10–33, Verarbeitendes Gewerbe), passend zur DE-Reihe; BFS-Headline B–E (Industrie ohne Bau, inkl. Energieversorgung) liegt 2025 bei 135,0. Bau (F) in beiden Reihen nicht enthalten. Publikation 19.11.2026."
+    },
+    {
+      "id": "electricity-price-household",
+      "name": "Strompreis Haushalt (Median)",
+      "unit": "Rp./kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 20.57
+        },
+        {
+          "year": 2016,
+          "value": 20.64
+        },
+        {
+          "year": 2017,
+          "value": 20.06
+        },
+        {
+          "year": 2018,
+          "value": 20.99
+        },
+        {
+          "year": 2019,
+          "value": 20.54
+        },
+        {
+          "year": 2020,
+          "value": 20.71
+        },
+        {
+          "year": 2021,
+          "value": 20.47
+        },
+        {
+          "year": 2022,
+          "value": 21.16
+        },
+        {
+          "year": 2023,
+          "value": 27.2
+        },
+        {
+          "year": 2024,
+          "value": 32.14
+        },
+        {
+          "year": 2025,
+          "value": 29.0
+        }
+      ],
+      "source": "ElCom – Strompreis-Übersicht, Median Standardprodukt",
+      "sourceUrl": "https://energy.ld.admin.ch/elcom/electricityprice-swiss",
+      "note": "ElCom-Kategorie H4 (4 500 kWh/Jahr, Netzebene 7; nächste ElCom-Stufe zu 5 MWh), Median aller Netzbetreiber, Standardprodukt. Inkl. Netznutzung, Energie, Abgaben an die Gemeinwesen und Netzzuschlag; exkl. Mehrwertsteuer. Abgrenzung über alle Jahre konstant."
+    },
+    {
+      "id": "electricity-price-industry",
+      "name": "Strompreis Industrie (Median)",
+      "unit": "Rp./kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 16.87
+        },
+        {
+          "year": 2016,
+          "value": 16.35
+        },
+        {
+          "year": 2017,
+          "value": 16.13
+        },
+        {
+          "year": 2018,
+          "value": 16.89
+        },
+        {
+          "year": 2019,
+          "value": 17.36
+        },
+        {
+          "year": 2020,
+          "value": 17.77
+        },
+        {
+          "year": 2021,
+          "value": 17.62
+        },
+        {
+          "year": 2022,
+          "value": 18.19
+        },
+        {
+          "year": 2023,
+          "value": 23.97
+        },
+        {
+          "year": 2024,
+          "value": 28.66
+        },
+        {
+          "year": 2025,
+          "value": 25.67
+        }
+      ],
+      "source": "ElCom – Strompreis-Übersicht, Median Standardprodukt",
+      "sourceUrl": "https://energy.ld.admin.ch/elcom/electricityprice-swiss",
+      "note": "ElCom-Kategorie C4 (500 000 kWh/Jahr = 500 MWh, max. 150 kW, Niederspannung/Netzebene 7), Median aller Netzbetreiber, Standardprodukt. Inkl. Netznutzung, Energie, Abgaben an die Gemeinwesen und Netzzuschlag; exkl. Mehrwertsteuer. Abgrenzung über alle Jahre konstant."
+    },
+    {
+      "id": "insolvencies-companies",
+      "name": "Konkurseröffnungen von Unternehmen",
+      "unit": "Anzahl",
+      "series": [
+        {
+          "year": 2015,
+          "value": 6012
+        },
+        {
+          "year": 2016,
+          "value": 6027
+        },
+        {
+          "year": 2017,
+          "value": 6339
+        },
+        {
+          "year": 2018,
+          "value": 6519
+        },
+        {
+          "year": 2019,
+          "value": 6379
+        },
+        {
+          "year": 2020,
+          "value": 5144
+        },
+        {
+          "year": 2021,
+          "value": 5434
+        },
+        {
+          "year": 2022,
+          "value": 6640
+        },
+        {
+          "year": 2023,
+          "value": 6952
+        },
+        {
+          "year": 2024,
+          "value": 7743
+        },
+        {
+          "year": 2025,
+          "value": 12485
+        }
+      ],
+      "source": "BFS – Betreibungs- und Konkursstatistik",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/je-d-06.02.03.12",
+      "note": "Eröffnete Konkurse gemäss SchKG von Unternehmen; ohne Privatkonkurse (Art. 191 SchKG), ohne Auflösungsverfahren nach Art. 731b OR, ohne ausgeschlagene/überschuldete Erbschaften und ohne Betreibungsamtskonkurse. Bruch 2025: revidierter Fragebogen (Weisung Nr. 10) und seit 1.1.2025 Konkursbegehren auch bei unbezahlten öffentlich-rechtlichen Forderungen; +61,2 % gegenüber 2024, laut BFS grossenteils rechtlich bedingt. Frühere Gesamtzahlen (z. B. 17 036 für 2024) zählen breiter und sind nicht vergleichbar."
     }
   ]
 }

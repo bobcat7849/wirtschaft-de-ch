@@ -1,7 +1,7 @@
 # Wirtschaftsdaten Schweiz 2015–2025 — Quellen und Definitionen
 
-Alle Werte in `ch.json` wurden am **6. Dezember 2026** direkt bei der jeweiligen Primärquelle
-abgerufen (BFS, SECO, SNB, EFV). Es wurden keine Zahlen aus dem Gedächtnis ergänzt.
+Alle Werte in `ch.json` wurden am **6. und 7. Dezember 2026** direkt bei der jeweiligen Primärquelle
+abgerufen (BFS, SECO, SNB, EFV, ElCom). Es wurden keine Zahlen aus dem Gedächtnis ergänzt.
 Wo eine Kennzahl nicht verifizierbar war, steht in der Reihe `null` und die Lücke ist unten
 unter „Weggelassen / nicht verifizierbar" begründet.
 
@@ -136,6 +136,18 @@ Besonderheiten: **Bruch 2019** — Wechsel der Erhebungsgrundlage; die Zahl der 
 Landwirtschaft Erwerbstätigen fällt von 152 437 (2018) auf 132 736 (2019). Der Strukturwandel
 ist real, der Sprung ist aber teilweise methodisch.
 
+### Produktionsindex Verarbeitendes Gewerbe (`industrial-production-index`, Index 2015 = 100)
+Definition: Produktionsindex des verarbeitenden Gewerbes (NOGA-Abschnitt C, 10–33),
+Jahresdurchschnitt der unbereinigten Monatsindizes, umbasiert auf 2015 = 100.
+Quelle: BFS, Produktionsindex, Tabelle „Monatliche Entwicklung in der Industrie – unbereinigt"
+(BFS-Nr. je-d-06.03.01.02.01-00), Publikation 19.11.2026; Basis Jahresdurchschnitt 2021 = 100.
+URL: https://www.statistik.admin.ch/de/asset/je-d-06.03.01.02.01-00
+Abruf: 07.12.2026 (DAM-Asset 37030894).
+Besonderheiten: Jahreswerte = Mittel der zwölf Monatswerte, selbst berechnet und auf 2015 = 100
+umbasiert; 2025 vollständig. Aggregat C entspricht der DE-Reihe „Verarbeitendes Gewerbe"; die
+BFS-Headline B–E (Industrie ohne Bau, inkl. Energieversorgung) liegt 2025 bei 135,0. Bau (F) ist
+in beiden Reihen nicht enthalten.
+
 ## Aussenhandel
 
 ### Warenausfuhren (`exports-goods`, Mrd. CHF)
@@ -198,6 +210,24 @@ Die grossen Verschiebungen 2024→2025 (USA und UK stark höher, China tiefer) g
 mit dem Sprung der Warengruppe „Metalle und Metallerzeugnisse (inkl. Gold)" von 114,6 auf
 177,4 Mrd. einher; eine Zerlegung nach Gold und Nicht-Gold liegt in dieser Tabelle nicht vor.
 
+## Insolvenzen
+
+### Konkurseröffnungen von Unternehmen (`insolvencies-companies`, Anzahl)
+Definition: Eröffnete Konkursverfahren gemäss SchKG gegen Unternehmen (Tabellenzeile „davon
+Konkurse gemäss SchKG von Unternehmen"). Nicht enthalten: Privatkonkurse (Art. 191 SchKG),
+Auflösungsverfahren nach Art. 731b OR, ausgeschlagene oder überschuldete Erbschaften sowie
+Betreibungsamtskonkurse.
+Quelle: BFS, Betreibungs- und Konkursstatistik, Tabelle „Konkursverfahren"
+(BFS-Nr. je-d-06.02.03.12), Aktualisierung 21.05.2026.
+URL: https://www.statistik.admin.ch/de/asset/je-d-06.02.03.12
+Abruf: 07.12.2026 (DAM-Asset 36588848).
+Besonderheiten: **Bruch 2025** — revidierter Fragebogen (Weisung Nr. 10 der Oberaufsicht
+Schuldbetreibung und Konkurs) und seit 1.1.2025 Konkursbegehren auch bei unbezahlten
+öffentlich-rechtlichen Forderungen; 2025 = 12 485 Unternehmen (+61,2 %), laut BFS grossenteils
+rechtlich bedingt und nicht als konjunktureller Anstieg lesbar. Die früher publizierten
+Gesamtzahlen (z. B. 2024: 17 036) zählen breiter (inkl. Betreibungsamtskonkurse) und sind nicht
+vergleichbar.
+
 ## Energie
 
 ### Stromerzeugung nach Quellen (`electricity-hydro-share`, `electricity-nuclear-share`,
@@ -222,6 +252,33 @@ URL: https://www.statistik.admin.ch/de/asset/36758954
 Besonderheiten: Die Schweiz ist im Sommer Nettoexporteur und im Winter Nettoimporteur; der
 Jahressaldo wechselt häufig das Vorzeichen. 2024 Nettoexport von 14,4 TWh (viel Wasser- und
 Kernkraft), 2025 praktisch ausgeglichen (Einfuhr 30,7 TWh, Ausfuhr 30,7 TWh).
+
+### Strompreise Haushalt und Industrie (`electricity-price-household`, `electricity-price-industry`, Rp./kWh)
+Definition: Median des Strompreises in der Grundversorgung (Standardprodukt), in Rp./kWh,
+inkl. Netznutzung, Energie, Abgaben an die Gemeinwesen und Netzzuschlag, exkl. Mehrwertsteuer.
+Haushalt = ElCom-Kategorie H4 (4 500 kWh/Jahr, Netzebene 7; nächste ElCom-Stufe zu 5 MWh).
+Industrie = ElCom-Kategorie C4 (500 000 kWh/Jahr = 500 MWh, max. 150 kW, Niederspannung,
+Netzebene 7).
+Quelle: ElCom, „Median Strompreis für die Schweiz" (Tarifdaten der Strompreis-Übersicht),
+LINDAS-Cube `electricityprice-swiss`, Stand 06.12.2026, Tarifjahre ab 2011.
+URL: https://energy.ld.admin.ch/elcom/electricityprice-swiss (Abfrage via
+https://cached.lindas.admin.ch/query); Übersicht: https://www.elcom.admin.ch/de/tarifdaten-und-visualisierungen
+Abruf: 07.12.2026.
+Besonderheiten: Abgrenzung über alle Jahre konstant (Standardprodukt, Median, exkl. MwSt).
+2023/2024 Hochpreisphase, 2025 Rückgang. Kontrollwerte: H4 2024 = 32,14 und 2025 = 29,00
+Rp./kWh (ElCom-Medienmitteilungen). Ein 5-MWh-Haushaltsprofil führt die ElCom nicht; H4 ist die
+nächstliegende Kategorie. Ab Tarifjahr 2026 weist die ElCom die Messkosten separat aus; die Reihe
+endet hier 2025. Massgebend ist der aktuelle Datenstand (06.12.2026); ältere Medienmitteilungen
+nennen für einzelne Vorjahre leicht abweichende Werte.
+
+## Nicht verfügbar
+
+### Auftragseingang Verarbeitendes Gewerbe (`orders-manufacturing`)
+Keine schweizerische maschinenlesbare Auftragsreihe für 2015–2025. Die BFS-Industriestatistik
+erhebt Produktion und Umsatz, nicht Auftragseingänge; die frühere BFS-Tabelle „Vierteljährliche
+Entwicklung im sekundären Sektor – Auftragseingang und Auftragsbestand"
+(BFS-Nr. je-d-06.03.01.01.99) wurde 2018 eingestellt und endet 2017/IV. Eine aktuelle Jahresreihe
+existiert daher nicht; es wird kein Indikator angelegt.
 
 ## Weggelassen / nicht verifizierbar
 

@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f7f8fa">
   <title>Wirtschaft im Vergleich: Deutschland &amp; Schweiz — 10 Jahre in Zahlen</title>
-  <meta name="description" content="Kennzahlen 2015–2025 für Deutschland und die Schweiz: Wachstum, Inflation, Arbeitsmarkt, Geldpolitik, Staatshaushalt, Sektoren und Außenhandel.">
+  <meta name="description" content="Kennzahlen 2015–2025 für Deutschland und die Schweiz: Wachstum, Inflation, Arbeitsmarkt, Geldpolitik, Staatshaushalt, Sektoren, Standort &amp; Strukturwandel und Außenhandel.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f7f8fa'/%3E%3Crect x='7' y='15' width='7' height='10' fill='%231f3a6e'/%3E%3Crect x='18' y='8' width='7' height='17' fill='%23b4232a'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
@@ -129,6 +129,65 @@
       <p class="footnote">Anteile an der Bruttowertschöpfung, nicht am BIP. Die Schweizer Tabelle endet 2024; deshalb bleibt der Balken für 2025 leer.</p>
     </section>
 
+    <section aria-labelledby="h-standort">
+      <h2 id="h-standort">Standort &amp; Strukturwandel</h2>
+      <p class="explain">Die Industrieproduktion ist der zentrale Gradmesser des Strukturwandels. Deutschland liegt seit 2019 flach und sinkt zuletzt unter 100, die Schweiz steigt dagegen fast stetig bis auf rund 140 Indexpunkte.</p>
+      <div class="chart-card">
+        <h3 class="chart-title">Industrieproduktion DE vs. CH</h3>
+        <div class="chart-box">
+          <canvas id="chart-production" role="img" aria-label="Liniendiagramm: Produktionsindex des Verarbeitenden Gewerbes in Deutschland und der Schweiz 2015 bis 2025, Index 2015 gleich 100"></canvas>
+        </div>
+        <p class="footnote">Deutschland: Destatis, Produktionsindex Verarbeitendes Gewerbe (ohne Energie). Schweiz: BFS, Aggregat C (NOGA 10–33), auf 2015 = 100 umbasiert.</p>
+      </div>
+
+      <p class="explain">Strompreise für Haushalte und Industrie. Die Einheiten sind gleichwertig: Cent und Rappen pro Kilowattstunde.</p>
+      <div class="chart-card">
+        <h3 class="chart-title">Strompreise</h3>
+        <div class="chart-grid">
+          <div>
+            <p class="chart-title">Haushalte</p>
+            <div class="chart-box chart-box-sm">
+              <canvas id="chart-power-household" role="img" aria-label="Liniendiagramm: Strompreis für Haushalte in Deutschland in Cent und in der Schweiz in Rappen pro Kilowattstunde 2015 bis 2025"></canvas>
+            </div>
+          </div>
+          <div>
+            <p class="chart-title">Industrie</p>
+            <div class="chart-box chart-box-sm">
+              <canvas id="chart-power-industry" role="img" aria-label="Liniendiagramm: Strompreis für die Industrie in Deutschland in Cent und in der Schweiz in Rappen pro Kilowattstunde 2015 bis 2025"></canvas>
+            </div>
+          </div>
+        </div>
+        <p class="footnote">Vergleichbarkeits-Brecher: Deutschland ohne Steuern und Abgaben (Eurostat, ohne Stromsteuer und Umlagen), die Schweiz inklusive Abgaben an die Gemeinwesen und Netzzuschlag, aber ohne Mehrwertsteuer. Die Niveaus sind deshalb nur eingeschränkt vergleichbar, der Verlauf ist es.</p>
+      </div>
+
+      <p class="explain">Unternehmensinsolvenzen in absoluten Zahlen. In Deutschland steigt die Zahl ab 2022 massiv, in der Schweiz springt sie 2025 um 61 Prozent nach oben.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Unternehmensinsolvenzen</h3>
+          <div class="chart-box">
+            <canvas id="chart-insolvencies" role="img" aria-label="Liniendiagramm: Anzahl der Unternehmensinsolvenzen in Deutschland und der Schweiz 2015 bis 2025"></canvas>
+          </div>
+          <p class="footnote">Absolute Anzahl Verfahren; die Länder sind unterschiedlich gross, die Niveaus nicht direkt vergleichbar. Deutschland ohne Verbraucher- und Nachtragsverfahren, Schweiz ohne Privatkonkurse.</p>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Auftragseingang Verarbeitendes Gewerbe (Schweiz: keine vergleichbare Reihe)</h3>
+          <div class="chart-box">
+            <canvas id="chart-orders" role="img" aria-label="Liniendiagramm: realer Auftragseingang im Verarbeitenden Gewerbe Deutschlands 2015 bis 2025, Index 2015 gleich 100"></canvas>
+          </div>
+          <p class="footnote">Deutschland: Destatis, realer Auftragseingang, Index 2015 = 100. Die Schweiz erhebt keine vergleichbare Reihe.</p>
+        </div>
+      </div>
+
+      <p class="explain">BIP je Einwohner in jeweiligen Preisen. Deutschland in Euro, die Schweiz in Franken; der Verlauf lässt sich vergleichen, die Niveaus nicht.</p>
+      <div class="chart-card">
+        <h3 class="chart-title">BIP pro Kopf</h3>
+        <div class="chart-box">
+          <canvas id="chart-gdp-per-capita" role="img" aria-label="Liniendiagramm: BIP je Einwohner in Deutschland in Euro und in der Schweiz in Franken 2015 bis 2025"></canvas>
+        </div>
+        <p class="footnote">Keine Währungsumrechnung: Deutschland in EUR, Schweiz in CHF. Währung und Preisniveau unterscheiden sich; vergleichbar ist der Verlauf, nicht das Niveau.</p>
+      </div>
+    </section>
+
     <section aria-labelledby="h-handel">
       <h2 id="h-handel">Außenhandel</h2>
       <p class="explain">Exporte in Landeswährung und Exportquote. Die Schweizer Reihe enthält Gold, was 2025 stark verzerrt.</p>
@@ -154,6 +213,7 @@
       <ul>
         <li><strong>Schweizer VGR-Revision 2025:</strong> Das BFS hat die Volkswirtschaftliche Gesamtrechnung total revidiert. Alle BIP-Werte folgen der neuen Reihe; ältere Publikationen weichen ab.</li>
         <li><strong>Schuldenbruch Bund 2023:</strong> Das neue Rechnungsmodell (FHG-Revision) hebt die ausgewiesenen Nettoschulden des Bundes von 10,1 % auf 16,9 % des BIP.</li>
+        <li><strong>Insolvenzbruch Schweiz 2025:</strong> Revidierter Fragebogen und seit 1.1.2025 Konkursbegehren auch bei unbezahlten öffentlich-rechtlichen Forderungen. Die Konkurse steigen um 61,2 % auf 12&nbsp;485; frühere Gesamtzahlen zählen breiter und sind nicht vergleichbar.</li>
         <li><strong>Beschäftigungsbruch 2019:</strong> Die Schweizer Erwerbstätigenstatistik wechselte die Erhebungsgrundlage; die Landwirtschaft fiel von 152&nbsp;000 auf 133&nbsp;000 Erwerbstätige.</li>
         <li><strong>Zwei Inflationsmaße:</strong> Deutschland nutzt den HVPI (2025: 2,3 %), der nationale VPI liegt bei 2,2 %. Die Schweiz nutzt den LIK.</li>
         <li><strong>2025 ist vorläufig:</strong> Viele Werte sind erste Schätzungen und können revidiert werden. Für die Schweizer Sektoren fehlen 2025 noch die Daten.</li>
