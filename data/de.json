@@ -1083,60 +1083,6 @@
       "note": "WZ 21. Sprung 2018 durch SBS-Revision. 2025 noch nicht veröffentlicht."
     },
     {
-      "id": "exports-goods-services",
-      "name": "Exporte (Waren und Dienstleistungen)",
-      "unit": "Mrd. EUR",
-      "series": [
-        {
-          "year": 2015,
-          "value": 1315.20
-        },
-        {
-          "year": 2016,
-          "value": 1331.03
-        },
-        {
-          "year": 2017,
-          "value": 1407.56
-        },
-        {
-          "year": 2018,
-          "value": 1460.41
-        },
-        {
-          "year": 2019,
-          "value": 1499.00
-        },
-        {
-          "year": 2020,
-          "value": 1351.41
-        },
-        {
-          "year": 2021,
-          "value": 1567.34
-        },
-        {
-          "year": 2022,
-          "value": 1822.96
-        },
-        {
-          "year": 2023,
-          "value": 1826.63
-        },
-        {
-          "year": 2024,
-          "value": 1812.29
-        },
-        {
-          "year": 2025,
-          "value": 1815.98
-        }
-      ],
-      "source": "Destatis (VGR, Verwendung des BIP)",
-      "sourceUrl": "https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html",
-      "note": "In jeweiligen Preisen, VGR-Abgrenzung (inkl. Dienstleistungen). Warenausfuhren nach Außenhandelsstatistik 2025: 1 569,6 Mrd. EUR. Wichtigste Exportziele 2025 (Waren, vorläufig): USA 147,1; Frankreich 117,4; Niederlande 112,5; China 81,3 Mrd. EUR. Wichtigster Handelspartner insgesamt: China (251,8 Mrd. EUR Umsatz), dann USA (240,5), Niederlande (209,1)."
-    },
-    {
       "id": "export-quote",
       "name": "Exportquote",
       "unit": "% des BIP",
@@ -1730,6 +1676,384 @@
       "source": "Eurostat (prc_ppp_ind, EXP_PPS_EU27_2020_HAB)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table?lang=de",
       "note": "Absolute Kaufkraftstandards je Einwohner (1 PPS = 1 EUR EU27-Durchschnitt), Referenz EU27_2020, kein Index. 2024 vorläufig; 2025 noch nicht veröffentlicht. Dieselbe Tabelle enthält die Schweiz (2024: 60 000 PPS), daher gleiche PPP-Basis für den DE/CH-Vergleich; die Absolutwerte beruhen auf einem älteren VGR-Stand (2024: 4 305 Mrd. EUR)."
+    },
+    {
+      "id": "electricity-price-household-incl-taxes",
+      "name": "Strompreis Haushalte (inkl. Steuern und Abgaben)",
+      "unit": "ct/kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 29.49
+        },
+        {
+          "year": 2016,
+          "value": 29.73
+        },
+        {
+          "year": 2017,
+          "value": 30.48
+        },
+        {
+          "year": 2018,
+          "value": 29.94
+        },
+        {
+          "year": 2019,
+          "value": 29.83
+        },
+        {
+          "year": 2020,
+          "value": 30.25
+        },
+        {
+          "year": 2021,
+          "value": 32.14
+        },
+        {
+          "year": 2022,
+          "value": 33.18
+        },
+        {
+          "year": 2023,
+          "value": 40.73
+        },
+        {
+          "year": 2024,
+          "value": 39.47
+        },
+        {
+          "year": 2025,
+          "value": 38.52
+        }
+      ],
+      "source": "Eurostat (nrg_pc_204), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=de",
+      "note": "Band DC (2 500-4 999 kWh/Jahr), Jahresmittel aus den beiden Halbjahreswerten, tax=I_TAX: inklusive Stromsteuer, Umlagen, Konzessionsabgabe, Netzentgelten und Mehrwertsteuer. Datenstand 19.10.2026. Die CH-ElCom-Reihe enthält alle Abgaben, aber keine Mehrwertsteuer; für den steuer- und abgabengleichen Vergleich dient Eurostat tax=X_VAT (2025: 32,38 ct/kWh)."
+    },
+    {
+      "id": "electricity-price-industry-incl-taxes",
+      "name": "Strompreis Industrie (inkl. Steuern und Abgaben)",
+      "unit": "ct/kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 19.7
+        },
+        {
+          "year": 2016,
+          "value": 19.66
+        },
+        {
+          "year": 2017,
+          "value": 19.88
+        },
+        {
+          "year": 2018,
+          "value": 19.77
+        },
+        {
+          "year": 2019,
+          "value": 20.13
+        },
+        {
+          "year": 2020,
+          "value": 21.81
+        },
+        {
+          "year": 2021,
+          "value": 22.69
+        },
+        {
+          "year": 2022,
+          "value": 25.7
+        },
+        {
+          "year": 2023,
+          "value": 26.81
+        },
+        {
+          "year": 2024,
+          "value": 28.16
+        },
+        {
+          "year": 2025,
+          "value": 27.34
+        }
+      ],
+      "source": "Eurostat (nrg_pc_205), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de",
+      "note": "Band IC (500-1 999 MWh/Jahr), Jahresmittel aus den beiden Halbjahreswerten, tax=I_TAX: inklusive aller Steuern und Abgaben (u. a. Stromsteuer, Umlagen). Datenstand 19.10.2026. Nicht bandgleich mit electricity-price-industry (dort Band ID); der Niveauunterschied enthält daher auch den Band-Effekt."
+    },
+    {
+      "id": "companies-count",
+      "name": "Aktive Unternehmen",
+      "unit": "Unternehmen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2408352
+        },
+        {
+          "year": 2016,
+          "value": 2467686
+        },
+        {
+          "year": 2017,
+          "value": 2504371
+        },
+        {
+          "year": 2018,
+          "value": 2600926
+        },
+        {
+          "year": 2019,
+          "value": 2592680
+        },
+        {
+          "year": 2020,
+          "value": 2485804
+        },
+        {
+          "year": 2021,
+          "value": 3154683
+        },
+        {
+          "year": 2022,
+          "value": 3159716
+        },
+        {
+          "year": 2023,
+          "value": 3185294
+        },
+        {
+          "year": 2024,
+          "value": 3236281
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (sbs_sc_ovw, sbs_sc_sca_r2), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/default/table?lang=de",
+      "note": "Jahresbestand aktiver Unternehmen: 2015-2020 Aggregat B-N_S95_X_K (ohne Finanz- und Versicherungsdienstleistungen, V11110), 2021-2024 Aggregat B-S_X_O_S94 (ohne öffentliche Verwaltung, ENT_NR). Bruch 2021: SBS-Revision und registerbasierte Grundgesamtheit, Niveau +27 % überwiegend definitorisch, Reihe nur innerhalb der beiden Abschnitte vergleichbar. 2025 noch nicht veröffentlicht. Datenstand 30.09.2026."
+    },
+    {
+      "id": "electricity-price-household-vat-only",
+      "name": "Strompreis Haushalte (ohne MwSt., mit allen übrigen Abgaben)",
+      "unit": "ct/kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 24.78
+        },
+        {
+          "year": 2016,
+          "value": 24.99
+        },
+        {
+          "year": 2017,
+          "value": 25.61
+        },
+        {
+          "year": 2018,
+          "value": 25.16
+        },
+        {
+          "year": 2019,
+          "value": 25.07
+        },
+        {
+          "year": 2020,
+          "value": 25.78
+        },
+        {
+          "year": 2021,
+          "value": 27.01
+        },
+        {
+          "year": 2022,
+          "value": 27.89
+        },
+        {
+          "year": 2023,
+          "value": 34.23
+        },
+        {
+          "year": 2024,
+          "value": 33.17
+        },
+        {
+          "year": 2025,
+          "value": 32.38
+        }
+      ],
+      "source": "Eurostat (nrg_pc_204), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=de",
+      "note": "Band DC (2 500-4 999 kWh/Jahr), Jahresmittel aus den beiden Halbjahreswerten, tax=X_VAT: ohne Mehrwertsteuer und andere erstattungsfähige Steuern, mit allen übrigen Steuern und Abgaben. Gleiche Abgrenzung wie die CH-ElCom-Reihe (alle Abgaben, exkl. MwSt); 2025 32,38 ct/kWh gegenüber 29,0 Rp./kWh. Datenstand 19.10.2026."
+    },
+    {
+      "id": "electricity-price-industry-vat-only",
+      "name": "Strompreis Industrie (ohne MwSt., mit allen übrigen Abgaben)",
+      "unit": "ct/kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 15.01
+        },
+        {
+          "year": 2016,
+          "value": 14.99
+        },
+        {
+          "year": 2017,
+          "value": 15.17
+        },
+        {
+          "year": 2018,
+          "value": 15.08
+        },
+        {
+          "year": 2019,
+          "value": 15.83
+        },
+        {
+          "year": 2020,
+          "value": 18.0
+        },
+        {
+          "year": 2021,
+          "value": 18.37
+        },
+        {
+          "year": 2022,
+          "value": 20.94
+        },
+        {
+          "year": 2023,
+          "value": 21.84
+        },
+        {
+          "year": 2024,
+          "value": 23.44
+        },
+        {
+          "year": 2025,
+          "value": 22.73
+        }
+      ],
+      "source": "Eurostat (nrg_pc_205), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de",
+      "note": "Band IC (500-1 999 MWh/Jahr), Jahresmittel aus den beiden Halbjahreswerten, tax=X_VAT: ohne Mehrwertsteuer, mit allen übrigen Steuern und Abgaben. Datenstand 19.10.2026. Nicht bandgleich mit electricity-price-industry (dort Band ID). Bei Industriekunden schliesst X_VAT auch erstattungsfähige Abgaben aus (Verhältnis zu I_TAX 2015: 1,31, 2025: 1,20), daher nur eingeschränkt die ElCom-Basis."
+    },
+    {
+      "id": "population",
+      "name": "Bevölkerung (Jahresdurchschnitt)",
+      "unit": "Personen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 81686611
+        },
+        {
+          "year": 2016,
+          "value": 82348669
+        },
+        {
+          "year": 2017,
+          "value": 82657002
+        },
+        {
+          "year": 2018,
+          "value": 82905782
+        },
+        {
+          "year": 2019,
+          "value": 83092962
+        },
+        {
+          "year": 2020,
+          "value": 83160871
+        },
+        {
+          "year": 2021,
+          "value": 83196078
+        },
+        {
+          "year": 2022,
+          "value": 83177813
+        },
+        {
+          "year": 2023,
+          "value": 83287273
+        },
+        {
+          "year": 2024,
+          "value": 83516593
+        },
+        {
+          "year": 2025,
+          "value": 83522129
+        }
+      ],
+      "source": "Eurostat (demo_gind, AVG), Ursprung Destatis",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table?lang=de",
+      "note": "Jahresdurchschnittsbevölkerung (Bevölkerungsdurchschnitt insgesamt), kein 1.1.-Stichtag. Datenstand 26.11.2026; 2025 Fortschreibung (83 522 129). Ab 2022 wirkt die Zensus-2022-Korrektur (82,7 Mio. zum Stichtag 15.05.2022), daher stagniert die Reihe 2021-2023. Dient der Normalisierung der Insolvenzen je 100 000 Einwohner."
+    },
+    {
+      "id": "electricity-price-industry-levies-no-vat",
+      "name": "Strompreis Industrie (alle Abgaben, ohne MwSt.)",
+      "unit": "ct/kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 16.55
+        },
+        {
+          "year": 2016,
+          "value": 16.52
+        },
+        {
+          "year": 2017,
+          "value": 16.71
+        },
+        {
+          "year": 2018,
+          "value": 16.61
+        },
+        {
+          "year": 2019,
+          "value": 16.91
+        },
+        {
+          "year": 2020,
+          "value": 18.56
+        },
+        {
+          "year": 2021,
+          "value": 19.06
+        },
+        {
+          "year": 2022,
+          "value": 21.6
+        },
+        {
+          "year": 2023,
+          "value": 22.53
+        },
+        {
+          "year": 2024,
+          "value": 23.66
+        },
+        {
+          "year": 2025,
+          "value": 22.97
+        }
+      ],
+      "source": "Eigene Berechnung aus Eurostat (nrg_pc_205, I_TAX, Band IC) und gesetzlichem MwSt-Satz",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de",
+      "note": "ABGELEITETE REIHE (Rechenprodukt), keine eigene Eurostat-Dimension: electricity-price-industry-incl-taxes (I_TAX, Band IC) je Halbjahr durch den damals geltenden MwSt-Faktor geteilt (1,19; 2020 H2 1,16) und gemittelt, Basis nrg_pc_205. Abgrenzung 'alle Steuern und Abgaben, ohne MwSt' = Basis der CH-ElCom-Reihe. 2020: 18,56 ct/kWh; die Alternative ÷1,19 ergäbe 18,32 ct (−1,3 %, Unterzeichnung). Basis-Datenstand 19.10.2026."
     }
   ]
 }

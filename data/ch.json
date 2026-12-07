@@ -486,7 +486,7 @@
       ],
       "source": "EFV (Nettoschulden) und BFS (BIP); Quote berechnet",
       "sourceUrl": "https://www.efv.admin.ch/de/zeitreihen",
-      "note": "Nettoschulden des Bundes (Fremdkapital minus Finanzvermögen) geteilt durch nominales BIP. Bruch 2023: neues Rechnungsmodell (Revision FHG) erhöht die ausgewiesenen Nettoschulden; EFV publiziert 2023–2025 17,0 / 16,6 / 16,1 %. Gesamtstaat (Maastricht) 2025: 24,2 %."
+      "note": "Nettoschulden des Bundes (Fremdkapital minus Finanzvermögen) geteilt durch nominales BIP. Bruch 2023: neues Rechnungsmodell (Revision FHG) erhöht die ausgewiesenen Nettoschulden; EFV publiziert 2023–2025 17,0 / 16,6 / 16,1 %. Gesamtstaat (Maastricht) siehe debt-ratio-general-government (2025: 23,4 %; ältere Taschenstatistik-Angabe 24,2 % überholt)."
     },
     {
       "id": "gva-agriculture",
@@ -919,60 +919,6 @@
       "source": "BFS – Erwerbstätigenstatistik (Inlandkonzept)",
       "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-03.02.01.08",
       "note": "Sektoren G–T. Jahresdurchschnitt."
-    },
-    {
-      "id": "exports-goods",
-      "name": "Warenausfuhren",
-      "unit": "Mrd. CHF",
-      "series": [
-        {
-          "year": 2015,
-          "value": 279.2
-        },
-        {
-          "year": 2016,
-          "value": 298.4
-        },
-        {
-          "year": 2017,
-          "value": 294.9
-        },
-        {
-          "year": 2018,
-          "value": 303.9
-        },
-        {
-          "year": 2019,
-          "value": 312
-        },
-        {
-          "year": 2020,
-          "value": 299.5
-        },
-        {
-          "year": 2021,
-          "value": 347.7
-        },
-        {
-          "year": 2022,
-          "value": 382.7
-        },
-        {
-          "year": 2023,
-          "value": 377.8
-        },
-        {
-          "year": 2024,
-          "value": 393.8
-        },
-        {
-          "year": 2025,
-          "value": 461
-        }
-      ],
-      "source": "BFS / BAZG – Aussenhandelsstatistik",
-      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
-      "note": "Total inkl. Gold und Edelmetallen. Goldbewegungen (v. a. 2024/2025) verzerren die Reihe; das konjunkturelle Total ohne Gold ist deutlich tiefer."
     },
     {
       "id": "export-share-pharma-chem",
@@ -1675,6 +1621,276 @@
       "source": "Eurostat – prc_ppp_ind (Kaufkraftparitäten, Preisniveauindizes und reale Ausgaben)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table?lang=de",
       "note": "Reale Ausgaben je Einwohner in Kaufkraftstandards (PPS, EU27 ab 2020 = 1), Kategorie BIP (ppp_cat=GDP, na_item=EXP_PPS_EU27_2020_HAB). Absolutwerte, kein Index auf den EU-Durchschnitt; Eurostat rundet auf 100 PPS. Reihe endet 2024 (Datenstand 10.07.2025), 2025 noch nicht publiziert. Gleiche Tabelle und Einheit wie die DE-Reihe."
+    },
+    {
+      "id": "debt-ratio-general-government",
+      "name": "Schuldenquote Gesamtstaat (Maastricht)",
+      "unit": "% BIP",
+      "series": [
+        {
+          "year": 2015,
+          "value": 28.5
+        },
+        {
+          "year": 2016,
+          "value": 27.5
+        },
+        {
+          "year": 2017,
+          "value": 27.1
+        },
+        {
+          "year": 2018,
+          "value": 25.1
+        },
+        {
+          "year": 2019,
+          "value": 24.6
+        },
+        {
+          "year": 2020,
+          "value": 27.1
+        },
+        {
+          "year": 2021,
+          "value": 25.6
+        },
+        {
+          "year": 2022,
+          "value": 24.5
+        },
+        {
+          "year": 2023,
+          "value": 24.2
+        },
+        {
+          "year": 2024,
+          "value": 23.7
+        },
+        {
+          "year": 2025,
+          "value": 23.4
+        }
+      ],
+      "source": "EFV – Finanzstatistik, GFS-Modell: Maastricht-Schuldenquote des Sektors Staat",
+      "sourceUrl": "https://www.data.finance.admin.ch/static/assets/datasets/fs_dashboard/main_extern.csv",
+      "note": "Bruttoschulden nach Maastricht-Definition (Nennwert) des Gesamtstaats – Bund, Kantone, Gemeinden und öffentliche Sozialversicherungen – in % des nominalen BIP. Abgrenzung Gesamtstaat, nicht nur Bund; die Reihe debt-ratio-confederation (Nettoschulden des Bundes) bleibt unverändert daneben bestehen. 2015–2025 vollständig; 2025 im EFV-Datensatz als Prognose geführt. Die früher publizierten Quoten der EFV-Taschenstatistik 2025 (2025: 24,2 %) sind mit dem aktuellen Datenstand und dem revidierten BIP überholt."
+    },
+    {
+      "id": "electricity-price-household-incl-taxes",
+      "name": "Strompreis Haushalt inkl. MwSt. (Median)",
+      "unit": "Rp./kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 22.22
+        },
+        {
+          "year": 2016,
+          "value": 22.29
+        },
+        {
+          "year": 2017,
+          "value": 21.66
+        },
+        {
+          "year": 2018,
+          "value": 22.61
+        },
+        {
+          "year": 2019,
+          "value": 22.12
+        },
+        {
+          "year": 2020,
+          "value": 22.31
+        },
+        {
+          "year": 2021,
+          "value": 22.05
+        },
+        {
+          "year": 2022,
+          "value": 22.79
+        },
+        {
+          "year": 2023,
+          "value": 29.3
+        },
+        {
+          "year": 2024,
+          "value": 34.74
+        },
+        {
+          "year": 2025,
+          "value": 31.35
+        }
+      ],
+      "source": "ElCom – Strompreis-Übersicht (Median Standardprodukt); MwSt. nach ESTV-Normalsatz aufgeschlagen",
+      "sourceUrl": "https://energy.ld.admin.ch/elcom/electricityprice-swiss",
+      "note": "ElCom-Kategorie H4 (4 500 kWh/Jahr, Netzebene 7), Median Standardprodukt, inkl. Netznutzung, Energie, Abgaben an die Gemeinwesen, Netzzuschlag und Mehrwertsteuer. Die ElCom publiziert nur Nettopreise; die MwSt. ist mit dem ESTV-Normalsatz aufgeschlagen (8,0 % 2015–2017, 7,7 % 2018–2023, 8,1 % ab 2024). Werte = electricity-price-household × (1 + Satz), gerundet auf 0,01 Rp./kWh. Entspricht der Abgrenzung «inkl. MwSt.» (Eurostat X_TAX) für den DE-Vergleich; eine amtlich publizierte Inklusiv-Reihe existiert nicht."
+    },
+    {
+      "id": "electricity-price-industry-incl-taxes",
+      "name": "Strompreis Industrie inkl. MwSt. (Median)",
+      "unit": "Rp./kWh",
+      "series": [
+        {
+          "year": 2015,
+          "value": 18.22
+        },
+        {
+          "year": 2016,
+          "value": 17.66
+        },
+        {
+          "year": 2017,
+          "value": 17.42
+        },
+        {
+          "year": 2018,
+          "value": 18.19
+        },
+        {
+          "year": 2019,
+          "value": 18.69
+        },
+        {
+          "year": 2020,
+          "value": 19.13
+        },
+        {
+          "year": 2021,
+          "value": 18.98
+        },
+        {
+          "year": 2022,
+          "value": 19.59
+        },
+        {
+          "year": 2023,
+          "value": 25.81
+        },
+        {
+          "year": 2024,
+          "value": 30.98
+        },
+        {
+          "year": 2025,
+          "value": 27.75
+        }
+      ],
+      "source": "ElCom – Strompreis-Übersicht (Median Standardprodukt); MwSt. nach ESTV-Normalsatz aufgeschlagen",
+      "sourceUrl": "https://energy.ld.admin.ch/elcom/electricityprice-swiss",
+      "note": "ElCom-Kategorie C4 (500 000 kWh/Jahr = 500 MWh, max. 150 kW, Niederspannung/Netzebene 7), Median Standardprodukt, inkl. Netznutzung, Energie, Abgaben an die Gemeinwesen, Netzzuschlag und Mehrwertsteuer. Die ElCom publiziert nur Nettopreise; die MwSt. ist mit dem ESTV-Normalsatz aufgeschlagen (8,0 % 2015–2017, 7,7 % 2018–2023, 8,1 % ab 2024). Werte = electricity-price-industry × (1 + Satz), gerundet auf 0,01 Rp./kWh. Entspricht der Abgrenzung «inkl. MwSt.» (Eurostat X_TAX) für den DE-Vergleich."
+    },
+    {
+      "id": "companies-count",
+      "name": "Aktive Unternehmen",
+      "unit": "Anzahl",
+      "series": [
+        {
+          "year": 2015,
+          "value": 545287
+        },
+        {
+          "year": 2016,
+          "value": 550223
+        },
+        {
+          "year": 2017,
+          "value": 555718
+        },
+        {
+          "year": 2018,
+          "value": 556849
+        },
+        {
+          "year": 2019,
+          "value": 567254
+        },
+        {
+          "year": 2020,
+          "value": 564787
+        },
+        {
+          "year": 2021,
+          "value": 574258
+        },
+        {
+          "year": 2022,
+          "value": 587137
+        },
+        {
+          "year": 2023,
+          "value": 594098
+        },
+        {
+          "year": 2024,
+          "value": 601148
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "BFS – Statistik der Unternehmensdemografie (UDEMO), Bestand aktiver Unternehmen",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/36870152",
+      "note": "Bestand aktiver Unternehmen (nicht Arbeitsstätten) über das ganze Kalenderjahr, alle erfassten Wirtschaftszweige und alle Rechtsformen inkl. Einzelunternehmen. UDEMO-Abgrenzung: marktwirtschaftlich tätige Einheiten des privaten und öffentlichen Sektors im sekundären und tertiären Sektor; ohne Primärsektor, öffentliche Verwaltung, Organisationen ohne Erwerbszweck und Holdings. Referenzperiode ist das ganze Jahr, nicht der Stichtag 31.12. (das ist die STATENT). Reihe bis 2024 (Datenstand 30.11.2026); 2025 noch nicht publiziert. Dient nur der Normalisierung der Konkurszahlen."
+    },
+    {
+      "id": "population",
+      "name": "Einwohnerzahl (ständige Wohnbevölkerung, Jahresmittel)",
+      "unit": "Personen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 8282396
+        },
+        {
+          "year": 2016,
+          "value": 8373338
+        },
+        {
+          "year": 2017,
+          "value": 8451840
+        },
+        {
+          "year": 2018,
+          "value": 8514329
+        },
+        {
+          "year": 2019,
+          "value": 8575280
+        },
+        {
+          "year": 2020,
+          "value": 8638167
+        },
+        {
+          "year": 2021,
+          "value": 8704546
+        },
+        {
+          "year": 2022,
+          "value": 8777088
+        },
+        {
+          "year": 2023,
+          "value": 8888822
+        },
+        {
+          "year": 2024,
+          "value": 9006644
+        },
+        {
+          "year": 2025,
+          "value": 9089077
+        }
+      ],
+      "source": "BFS – Statistik der Bevölkerung und der Haushalte (STATPOP), Bevölkerungsstand am 1. Januar und 31. Dezember",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-01.02.04.05-b",
+      "note": "Ständige Wohnbevölkerung der Schweiz; Jahresmittel = Durchschnitt aus Bestand am 1.1. und 31.12. desselben Jahres (BFS-Nr. ts-x-01.02.04.05-b, Felder POP_JAN/POP_DEC), gerundet auf ganze Personen. 2025 = letzter verfügbarer Wert (Jahresendstand 31.12.2025 = 9 127 125); STATPOP-Revisionen bleiben vorbehalten. Gleiche STATPOP-Basis wie gdp-per-capita-real. Dient der Normalisierung der Konkurszahlen (Konkurse je 100 000 Einwohner), weil companies-count (UDEMO) nur bis 2024 reicht."
     }
   ]
 }

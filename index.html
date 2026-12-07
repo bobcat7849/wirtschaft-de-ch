@@ -91,12 +91,12 @@
 
     <section aria-labelledby="h-haushalt">
       <h2 id="h-haushalt">Staatshaushalt</h2>
-      <p class="explain">Schulden und Finanzierungssaldo des Staates in Prozent des BIP. Die Schweizer Schuldenquote liegt deutlich tiefer — sie misst aber nur den Bund, nicht den Gesamtstaat.</p>
+      <p class="explain">Schulden und Finanzierungssaldo des Staates in Prozent des BIP. Beide Schuldenquoten messen den Gesamtstaat — Bund, Kantone, Gemeinden und Sozialversicherungen. Die Schweiz liegt 2025 mit 23,4&nbsp;% weit unter den 62,8&nbsp;% Deutschlands.</p>
       <div class="chart-grid">
         <div class="chart-card">
-          <h3 class="chart-title">Schuldenquote</h3>
+          <h3 class="chart-title">Schuldenquote Gesamtstaat</h3>
           <div class="chart-box">
-            <canvas id="chart-debt" role="img" aria-label="Liniendiagramm: Schuldenquote in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
+            <canvas id="chart-debt" role="img" aria-label="Liniendiagramm: Schuldenquote des Gesamtstaats in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
           </div>
         </div>
         <div class="chart-card">
@@ -106,7 +106,7 @@
           </div>
         </div>
       </div>
-      <p class="footnote">Deutschland: Bruttoschulden des Gesamtstaats (Maastricht-Definition); Defizit negativ, Überschuss positiv. Schweiz: Nettoschulden des Bundes; der Gesamtstaat lag 2025 bei 24,2 %. 2023 stieg die Bundesquote durch das neue Rechnungsmodell (FHG-Revision) von 10,1 % auf 16,9 %.</p>
+      <p class="footnote">Deutschland: Bruttoschulden des Gesamtstaats (Maastricht-Definition); Defizit negativ, Überschuss positiv. Schweiz: Gesamtstaat nach derselben Maastricht-Definition; der Wert 2025 (23,4&nbsp;%) ist eine EFV-Prognose.</p>
     </section>
 
     <section aria-labelledby="h-sektoren">
@@ -157,17 +157,17 @@
             </div>
           </div>
         </div>
-        <p class="footnote">Vergleichbarkeits-Brecher: Deutschland ohne Steuern und Abgaben (Eurostat, ohne Stromsteuer und Umlagen), die Schweiz inklusive Abgaben an die Gemeinwesen und Netzzuschlag, aber ohne Mehrwertsteuer. Die Niveaus sind deshalb nur eingeschränkt vergleichbar, der Verlauf ist es.</p>
+        <p class="footnote">Beide Reihen: alle Steuern und Abgaben, ohne Mehrwertsteuer; DE Eurostat, CH ElCom. Haushalte: DE Eurostat X_VAT. Industrie: DE-Reihe aus Eurostat I_TAX abgeleitet, 2020 mit temporär 16&nbsp;% MwSt exakt halbjährlich gerechnet.</p>
       </div>
 
-      <p class="explain">Unternehmensinsolvenzen in absoluten Zahlen. In Deutschland steigt die Zahl ab 2022 massiv, in der Schweiz springt sie 2025 um 61 Prozent nach oben.</p>
+      <p class="explain">Unternehmensinsolvenzen je 100&nbsp;000 Einwohner. Die Normalisierung macht die Ländergrössen vergleichbar; in Deutschland steigt die Rate ab 2022, in der Schweiz springt sie 2025 um 61 Prozent nach oben.</p>
       <div class="chart-grid">
         <div class="chart-card">
-          <h3 class="chart-title">Unternehmensinsolvenzen</h3>
+          <h3 class="chart-title">Unternehmensinsolvenzen je 100&nbsp;000 Einwohner</h3>
           <div class="chart-box">
-            <canvas id="chart-insolvencies" role="img" aria-label="Liniendiagramm: Anzahl der Unternehmensinsolvenzen in Deutschland und der Schweiz 2015 bis 2025"></canvas>
+            <canvas id="chart-insolvencies" role="img" aria-label="Liniendiagramm: Unternehmensinsolvenzen je 100 000 Einwohner in Deutschland und der Schweiz 2015 bis 2025"></canvas>
           </div>
-          <p class="footnote">Absolute Anzahl Verfahren; die Länder sind unterschiedlich gross, die Niveaus nicht direkt vergleichbar. Deutschland ohne Verbraucher- und Nachtragsverfahren, Schweiz ohne Privatkonkurse.</p>
+          <p class="footnote">Insolvenzen je 100&nbsp;000 Einwohner, berechnet aus den absoluten Verfahren und der Jahresdurchschnittsbevölkerung. Die Normalisierung macht die Ländergrössen vergleichbar. Deutschland ohne Verbraucher- und Nachtragsverfahren, Schweiz ohne Privatkonkurse.</p>
         </div>
         <div class="chart-card">
           <h3 class="chart-title">Auftragseingang Verarbeitendes Gewerbe (Schweiz: keine vergleichbare Reihe)</h3>
@@ -208,22 +208,14 @@
 
     <section aria-labelledby="h-handel">
       <h2 id="h-handel">Außenhandel</h2>
-      <p class="explain">Exporte in Landeswährung und Exportquote. Die Schweizer Reihe enthält Gold, was 2025 stark verzerrt.</p>
-      <div class="chart-grid">
-        <div class="chart-card">
-          <h3 class="chart-title">Exportvolumen</h3>
-          <div class="chart-box">
-            <canvas id="chart-exports" role="img" aria-label="Balkendiagramm: Exportvolumen Deutschlands in Euro und der Schweiz in Franken 2015 bis 2025"></canvas>
-          </div>
-        </div>
-        <div class="chart-card">
-          <h3 class="chart-title">Exportquote</h3>
-          <div class="chart-box">
-            <canvas id="chart-export-quote" role="img" aria-label="Liniendiagramm: Exportquote in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
-          </div>
+      <p class="explain">Exportquote in Prozent des BIP. Die Schweizer Quote ist durch Goldlieferungen in die USA 2025 stark erhöht.</p>
+      <div class="chart-card">
+        <h3 class="chart-title">Exportquote</h3>
+        <div class="chart-box">
+          <canvas id="chart-export-quote" role="img" aria-label="Liniendiagramm: Exportquote in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
         </div>
       </div>
-      <p class="footnote">Deutschland: Waren und Dienstleistungen (VGR) in Euro. Schweiz: Warenausfuhren in Franken, inklusive Gold; 2025 trieben Goldlieferungen in die USA den Wert auf 461 Mrd. CHF. Exportquote: Ausfuhren in % des nominalen BIP.</p>
+      <p class="footnote">Ausfuhren von Waren und Dienstleistungen in % des nominalen BIP; Rechnerische Grösse, keine amtlich veröffentlichte Quote. Deutschland: VGR-Abgrenzung. Schweiz: VGR (P.6), eine der höchsten Quoten der Welt; 2025 überwiegend durch Goldlieferungen in die USA erhöht.</p>
     </section>
 
     <section class="reading" aria-labelledby="h-lesen">
@@ -231,7 +223,8 @@
       <ul>
         <li><strong>Schweizer VGR-Revision 2025:</strong> Das BFS hat die Volkswirtschaftliche Gesamtrechnung total revidiert. Alle BIP-Werte folgen der neuen Reihe; ältere Publikationen weichen ab.</li>
         <li><strong>Schuldenbruch Bund 2023:</strong> Das neue Rechnungsmodell (FHG-Revision) hebt die ausgewiesenen Nettoschulden des Bundes von 10,1 % auf 16,9 % des BIP.</li>
-        <li><strong>Insolvenzbruch Schweiz 2025:</strong> Revidierter Fragebogen und seit 1.1.2025 Konkursbegehren auch bei unbezahlten öffentlich-rechtlichen Forderungen. Die Konkurse steigen um 61,2 % auf 12&nbsp;485; frühere Gesamtzahlen zählen breiter und sind nicht vergleichbar.</li>
+        <li><strong>Schuldenquote Gesamtstaat:</strong> Die Schweizer Gesamtstaatsquote liegt mit 23,4&nbsp;% weit unter der deutschen von 62,8&nbsp;%; der Schweizer Wert 2025 ist eine Prognose der EFV.</li>
+        <li><strong>Insolvenzbruch Schweiz 2025:</strong> Revidierter Fragebogen und seit 1.1.2025 Konkursbegehren auch bei unbezahlten öffentlich-rechtlichen Forderungen. Die Konkurse steigen um 61,2 % auf 12&nbsp;485 (im Chart je 100&nbsp;000 Einwohner); frühere Gesamtzahlen zählen breiter und sind nicht vergleichbar.</li>
         <li><strong>Beschäftigungsbruch 2019:</strong> Die Schweizer Erwerbstätigenstatistik wechselte die Erhebungsgrundlage; die Landwirtschaft fiel von 152&nbsp;000 auf 133&nbsp;000 Erwerbstätige.</li>
         <li><strong>Zwei Inflationsmaße:</strong> Deutschland nutzt den HVPI (2025: 2,3 %), der nationale VPI liegt bei 2,2 %. Die Schweiz nutzt den LIK.</li>
         <li><strong>2025 ist vorläufig:</strong> Viele Werte sind erste Schätzungen und können revidiert werden. Für die Schweizer Sektoren fehlen 2025 noch die Daten.</li>

@@ -14,6 +14,11 @@ Generelle Hinweise:
 - **Quoten in % BIP** sind mit dem *aktuellen* BIP gerechnet, nicht mit dem BIP-Stand zum
   Publikationszeitpunkt. Historisch publizierte Quoten sind daher nicht direkt vergleichbar.
 - **2025** ist, wo nicht anders vermerkt, der letzte verfügbare Wert und provisorisch.
+- **Zwei Reihen sind berechnet, nicht publiziert:** die Strompreise inkl. MwSt.
+  (`electricity-price-*-incl-taxes`). Grundlage sind die verifizierten ElCom-Nettopreise und der
+  gesetzliche MwSt-Normalsatz; die Rechnung ist im Abschnitt Energie offengelegt. Auch
+  `population` ist ein Jahresmittel aus den publizierten Beständen vom 1.1. und 31.12., kein
+  publizierter Jahreswert.
 
 ## BIP und Wachstum
 
@@ -69,6 +74,34 @@ und Einheit wie die deutsche Reihe (2024: DE 45 500, CH 60 000 PPS), damit sind 
 Wechselkursverzerrung vergleichbar. PPS statt Umrechnung zum CHF/EUR-Kurs, weil der Franken ein
 «Safe Haven» ist und der Kurs stark schwankt (2015 Aufgabe des Euro-Mindestkurses); ein
 Wechselkursvergleich würde Kursbewegungen statt realer Produktionsunterschiede messen.
+
+## Bevölkerung
+
+### Einwohnerzahl (`population`, Personen)
+Definition: Ständige Wohnbevölkerung der Schweiz (permanent resident population, STATPOP) im
+**Jahresmittel**. Das Jahresmittel ist der Durchschnitt aus dem Bestand am 1. Januar und am
+31. Dezember desselben Jahres — dieselbe Basis, auf der `gdp-per-capita` und
+`gdp-per-capita-real` rechnen.
+Quelle: BFS, „Bevölkerungsstand der ständigen Wohnbevölkerung am 1. Januar und am 31. Dezember,
+1861–2025" (BFS-Nr. ts-x-01.02.04.05-b).
+URL: https://www.statistik.admin.ch/de/asset/ts-x-01.02.04.05-b
+CSV: https://dam-api.bfs.admin.ch/hub/api/dam/assets/36681960/master (Felder `POP_JAN`, `POP_DEC`)
+Abruf: 07.12.2026.
+Besonderheiten: Das Jahresmittel ist aus den beiden publizierten Beständen selbst berechnet und
+auf ganze Personen gerundet (bei ,5 aufgerundet). **2025 ist der letzte verfügbare Wert**: der
+Jahresendstand 31.12.2025 (9 127 125) liegt vor, STATPOP-Revisionen bleiben vorbehalten. Die Reihe
+dient der Normalisierung der Konkurszahlen (Konkurse je 100 000 Einwohner), weil die
+Unternehmenszahl (`companies-count`, UDEMO) nur bis 2024 reicht.
+Konsistenz-Kontrolle (gleiche STATPOP-Basis wie `gdp-per-capita-real`): Die Jahresendstände
+8 670 300 (31.12.2020) und 8 738 791 (31.12.2021) sind genau die Werte der bestehenden
+Konsistenzprobe in `gdp-per-capita-real`. Daraus folgt ein Bevölkerungswachstum 2021 von +0,79 %
+(Jahresmittel: +0,77 %), passend zu 6,2 % − 5,37 % = 0,83 % aus `gdp-growth` und realem
+Pro-Kopf-Wachstum. Niveaupobe 2021: 768,3 Mrd. / 8 704 546 = 88 264 CHF gegenüber 88 262 CHF in
+`gdp-per-capita` (Δ 2 CHF, 0,003 %); für 2015–2021 stimmen alle Jahre bis auf 0,01 % überein.
+Für 2022–2024 ergibt BIP ÷ `gdp-per-capita` eine um 0,1–0,4 % höhere Bevölkerung als das
+STATPOP-Jahresmittel dieser Tabelle (max. 0,43 % im Jahr 2023). Diese Differenz wird hier
+ausgewiesen und nicht korrigiert: die Pro-Kopf-Reihen bleiben unverändert, die neue Reihe ist
+direkt bei STATPOP verifiziert.
 
 ## Preise
 
@@ -141,8 +174,35 @@ Besonderheiten: **Bruch 2023** — mit der Revision des Finanzhaushaltsgesetzes 
 Rechnungsmodell; die Nettoschulden springen von 83,0 Mrd. (2022) auf 141,7 Mrd. (2023).
 Die EFV publiziert für 2023–2025 17,0 / 16,6 / 16,1 %; die Differenz zur Berechnung hier
 (16,9 / 16,4 / 15,9) beträgt rund 0,2 Prozentpunkte und liegt am BIP-Stand, den die EFV ihrer
-Quote zugrunde legt. Massgebend ist die EFV-Quote. Zum Vergleich Gesamtstaat: Maastricht-Schuldenquote 24,2 % (2025), 24,1 % (2024),
-24,4 % (2023), 24,5 % (2022), 25,6 % (2021) — Quelle EFV Taschenstatistik 2025.
+Quote zugrunde legt. Massgebend ist die EFV-Quote. Zum Vergleich Gesamtstaat: eigene Reihe
+`debt-ratio-general-government` (Maastricht; 2025: 23,4 %, 2024: 23,7 %, 2023: 24,2 %,
+2022: 24,5 %, 2021: 25,6 %). Die **Bundesreihe bleibt unverändert** und ist nicht durch die
+neue Gesamtstaatsreihe ersetzt.
+
+### Schuldenquote Gesamtstaat (`debt-ratio-general-government`, % BIP)
+Definition: Bruttoschulden nach Maastricht-Definition (Nennwert der Bargeld- und Einlage-,
+Schuldtitel- und Kreditbestände) des **Sektors Staat (S13)** — Bund, Kantone, Gemeinden und
+öffentliche Sozialversicherungen — in % des nominalen BIP.
+Quelle: EFV, Finanzstatistik, GFS-Modell, Datensatz „Hauptaggregate und Prognosen im FS und
+GFS-Modell" (`main_extern.csv`, Einheit `staat`, Variable `schuldenquote`).
+URL der Datei: https://www.data.finance.admin.ch/static/assets/datasets/fs_dashboard/main_extern.csv
+Übersicht: https://www.efv.admin.ch/de/finanzstatistik-daten
+Abruf: 07.12.2026.
+Besonderheiten: Die Reihe ist **maschinenlesbar für alle Jahre 2015–2025** verfügbar (Datensatz
+1990–2025); das frühere Problem „2021–2025 maschinenlesbar, 2015–2020 nur als Grafik" besteht
+nicht mehr, es braucht **keine `null`-Lücke**. Abgedeckt ist der **Gesamtstaat**, nicht nur der
+Bund — die Abgrenzung ist im Feld `hh = staat` explizit. Die bestehende Reihe
+`debt-ratio-confederation` (Nettoschulden des Bundes) bleibt daneben bestehen; die Differenz ist
+Abgrenzung (Gesamtstaat statt Bund) und Brutto- statt Nettobetrachtung. **2025 ist im Datensatz
+als Prognose geführt** (23,4 %); die EFV-Seite „Aktuelle Zahlen zum Bundeshaushalt" (01.12.2026)
+nennt denselben Wert.
+Konsistenz-Kontrolle (Schuldenstand ÷ Quote = BIP dieser Datei): 2015 193 984 / 0,28542 =
+679,7 Mrd. (hier 679,6), 2020 192 717 / 0,27149 = 709,9 Mrd. (hier 709,9), 2025 206 683 /
+0,23445 = 881,6 Mrd. (hier 881,6). Die Reihe ist demnach auf dem revidierten BIP gerechnet.
+Revision: Die früher im Text genannten Werte (EFV-Taschenstatistik 2025: 2021 25,6 / 2022 24,5 /
+2023 24,4 / 2024 24,1 / 2025 24,2 %) sind mit dem Datenstand 2026 überholt; 2023 liegt neu
+0,2, 2024 0,4 und 2025 0,8 Prozentpunkte tiefer. Ursache ist der neue Datenstand (revidiertes
+BIP und revidierte Schuldenstände), nicht eine Definitionsänderung.
 
 ## Produktion und Beschäftigung nach Sektoren
 
@@ -181,15 +241,6 @@ BFS-Headline B–E (Industrie ohne Bau, inkl. Energieversorgung) liegt 2025 bei 
 in beiden Reihen nicht enthalten.
 
 ## Aussenhandel
-
-### Warenausfuhren (`exports-goods`, Mrd. CHF)
-Definition: Gesamte Warenausfuhren in Millionen Franken, inkl. Gold und Edelmetalle.
-Quelle: BFS/Bundesamt für Zoll und Grenzsicherheit (BAZG), „Aussenhandel nach ausgewählten
-Warengruppen (CPA)" (BFS-Nr. je-d-06.05.05), Publikation 02.06.2026.
-URL: https://www.bfs.admin.ch/asset/de/je-d-06.05.05
-Besonderheiten: 2025: Ausfuhren 461,0 Mrd., Einfuhren 423,2 Mrd., Saldo +37,8 Mrd. Die starken
-Gold- und Edelmetallströme (v. a. 2025) blähen beide Richtungen auf; das „konjunkturelle Total"
-des BAZG (ohne Gold in Barren) ist deutlich tiefer. Ab 2013 neue Methode bei den Stromflüssen.
 
 ### Anteil Chemie und Pharma an den Ausfuhren (`export-share-pharma-chem`, %)
 Definition: Ausfuhren der CPA-Gruppe „Chemische und Pharmazeutische Erzeugnisse" in % der
@@ -260,6 +311,26 @@ rechtlich bedingt und nicht als konjunktureller Anstieg lesbar. Die früher publ
 Gesamtzahlen (z. B. 2024: 17 036) zählen breiter (inkl. Betreibungsamtskonkurse) und sind nicht
 vergleichbar.
 
+### Aktive Unternehmen (`companies-count`, Anzahl)
+Definition: Bestand der aktiven Unternehmen der Schweiz (Unternehmen, **nicht Arbeitsstätten**),
+Total über alle erfassten Wirtschaftszweige und alle Rechtsformen.
+Quelle: BFS, Statistik der Unternehmensdemografie (UDEMO), Tabelle „Bestand aktiver Unternehmen"
+(BFS-Nr. je-d-06.02.02.01.01), Publikation 30.11.2026; CSV-Datensatz (Variable
+„Active businesses", Filter `GEO=CH`, `NOGA=_T`, `CLASS=_T`, `LEGAL=_T`).
+URL: https://www.statistik.admin.ch/de/asset/36870152 (Tabelle, XLSX)
+CSV: https://dam-api.bfs.admin.ch/hub/api/dam/assets/36870202/master
+Abruf: 07.12.2026.
+Besonderheiten/Abgrenzung: Die UDEMO zählt marktwirtschaftlich tätige Einheiten des privaten und
+öffentlichen Sektors im sekundären und tertiären Sektor; **nicht** enthalten sind der
+Primärsektor, die öffentliche Verwaltung, die privaten Organisationen ohne Erwerbszweck (POoE)
+und Holdings. Der Totalwert umfasst **alle Rechtsformen, also auch Einzelunternehmen** und
+Personengesellschaften (2015: 545 287; 2024: 601 148). Die Referenzperiode ist das **ganze
+Kalenderjahr** („während des Jahres aktiv"), **nicht der Stichtag 31.12.** — den kennt nur die
+STATENT, die den Monat Dezember zählt. Kontrollwert: Das BFS meldet für 2024 „erstmals über
+600 000 Unternehmen", was mit 601 148 übereinstimmt. Die Reihe endet 2024; **2025 ist noch nicht
+publiziert** (`null`). Die Reihe dient **nur der Normalisierung der Konkurszahlen** (Konkurse je
+1 000 aktive Unternehmen), nicht als eigenständige Konjunkturkennzahl.
+
 ## Energie
 
 ### Stromerzeugung nach Quellen (`electricity-hydro-share`, `electricity-nuclear-share`,
@@ -303,6 +374,33 @@ nächstliegende Kategorie. Ab Tarifjahr 2026 weist die ElCom die Messkosten sepa
 endet hier 2025. Massgebend ist der aktuelle Datenstand (06.12.2026); ältere Medienmitteilungen
 nennen für einzelne Vorjahre leicht abweichende Werte.
 
+### Strompreise inkl. Mehrwertsteuer (`electricity-price-household-incl-taxes`,
+`electricity-price-industry-incl-taxes`, Rp./kWh)
+Definition: Gleich wie oben (H4 bzw. C4, Median Standardprodukt, inkl. Netznutzung, Energie,
+Abgaben an die Gemeinwesen und Netzzuschlag), **zusätzlich inkl. Mehrwertsteuer**. Diese Variante
+entspricht der Abgrenzung «inkl. MwSt.» von Eurostat (`X_TAX`) und ist damit mit der deutschen
+Reihe vergleichbar; die Reihe ohne MwSt. bleibt unverändert bestehen.
+Quelle: ElCom, LINDAS-Cube `electricityprice-swiss` (Feld `strom:total`, Produkt
+„Standardprodukt", Kategorien H4/C4), Abruf 07.12.2026; Mehrwertsteuer nach ESTV-Normalsatz.
+URL: https://energy.ld.admin.ch/elcom/electricityprice-swiss
+MwSt-Sätze: ESTV, „Entwicklung der Mehrwertsteuersätze in der Schweiz" —
+8,0 % (1.1.2011–31.12.2017), 7,7 % (1.1.2018–31.12.2023), 8,1 % (ab 1.1.2024).
+URL: https://www.estv.admin.ch/de/entwicklung-mehrwertsteuersaetze-schweiz
+Besonderheiten: **Die ElCom publiziert nur Nettopreise.** Der Cube hat keine MwSt-Dimension, und
+eine amtliche Inklusiv-Reihe existiert nicht: Das BFS führt keine Statistik der Strompreisniveaus
+(das BFS-Thema „Ökonomische Aspekte" der Energiestatistik verweist für Preise auf BFE/ElCom),
+und Eurostat (`nrg_pc_204`) enthält die Schweiz nicht (Abfrage `geo=CH` liefert keine Werte).
+Die Werte sind deshalb **eigene Berechnung**: ElCom-Median × (1 + MwSt-Satz), gerundet auf
+0,01 Rp./kWh. Die Addition ist zulässig, weil die MwSt. auf den gesamten Tarif (inkl. Abgaben und
+Netzzuschlag) erhoben wird und der Median einer monotonen Transformation dem transformierten
+Median entspricht — der aufgeschlagene Betrag ist also genau die MwSt. auf dem Medianprodukt.
+Konsistenz-Kontrolle (MwSt-Varianten müssen über den exkl.-MwSt-Reihen liegen): 2015 H4
+22,22 > 20,57 (+8,0 %), 2022 H4 22,79 > 21,16 (+7,7 %), 2024 H4 34,74 > 32,14 (+8,1 %);
+2015 C4 18,22 > 16,87, 2022 C4 19,59 > 18,19, 2024 C4 30,98 > 28,66. Durchgehend erfüllt.
+Gegen eine publizierte Inklusiv-Zahl liess sich nicht kontrollieren, weil keine solche Reihe
+existiert; die Werte sind aus den verifizierten ElCom-Nettowerten und dem gesetzlichen Satz
+exakt nachrechenbar.
+
 ## Nicht verfügbar
 
 ### Auftragseingang Verarbeitendes Gewerbe (`orders-manufacturing`)
@@ -316,14 +414,15 @@ existiert daher nicht; es wird kein Indikator angelegt.
 
 - **Wertschöpfungsanteile 2025:** Das Produktionskonto nach Branchen endet 2024; für 2025 liegt
   noch keine Branchenrechnung vor (`null` in `ch.json`).
-- **Schuldenquote Gesamtstaat 2015–2020:** Für 2021–2025 liegen die Maastricht-Quoten vor
-  (25,6 / 24,5 / 24,4 / 24,1 / 24,2 %), für 2015–2020 war in den heute abrufbaren EFV-Tabellen
-  keine konsistente Jahresreihe abrufbar (die BFS-Grafik „Schuldenquote der öffentlichen
-  Haushalte 1990–2025" liegt nur als Bild vor). Deshalb keine Reihe, sondern nur die
-  Einzelwerte im Text oben.
+- **Aktive Unternehmen 2025:** Die UDEMO endet mit dem Jahr 2024 (Datenstand 30.11.2026); für
+  2025 liegt noch keine Publikation vor (`null` in `ch.json`). Als Nenner für die Konkurse dient
+  deshalb die Bevölkerung (`population`, lückenlos bis 2025).
 - **Rendite 10-jährige Eidgenossen, Jahresendstand 2025:** SNB-Reihe endet am 31.07.2025;
   der Wert 0,378 % ist der letzte verfügbare Stand, kein 31.12.-Wert.
 - **Detaillierte MEM-Wertschöpfung:** Die BFS-Branchenrechnung weist die MEM-Industrie nicht als
   eigene Gruppe aus (nur NOGA-Abschnitte); deshalb nur der Exportanteil als Näherung.
 - **BIP pro Kopf in KKS 2025:** Eurostat `prc_ppp_ind` endet 2024 (Datenstand
   10.07.2025); für 2025 liegt noch kein Wert vor (`null` in `ch.json`).
+- **Strompreise inkl. MwSt.:** Keine Primärquelle publiziert eine solche Reihe (weder ElCom noch
+  BFS noch Eurostat); die Werte sind berechnet und im Abschnitt Energie offengelegt, nicht
+  abgeschrieben.

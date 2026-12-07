@@ -110,6 +110,17 @@ function indexedPoints(item, baseYear = 2015) {
   });
 }
 
+function perCapitaPoints(country, numeratorId, denominatorId, factor) {
+  const numerator = indicator(country, numeratorId);
+  const denominator = indicator(country, denominatorId);
+  return YEARS.map((year) => {
+    const count = valueFor(numerator, year);
+    const base = valueFor(denominator, year);
+    const value = count === null || base === null || base === 0 ? null : (count / base) * factor;
+    return { x: year, y: value };
+  });
+}
+
 /* ---------- Daten laden ---------- */
 
 async function loadCountry(path) {
@@ -440,7 +451,7 @@ function buildCharts() {
 
   lineChart("chart-debt", [
     lineDataset("de", "government-debt", "Deutschland (Gesamtstaat)"),
-    lineDataset("ch", "debt-ratio-confederation", "Schweiz (Bund, netto)")
+    lineDataset("ch", "debt-ratio-general-government", "Schweiz (Gesamtstaat)")
   ], lineOptions({ yTitle: "% des BIP", unit: "% des BIP" }));
 
   barChart("chart-deficit", [
@@ -468,19 +479,25 @@ function buildCharts() {
   ], lineOptions({ yTitle: "Index 2015 = 100", unit: "Index" }));
 
   lineChart("chart-power-household", [
-    lineDataset("de", "electricity-price-household", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
+    lineDataset("de", "electricity-price-household-vat-only", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
     lineDataset("ch", "electricity-price-household", "Schweiz (Rp./kWh)", { unit: "Rp./kWh" })
   ], lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 }));
 
   lineChart("chart-power-industry", [
-    lineDataset("de", "electricity-price-industry", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
+    lineDataset("de", "electricity-price-industry-levies-no-vat", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
     lineDataset("ch", "electricity-price-industry", "Schweiz (Rp./kWh)", { unit: "Rp./kWh" })
   ], lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 }));
 
   lineChart("chart-insolvencies", [
-    lineDataset("de", "insolvencies-companies", "Deutschland"),
-    lineDataset("ch", "insolvencies-companies", "Schweiz")
-  ], lineOptions({ yTitle: "Verfahren", unit: "Verfahren", decimals: 0 }));
+    lineDataset("de", "insolvencies-companies", "Deutschland", {
+      data: perCapitaPoints("de", "insolvencies-companies", "population", 100000),
+      unit: "je 100 000 Einwohner"
+    }),
+    lineDataset("ch", "insolvencies-companies", "Schweiz", {
+      data: perCapitaPoints("ch", "insolvencies-companies", "population", 100000),
+      unit: "je 100 000 Einwohner"
+    })
+  ], lineOptions({ yTitle: "je 100 000 Einwohner", unit: "je 100 000 Einwohner", decimals: 1 }));
 
   lineChart("chart-orders", [
     lineDataset("de", "orders-manufacturing", "Deutschland")
@@ -500,23 +517,6 @@ function buildCharts() {
     lineDataset("de", "gdp-per-capita-pps", "Deutschland", { unit: "KKS", spanGaps: false }),
     lineDataset("ch", "gdp-per-capita-pps", "Schweiz", { unit: "KKS", spanGaps: false })
   ], lineOptions({ yTitle: "KKS je Einwohner", unit: "KKS", decimals: 0 }));
-
-  barChart("chart-exports", [
-    barDataset("de", "exports-goods-services", "Deutschland (Mrd. EUR)", {
-      unit: "Mrd. EUR",
-      yAxisID: "y"
-    }),
-    barDataset("ch", "exports-goods", "Schweiz (Mrd. CHF)", {
-      unit: "Mrd. CHF",
-      yAxisID: "y1"
-    })
-  ], barOptions({
-    yTitle: "Mrd. EUR",
-    yRightTitle: "Mrd. CHF",
-    unit: "Mrd. EUR",
-    decimals: 0,
-    dual: true
-  }));
 
   lineChart("chart-export-quote", [
     lineDataset("de", "export-quote", "Deutschland"),

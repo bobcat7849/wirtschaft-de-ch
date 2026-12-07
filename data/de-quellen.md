@@ -1,6 +1,6 @@
 # Quellen und Definitionen — Wirtschaftsdaten Deutschland 2015–2025
 
-Abrufdatum für alle Angaben: **6. Dezember 2026**. Alle Werte wurden per Webabruf bei der genannten Primärquelle abgerufen (Destatis, Eurostat, EZB, Deutsche Bundesbank). OECD.Stat, IWF und BMF waren nicht nötig. 2025 ist, soweit nicht anders vermerkt, vorläufig. Für die Kennzahlen 26–32 gilt das Abrufdatum **7. Dezember 2026**; die Kennzahlen 31–32 wurden über die Eurostat-Statistics-API (`format=JSON`) abgerufen.
+Abrufdatum für alle Angaben: **6. Dezember 2026**. Alle Werte wurden per Webabruf bei der genannten Primärquelle abgerufen (Destatis, Eurostat, EZB, Deutsche Bundesbank). OECD.Stat, IWF und BMF waren nicht nötig. 2025 ist, soweit nicht anders vermerkt, vorläufig. Für die Kennzahlen 26–39 gilt das Abrufdatum **7. Dezember 2026**; die Kennzahlen 31–38 wurden über die Eurostat-Statistics-API (`format=JSON`) abgerufen, Kennzahl 39 ist daraus berechnet.
 
 Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein Jahr noch nicht veröffentlicht ist, steht in `de.json` `null`.
 
@@ -77,12 +77,6 @@ Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein J
 **Quelle:** Eurostat Strukturstatistik: `sbs_na_ind_r2` (Indikator V16110, 2015–2020) und `sbs_ovw_act` (Indikator EMP_NR, 2021–2024); Ursprung Destatis.
 **URL:** https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table?lang=de — https://ec.europa.eu/eurostat/databrowser/view/sbs_na_ind_r2/default/table?lang=de
 **Besonderheiten:** Zwei Quellreihen (Definitionswechsel 2021, Werte anschlußfähig, Übergang 2020→2021 plausibel). Sprünge 2018 in Maschinenbau und Pharma gehen auf die SBS-Revision/Neuzuordnung von Unternehmen zurück, nicht auf reale Beschäftigungssprünge. **2025 ist noch nicht veröffentlicht** (SBS-Lag ca. 18 Monate). Umsatzreihen wurden verworfen, weil die alten und neuen SBS-Reihen unterschiedliche Umsatzkonzepte (Umsatz vs. Produktionswert) verwenden.
-
-## 21. Exporte (`exports-goods-services`)
-**Definition:** Ausfuhr von Waren und Dienstleistungen in jeweiligen Preisen, Mrd. EUR (VGR-Abgrenzung).
-**Quelle:** Destatis, VGR, „Verwendung des BIP“.
-**URL:** https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/Tabellen/lrvgr02.html
-**Besonderheiten:** Enthält Dienstleistungen; die Außenhandelsstatistik weist nur Waren aus (2025: 1 569,6 Mrd. EUR, vorläufig). **Wichtigste Exportziele 2025 (Waren, vorläufig):** USA 147,1 Mrd. EUR, Frankreich 117,4, Niederlande 112,5, China 81,3. **Wichtigster Handelspartner insgesamt 2025** (Exporte plus Importe): China 251,8 Mrd. EUR, USA 240,5, Niederlande 209,1. Quelle: Destatis-Pressemitteilung Nr. 056 vom 12.02.2026, https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_056_51.html.
 
 ## 22. Exportquote (`export-quote`)
 **Definition:** Exporte (Waren und Dienstleistungen) in % des nominalen BIP.
@@ -162,12 +156,121 @@ Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein J
 **Besonderheiten:** Absolute PPS-Werte je Einwohner, PPP-Referenz EU27_2020. Gegenprobe innerhalb derselben Tabelle: nominales BIP je Einwohner (`EXP_EUR_HAB`) ÷ Preisniveauindex (`PLI_EU27_2020`) = PPS-Wert (2024: 50 827 ÷ 1,117 = 45 500). 2024 vorläufig; **2025 noch nicht veröffentlicht** (Datensatz endet 2024), in `de.json` als `null`. Die Absolutwerte beruhen auf einem älteren VGR-Stand als `gdp-per-capita` (2024: 4 305 Mrd. EUR statt 4 386,94 Mrd. EUR); PPPs und Preisniveauindizes sind dieselben wie in `nama_10_pc`.
 **Hinweis für die CH-Reihe:** Dieselbe Tabelle enthält die Schweiz (gleiche Filter, `geo = CH`): 2015 46 900; 2020 46 600; 2021 51 600; 2022 57 200; 2023 58 500; 2024 60 000 PPS. DE und CH sind damit auf identischer PPP-Basis (EU27_2020) vergleichbar; `nama_10_pc` enthält die Schweiz **nicht** und scheidet für den DE/CH-Vergleich aus.
 
+## 33. Strompreis Haushalte inkl. Steuern und Abgaben (`electricity-price-household-incl-taxes`)
+**Definition:** Strompreis für Haushalte, Band DC (2 500–4 999 kWh/Jahr), in ct/kWh, mit allen Steuern und Abgaben (`tax = I_TAX`): inklusive Stromsteuer, Umlagen, Konzessionsabgabe, Netzentgelten und Mehrwertsteuer. Jahreswert = ungewichtetes Mittel der beiden Halbjahreswerte.
+**Quelle:** Eurostat `nrg_pc_204`, `nrg_cons = KWH2500-4999`, `tax = I_TAX`, `currency = EUR`; Rohwerte in EUR/kWh, hier × 100 in ct/kWh.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Gegenstück zu `electricity-price-household` (gleiches Band, `tax = X_TAX` = ohne Steuern und Abgaben). Die Dimensionscodes wurden per Metadatenabfrage geprüft: `I_TAX` = „Alle Steuern und Abgaben einbegriffen“ (inklusiv), `X_TAX` = „Ohne Steuern und Abgaben“ (exklusiv). Datenstand 19.10.2026. **CH-Vergleich:** Die ElCom-Reihe enthält alle Abgaben, aber keine Mehrwertsteuer; `I_TAX` enthält die deutsche MwSt und liegt dadurch rund 19 % über der ElCom-Abgrenzung. Steuer- und abgabengleich ist die Reihe `electricity-price-household-vat-only` (Eurostat `X_VAT`, siehe 36): 2025 32,38 ct/kWh, `I_TAX` 38,52 ct/kWh gegenüber 29,0 Rp./kWh (ElCom, exkl. MwSt).
+
+## 34. Strompreis Industrie inkl. Steuern und Abgaben (`electricity-price-industry-incl-taxes`)
+**Definition:** Strompreis für nicht-häusliche Verbraucher, Band IC (500–1 999 MWh/Jahr), in ct/kWh, mit allen Steuern und Abgaben (`tax = I_TAX`, u. a. Stromsteuer und Umlagen). Jahreswert = ungewichtetes Mittel der beiden Halbjahreswerte.
+**Quelle:** Eurostat `nrg_pc_205`, `nrg_cons = MWH500-1999`, `tax = I_TAX`, `currency = EUR`; × 100 in ct/kWh.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Gegenstück zu `electricity-price-industry`, das Band ID (2 000–19 999 MWh) ohne Steuern führt; die bestehende Reihe bleibt unverändert. **Nicht bandgleich:** Die Differenz zur bestehenden Reihe enthält neben Steuern und Abgaben den Band-Effekt. Gegenprobe innerhalb der Tabelle: Band ID mit `I_TAX` kostet 2023 25,41 ct/kWh, Band IC mit `I_TAX` 26,81 ct/kWh – Band-Effekt rund 1,4 ct/kWh, der Rest Steuern und Abgaben. Datenstand 19.10.2026.
+
+## 35. Aktive Unternehmen (`companies-count`)
+**Definition:** Anzahl aktiver Unternehmen (wirtschaftliche Einheiten mit Umsatz und/oder Beschäftigten) in Deutschland, Jahresbestand, ohne Abgrenzung nach Grössenklasse (`size_emp = TOTAL`). Gezählt werden Unternehmen im Sinne der Unternehmensstatistik, **nicht** Rechtliche Einheiten des Unternehmensregisters; ein Unternehmen kann mehrere rechtliche Einheiten umfassen.
+**Quelle:** Eurostat Strukturstatistik (SBS), Ursprung Destatis: 2015–2020 `sbs_sc_sca_r2`, `indic_sb = V11110` („Unternehmen – Anzahl“), Aggregat `B-N_S95_X_K` (gewerbliche Wirtschaft; ohne Finanz- und Versicherungsdienstleistungen); 2021–2024 `sbs_sc_ovw`, `indic_sbs = ENT_NR`, Aggregat `B-S_X_O_S94` (Industrie, Bau, Marktleistungen; ohne öffentliche Verwaltung, Sozialversicherung, Interessenvertretungen und Kirchen). Gegenprobe 2021–2024 mit `sbs_ovw_act`, `ENT_NR`: identische Werte.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/default/table?lang=de — https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_sca_r2/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** **Bruch 2021:** Die SBS-Revision stellt auf die registerbasierte Grundgesamtheit um und ändert das Aggregat; der Sprung 2020→2021 von 2 485 804 auf 3 154 683 (+26,9 %) ist überwiegend definitorisch. Trendaussagen nur innerhalb von 2015–2020 bzw. 2021–2024 zulässig; für die Insolvenznormalisierung ist der Bruch zu beachten. Abgrenzung: Berichtsjahr, kein Tagesstichtag (das Unternehmensregister stellt dagegen auf einen Jahresbestand ab); Datenstand 30.09.2026. **2025 `null`:** SBS noch nicht veröffentlicht; das Unternehmensregister weist für 2025 einmalig 3 431 452 **Rechtliche Einheiten** aus (WZ 2025), eine andere Abgrenzung, deshalb nicht angehängt. **Grössenordnung:** Unternehmensregister 2024: 3 356 000 Unternehmen (B–N, P–S) gegenüber 3 236 281 in der SBS-Reihe. **Gegenprobe:** `sbs_na_sca_r2`, `V11110` liefert dieselben Werte, einzig 2015 um 11 Einheiten tiefer (2 408 341).
+
+**Konsistenz-Kontrolle (Strompreise, ct/kWh):** Die inklusiven Reihen liegen in jedem Jahr über den exklusiven.
+
+| Jahr | Haushalt `I_TAX` | Haushalt `X_TAX` | Differenz | Industrie `I_TAX` (IC) | Industrie `X_TAX` (ID) | Differenz |
+|---|---|---|---|---|---|---|
+| 2015 | 29,49 | 14,29 | +15,20 | 19,70 | 6,96 | +12,74 |
+| 2016 | 29,73 | 13,85 | +15,88 | 19,66 | 6,74 | +12,92 |
+| 2017 | 30,48 | 13,86 | +16,62 | 19,88 | 6,37 | +13,51 |
+| 2018 | 29,94 | 13,79 | +16,15 | 19,77 | 6,36 | +13,41 |
+| 2019 | 29,83 | 13,97 | +15,86 | 20,13 | 6,70 | +13,43 |
+| 2020 | 30,25 | 14,41 | +15,84 | 21,81 | 7,19 | +14,62 |
+| 2021 | 32,14 | 15,79 | +16,35 | 22,69 | 8,16 | +14,53 |
+| 2022 | 33,18 | 21,16 | +12,02 | 25,70 | 15,85 | +9,85 |
+| 2023 | 40,73 | 29,28 | +11,45 | 26,81 | 17,98 | +8,83 |
+| 2024 | 39,47 | 28,02 | +11,45 | 28,16 | 17,79 | +10,37 |
+| 2025 | 38,52 | 26,12 | +12,40 | 27,34 | 16,06 | +11,28 |
+
+**Plausibilität:** Beim Haushalt entspricht die Differenz bis 2021 (15,2–16,6 ct) der Stromsteuer (2,05 ct) und den Umlagen/Abgaben (rund 8–11 ct) plus 19 % MwSt; ab 2022 sinkt sie auf 11,5–12,4 ct, im Einklang mit dem Wegfall der EEG-Umlage zum 1. Juli 2022 (Finanzierung aus dem Bundeshaushalt). Gegenprobe: `I_TAX` ÷ `X_VAT` = 1,19 in den Jahren mit regulärem MwSt-Satz; 2020 nur 1,17 wegen der befristeten Senkung auf 16 %. Bei der Industrie enthält die Differenz (8,8–14,6 ct) zusätzlich den Band-Effekt von rund 1,4 ct (ID günstiger als IC) sowie branchenspezifische Entlastungen bei Stromsteuer und Umlagen.
+
+## 36. Strompreis Haushalte ohne MwSt. (`electricity-price-household-vat-only`)
+**Definition:** Strompreis für Haushalte, Band DC (2 500–4 999 kWh/Jahr), in ct/kWh, mit allen Steuern und Abgaben, aber ohne Mehrwertsteuer und andere erstattungsfähige Steuern (`tax = X_VAT`). Jahreswert = ungewichtetes Mittel der beiden Halbjahreswerte.
+**Quelle:** Eurostat `nrg_pc_204`, `nrg_cons = KWH2500-4999`, `tax = X_VAT`, `currency = EUR`; Rohwerte in EUR/kWh, × 100 in ct/kWh.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Dies ist die eigentliche DE/CH-Vergleichsreihe: Die ElCom-Reihe enthält Netznutzung, Energie, Abgaben an die Gemeinwesen und den Netzzuschlag, aber keine MwSt. Gegenprobe: `X_VAT` × 1,19 ≈ `I_TAX` in den Jahren mit regulärem MwSt-Satz (2020 rund 1,17 wegen der befristeten Senkung auf 16 %); der Unterschied zur Reihe `electricity-price-household-incl-taxes` ist damit allein die MwSt. 2025: 32,38 ct/kWh gegenüber 29,0 Rp./kWh (ElCom, exkl. MwSt). Datenstand 19.10.2026.
+
+## 37. Strompreis Industrie ohne MwSt. (`electricity-price-industry-vat-only`)
+**Definition:** Strompreis für nicht-häusliche Verbraucher, Band IC (500–1 999 MWh/Jahr), in ct/kWh, ohne Mehrwertsteuer, mit allen übrigen Steuern und Abgaben (`tax = X_VAT`). Jahreswert = ungewichtetes Mittel der beiden Halbjahreswerte.
+**Quelle:** Eurostat `nrg_pc_205`, `nrg_cons = MWH500-1999`, `tax = X_VAT`, `currency = EUR`; × 100 in ct/kWh.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Gegenstück zu `electricity-price-industry-incl-taxes` (gleiches Band IC); die bestehenden Reihen bleiben unverändert. **Achtung:** Eurostat definiert `X_VAT` als „ohne MwSt. und erstattungsfähige Steuern und Abgaben“; bei Industriekunden sind einzelne Abgaben erstattungsfähig. Das Verhältnis `I_TAX` ÷ `X_VAT` liegt 2015–2018 bei 1,31 und 2024/2025 bei 1,20, also über dem reinen MwSt-Faktor 1,19. Die Reihe nähert die ElCom-Abgrenzung (alle Abgaben, exkl. MwSt) daher nur an; bandgleich ist sie mit `electricity-price-industry` nicht (dort Band ID). Datenstand 19.10.2026.
+
+**Konsistenz-Kontrolle (X_VAT, ct/kWh):** Es muss gelten `X_TAX` < `X_VAT` < `I_TAX`; die Bedingung hält in jedem Jahr und für beide Bänder (Haushalt DC, Industrie IC).
+
+| Jahr | Haushalt `X_TAX` | Haushalt `X_VAT` | Haushalt `I_TAX` | Industrie `X_TAX` (IC) | Industrie `X_VAT` (IC) | Industrie `I_TAX` (IC) |
+|---|---|---|---|---|---|---|
+| 2015 | 14,29 | 24,78 | 29,49 | 8,11 | 15,01 | 19,70 |
+| 2016 | 13,85 | 24,99 | 29,73 | 7,91 | 14,99 | 19,66 |
+| 2017 | 13,86 | 25,61 | 30,48 | 7,74 | 15,17 | 19,88 |
+| 2018 | 13,79 | 25,16 | 29,94 | 7,76 | 15,08 | 19,77 |
+| 2019 | 13,97 | 25,07 | 29,83 | 7,87 | 15,83 | 20,13 |
+| 2020 | 14,41 | 25,78 | 30,25 | 8,67 | 18,00 | 21,81 |
+| 2021 | 15,79 | 27,01 | 32,14 | 9,38 | 18,37 | 22,69 |
+| 2022 | 21,16 | 27,89 | 33,18 | 16,47 | 20,94 | 25,70 |
+| 2023 | 29,28 | 34,23 | 40,73 | 18,97 | 21,84 | 26,81 |
+| 2024 | 28,02 | 33,17 | 39,47 | 19,93 | 23,44 | 28,16 |
+| 2025 | 26,12 | 32,38 | 38,52 | 18,28 | 22,73 | 27,34 |
+
+**Plausibilität:** Beim Haushalt ist `X_VAT` − `X_TAX` bis 2021 (10,5–11,8 ct) die Summe aus Stromsteuer, Umlagen und Abgaben; ab 2022 schrumpft sie auf 5,0–6,7 ct, weil die EEG-Umlage wegfiel. `I_TAX` − `X_VAT` (4,5–6,5 ct) ist die MwSt und entspricht 19 % des Nettopreises (2020 wegen der befristeten Senkung auf 16 % nur 4,47 ct). Bei der Industrie ist `I_TAX` − `X_VAT` grösser als die reine MwSt (2015 4,69 ct gegenüber 2,85 ct), weil `X_VAT` zusätzlich erstattungsfähige Abgaben ausschliesst.
+
+## 38. Bevölkerung (`population`)
+**Definition:** Jahresdurchschnittsbevölkerung Deutschlands (Bevölkerungsdurchschnitt insgesamt) in Personen.
+**Quelle:** Eurostat `demo_gind`, `indic_de = AVG` („Bevölkerungsdurchschnitt – insgesamt“), Ursprung Destatis Bevölkerungsfortschreibung.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Jahresdurchschnitt statt 1.1.-Stichtag, weil die Insolvenzzahlen Jahreswerte sind. 2025 ist die letzte verfügbare Fortschreibung (83 522 129; Datenstand 26.11.2026). **Zensus 2022:** Der Zensus (Stichtag 15.05.2022) ergab 82,7 Mio. Einwohner; die Fortschreibung wurde entsprechend korrigiert. Deshalb liegt die Bevölkerung am 1.1.2023 um 118 623 unter dem 1.1.2022, und die Jahresdurchschnitte 2021–2023 stagnieren (83,20 → 83,18 → 83,29 Mio.). **Verwendung:** ausschliesslich Normalisierung der Insolvenzen je 100 000 Einwohner; sie ersetzt die Unternehmenszahl, deren Reihe 2021 bricht. **Kontrolle:** 2015 81,69 Mio., 2025 83,52 Mio. (+2,2 %); die VGR-Bevölkerung aus `gdp-per-capita-real` (2015 81,3 Mio., 2024 83,5 Mio.) weicht leicht ab und wird nicht verwendet.
+
+## 39. Strompreis Industrie, alle Abgaben ohne MwSt. (`electricity-price-industry-levies-no-vat`)
+**Definition:** Strompreis für nicht-häusliche Verbraucher, Band IC (500–1 999 MWh/Jahr), in ct/kWh, mit allen Steuern und Abgaben, aber ohne Mehrwertsteuer. Das ist die Abgrenzung der CH-ElCom-Reihe `electricity-price-industry` (C4, inkl. aller Abgaben, exkl. MwSt).
+**Herleitung:** Rechenprodukt, keine Eurostat-Dimension. Basis sind die ungerundeten Halbjahreswerte von `nrg_pc_205`, `nrg_cons = MWH500-1999`, `tax = I_TAX`, `currency = EUR` (Quelle der Reihe `electricity-price-industry-incl-taxes`), × 100 in ct/kWh. Je Halbjahr wird die MwSt herausgerechnet, dann wird gemittelt: `p = 0,5 · [p_S1/(1+u_S1) + p_S2/(1+u_S2)]`.
+**MwSt-Sätze:** 2015–2019 und 2021–2025 je 19 %; 2020 S1 19 %, S2 16 % (befristete Senkung vom 1. Juli bis 31. Dezember 2020).
+**Quelle:** Eurostat `nrg_pc_205` (`I_TAX`) und gesetzlicher MwSt-Satz; eigene Division. Primärquelle der Zahlen ist allein die Eurostat-Reihe.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026 (Basis-Datenstand 19.10.2026).
+**2020-Sonderfall:** Gewählt wird die halbjahrweise Division (für 2020 entspricht das dem Faktor 1,175); sie ergibt 18,56 ct/kWh. Die Alternative, den Jahreswert durch 1,19 zu teilen, ergäbe 18,32 ct/kWh (aus den ungerundeten Halbjahreswerten); das wäre um 0,24 ct bzw. 1,3 % **zu niedrig** (Unterzeichnung), nicht zu hoch: Ein zu grosser Divisor entfernt zu viel MwSt.
+**Warnung:** Die Reihe ist ein Rechenprodukt und übernimmt alle Revisionen und Rundungen der I_TAX-Reihe; sie setzt voraus, dass die MwSt vollständig im Bruttopreis steckt und den einzigen Unterschied zur Nettoabgrenzung bildet. Sie ist keine amtlich veröffentlichte Eurostat-Reihe.
+**Warum nicht `X_VAT`:** `X_VAT` schliesst neben der MwSt auch erstattungsfähige Steuern und Abgaben aus. Das Verhältnis `I_TAX` ÷ `X_VAT` liegt 2015–2018 bei 1,31 und 2024/2025 bei 1,20 statt 1,19 (siehe 37, Zeile 216); `X_VAT` ist daher keine reine MwSt-Bereinigung und als ElCom-Basis ungeeignet.
+
+**Konsistenz-Kontrolle (ct/kWh):** Die neue Reihe muss zwischen `X_VAT` und `I_TAX` liegen; die Bedingung hält in jedem Jahr.
+
+| Jahr | `X_VAT` (IC) | neue Reihe | `I_TAX` (IC) |
+|---|---|---|---|
+| 2015 | 15,01 | 16,55 | 19,70 |
+| 2016 | 14,99 | 16,52 | 19,66 |
+| 2017 | 15,17 | 16,71 | 19,88 |
+| 2018 | 15,08 | 16,61 | 19,77 |
+| 2019 | 15,83 | 16,91 | 20,13 |
+| 2020 | 18,00 | 18,56 | 21,81 |
+| 2021 | 18,37 | 19,06 | 22,69 |
+| 2022 | 20,94 | 21,60 | 25,70 |
+| 2023 | 21,84 | 22,53 | 26,81 |
+| 2024 | 23,44 | 23,66 | 28,16 |
+| 2025 | 22,73 | 22,97 | 27,34 |
+
+**Plausibilität:** `I_TAX` − neue Reihe ist die MwSt (2025: 4,37 ct = 19 % von 22,97); neue Reihe − `X_VAT` sind die erstattungsfähigen Abgaben, die Eurostat aus `X_VAT` ausschliesst (2015: 1,54 ct; 2024/2025: 0,22–0,24 ct).
+
 ---
 
 ## Nicht verwendet bzw. nicht verifizierbar
-- **GENESIS-Online-Export-API:** Für die Tabellen 42153 (Produktion) und 52411 (Insolvenzen) war die REST-Schnittstelle am 7. Dezember 2026 nicht erreichbar (Timeout). Die Produktionsreihe stammt deshalb aus Eurostat, die Insolvenzzahlen direkt aus der Destatis-Tabelle `lrins01`.
+- **Bevölkerung am 1.1.:** `demo_pjan` liefert 2015–2026 (2015: 81 197 537; 2026: 83 467 117), wurde aber zugunsten des Jahresdurchschnitts (`demo_gind`, `AVG`) verworfen, weil die Insolvenzzahlen Jahreswerte sind.
+- **GENESIS-Online-Export-API:** Für die Tabellen 42153 (Produktion), 52111 (Unternehmensregister) und 52411 (Insolvenzen) war die REST-Schnittstelle am 7. Dezember 2026 nicht erreichbar (Timeout; die Online-Datenbank ist eine reine JavaScript-Oberfläche). Die Produktionsreihe stammt deshalb aus Eurostat, die Insolvenzzahlen direkt aus der Destatis-Tabelle `lrins01`, die Unternehmenszahl aus der Eurostat-SBS.
 - **Nationaler VPI 2015–2020:** Für den VPI liegt keine frei abrufbare HTML-Jahresreihe 2015–2020 vor (GENESIS nur interaktiv); deshalb durchgängig HVPI.
 - **BA-Arbeitslosenquote:** Nicht als eigene Reihe abgerufen; die BA-Statistikseite war zum Abrufzeitpunkt nicht erreichbar (404). Ersatz: Eurostat/ILO-Quote (siehe 5).
 - **Umsatzreihen der Teilsektoren:** Keine konsistente 10-Jahres-Reihe aus einer Quelle; stattdessen Beschäftigung (siehe 17–20).
-- **2025er Werte für Kohle, Energieimportabhängigkeit und SBS-Beschäftigung:** noch nicht veröffentlicht, in `de.json` als `null` markiert.
+- **2025er Werte für Kohle, Energieimportabhängigkeit, SBS-Beschäftigung und Unternehmenszahl:** noch nicht veröffentlicht, in `de.json` als `null` markiert.
+- **Unternehmensregister-Jahresreihe:** Die Destatis-HTML-Tabellen des Unternehmensregisters zeigen nur den aktuellen Berichtsstand (2024: 3 356 000 Unternehmen; 2025: 3 431 452 Rechtliche Einheiten, WZ 2025), keine Jahresreihe 2015–2025. Eine Zeitreihe wäre nur über GENESIS 52111 verfügbar, das am Abruftag nicht erreichbar war; deshalb die SBS-Reihe über Eurostat.
 - **Schuldenstand in Mrd. EUR:** Nur für 2022–2025 aus Destatis vorhanden; die Quote ist vollständig.
