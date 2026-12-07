@@ -1567,6 +1567,114 @@
       "source": "BFS – Betreibungs- und Konkursstatistik",
       "sourceUrl": "https://www.statistik.admin.ch/de/asset/je-d-06.02.03.12",
       "note": "Eröffnete Konkurse gemäss SchKG von Unternehmen; ohne Privatkonkurse (Art. 191 SchKG), ohne Auflösungsverfahren nach Art. 731b OR, ohne ausgeschlagene/überschuldete Erbschaften und ohne Betreibungsamtskonkurse. Bruch 2025: revidierter Fragebogen (Weisung Nr. 10) und seit 1.1.2025 Konkursbegehren auch bei unbezahlten öffentlich-rechtlichen Forderungen; +61,2 % gegenüber 2024, laut BFS grossenteils rechtlich bedingt. Frühere Gesamtzahlen (z. B. 17 036 für 2024) zählen breiter und sind nicht vergleichbar."
+    },
+    {
+      "id": "gdp-per-capita-real",
+      "name": "BIP pro Kopf, real",
+      "unit": "CHF (Preise 1991)",
+      "series": [
+        {
+          "year": 2015,
+          "value": 70024
+        },
+        {
+          "year": 2016,
+          "value": 70588
+        },
+        {
+          "year": 2017,
+          "value": 70925
+        },
+        {
+          "year": 2018,
+          "value": 72747
+        },
+        {
+          "year": 2019,
+          "value": 73036
+        },
+        {
+          "year": 2020,
+          "value": 70869
+        },
+        {
+          "year": 2021,
+          "value": 74672
+        },
+        {
+          "year": 2022,
+          "value": 76399
+        },
+        {
+          "year": 2023,
+          "value": 76140
+        },
+        {
+          "year": 2024,
+          "value": 76523
+        },
+        {
+          "year": 2025,
+          "value": 77078
+        }
+      ],
+      "source": "BFS – Wachstums- und Produktivitätsstatistik (WPS)",
+      "sourceUrl": "https://www.statistik.admin.ch/de/asset/36814403",
+      "note": "Kettengewichtet (BFS-Reihe «BIP pro Kopf zu Preisen des Vorjahres», Index 1991 = 100); Niveau in Preisen von 1991 = Index × nominales BIP pro Kopf 1991 (57 310,48 CHF). Bevölkerungsbasis ist das Jahresmittel der ständigen Wohnbevölkerung (STATPOP), nicht der Jahresendstand. Datenstand 25.08.2026 (VGR-Totalrevision 2025), 2025 = erste Schätzung. Die nominale Reihe gdp-per-capita bleibt unverändert."
+    },
+    {
+      "id": "gdp-per-capita-pps",
+      "name": "BIP pro Kopf in Kaufkraftstandards",
+      "unit": "KKS je Einwohner",
+      "series": [
+        {
+          "year": 2015,
+          "value": 46900
+        },
+        {
+          "year": 2016,
+          "value": 46800
+        },
+        {
+          "year": 2017,
+          "value": 46800
+        },
+        {
+          "year": 2018,
+          "value": 47900
+        },
+        {
+          "year": 2019,
+          "value": 47900
+        },
+        {
+          "year": 2020,
+          "value": 46600
+        },
+        {
+          "year": 2021,
+          "value": 51600
+        },
+        {
+          "year": 2022,
+          "value": 57200
+        },
+        {
+          "year": 2023,
+          "value": 58500
+        },
+        {
+          "year": 2024,
+          "value": 60000
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat – prc_ppp_ind (Kaufkraftparitäten, Preisniveauindizes und reale Ausgaben)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table?lang=de",
+      "note": "Reale Ausgaben je Einwohner in Kaufkraftstandards (PPS, EU27 ab 2020 = 1), Kategorie BIP (ppp_cat=GDP, na_item=EXP_PPS_EU27_2020_HAB). Absolutwerte, kein Index auf den EU-Durchschnitt; Eurostat rundet auf 100 PPS. Reihe endet 2024 (Datenstand 10.07.2025), 2025 noch nicht publiziert. Gleiche Tabelle und Einheit wie die DE-Reihe."
     }
   ]
 }

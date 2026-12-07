@@ -1622,5 +1622,114 @@
       "sourceUrl": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Industrie-Verarbeitendes-Gewerbe/_Grafik/_Interaktiv/auftragseingangsindex.html",
       "note": "Volumenindex (preisbereinigt, in Preisen des Basisjahres 2021) für ausgewählte Wirtschaftszweige des Verarbeitenden Gewerbes. Jahresmittel der kalender- und saisonbereinigten Monatswerte (X13 JDemetra+), von 2021=100 auf 2015=100 umbasiert (Faktor 100/89,22). Abweichung zu Jahresmitteln der Originalwerte unter 0,5 %. Chartdaten bis Oktober 2026."
     }
+,
+    {
+      "id": "gdp-per-capita-real",
+      "name": "BIP je Einwohner, real (Preise 2015)",
+      "unit": "EUR (Preise 2015)",
+      "series": [
+        {
+          "year": 2015,
+          "value": 38040
+        },
+        {
+          "year": 2016,
+          "value": 38660
+        },
+        {
+          "year": 2017,
+          "value": 39700
+        },
+        {
+          "year": 2018,
+          "value": 40130
+        },
+        {
+          "year": 2019,
+          "value": 40540
+        },
+        {
+          "year": 2020,
+          "value": 38950
+        },
+        {
+          "year": 2021,
+          "value": 40550
+        },
+        {
+          "year": 2022,
+          "value": 41040
+        },
+        {
+          "year": 2023,
+          "value": 40260
+        },
+        {
+          "year": 2024,
+          "value": 40150
+        },
+        {
+          "year": 2025,
+          "value": 40240
+        }
+      ],
+      "source": "Eurostat (nama_10_pc, CLV15_EUR_HAB), Ursprung Destatis VGR",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=de",
+      "note": "Kettengebunden, Preisbasis 2015 (Referenzjahr 2015), über alle Jahre konstant. Eurostat/Destatis veröffentlichen die reale Pro-Kopf-Reihe direkt; keine eigene Division nötig. Bevölkerungsbasis: Jahresdurchschnittsbevölkerung der VGR, nicht der 31.12.-Stand. Ergänzt die unveränderte nominale Reihe gdp-per-capita: nominal durch real ergibt exakt den BIP-Deflator 2015=100 (2024: 130,8; 2025: 134,8). 2024: -0,3 % real je Kopf = reales BIP 0,0 % minus Bevölkerungswachstum 0,3 %. Bruch 2022/23 durch die Umstellung auf die Zensus-2022-Bevölkerung; 2023-2025 vorläufig."
+    },
+    {
+      "id": "gdp-per-capita-pps",
+      "name": "BIP je Einwohner in Kaufkraftstandards (KKS)",
+      "unit": "KKS je Einwohner",
+      "series": [
+        {
+          "year": 2015,
+          "value": 34900
+        },
+        {
+          "year": 2016,
+          "value": 35800
+        },
+        {
+          "year": 2017,
+          "value": 37200
+        },
+        {
+          "year": 2018,
+          "value": 38200
+        },
+        {
+          "year": 2019,
+          "value": 38500
+        },
+        {
+          "year": 2020,
+          "value": 37500
+        },
+        {
+          "year": 2021,
+          "value": 39900
+        },
+        {
+          "year": 2022,
+          "value": 42400
+        },
+        {
+          "year": 2023,
+          "value": 44200
+        },
+        {
+          "year": 2024,
+          "value": 45500
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Eurostat (prc_ppp_ind, EXP_PPS_EU27_2020_HAB)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table?lang=de",
+      "note": "Absolute Kaufkraftstandards je Einwohner (1 PPS = 1 EUR EU27-Durchschnitt), Referenz EU27_2020, kein Index. 2024 vorläufig; 2025 noch nicht veröffentlicht. Dieselbe Tabelle enthält die Schweiz (2024: 60 000 PPS), daher gleiche PPP-Basis für den DE/CH-Vergleich; die Absolutwerte beruhen auf einem älteren VGR-Stand (2024: 4 305 Mrd. EUR)."
+    }
   ]
 }

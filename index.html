@@ -180,11 +180,29 @@
 
       <p class="explain">BIP je Einwohner in jeweiligen Preisen. Deutschland in Euro, die Schweiz in Franken; der Verlauf lässt sich vergleichen, die Niveaus nicht.</p>
       <div class="chart-card">
-        <h3 class="chart-title">BIP pro Kopf</h3>
+        <h3 class="chart-title">BIP pro Kopf (nominal)</h3>
         <div class="chart-box">
-          <canvas id="chart-gdp-per-capita" role="img" aria-label="Liniendiagramm: BIP je Einwohner in Deutschland in Euro und in der Schweiz in Franken 2015 bis 2025"></canvas>
+          <canvas id="chart-gdp-per-capita" role="img" aria-label="Liniendiagramm: nominales BIP je Einwohner in Deutschland in Euro und in der Schweiz in Franken 2015 bis 2025"></canvas>
         </div>
-        <p class="footnote">Keine Währungsumrechnung: Deutschland in EUR, Schweiz in CHF. Währung und Preisniveau unterscheiden sich; vergleichbar ist der Verlauf, nicht das Niveau.</p>
+        <p class="footnote">Keine Währungsumrechnung: Deutschland in EUR, Schweiz in CHF. Währung und Preisniveau unterscheiden sich; vergleichbar ist der Verlauf, nicht das Niveau. Nominal heisst: inklusive Preisveränderungen. Die reale Entwicklung zeigt das Diagramm darunter.</p>
+      </div>
+
+      <p class="explain">Reale Entwicklung ohne Preisveränderungen: Deutschland fällt von 40&nbsp;540 EUR je Einwohner im Jahr 2019 auf 40&nbsp;240 EUR im Jahr 2025, die Schweiz legt seit 2015 um rund 10 Prozent zu.</p>
+      <div class="chart-card">
+        <h3 class="chart-title">Reales BIP pro Kopf, 2015 = 100</h3>
+        <div class="chart-box">
+          <canvas id="chart-gdp-per-capita-real" role="img" aria-label="Liniendiagramm: reales BIP je Einwohner in Deutschland und der Schweiz 2015 bis 2025, Index 2015 gleich 100"></canvas>
+        </div>
+        <p class="footnote">Index 2015 = 100, berechnet aus den realen Reihen (Deutschland: EUR zu Preisen 2015, kettengebunden; Schweiz: CHF zu Preisen des Vorjahres). Unterschiedliche Währungen, nur der Verlauf zählt. Der Zensus 2022 erzeugt in der deutschen Reihe 2023 einen Bruch; der Rückgang von 2023 (−1,9 %) ist dadurch überzeichnet.</p>
+      </div>
+
+      <p class="explain">Kaufkraftstandards rechnen Unterschiede der Lebenshaltungskosten heraus und machen Euro und Franken ohne Wechselkurs vergleichbar. Die Schweiz liegt 2024 bei 60&nbsp;000 KKS, Deutschland bei 45&nbsp;500 KKS — die Kaufkraftlücke ist grösser, als der Wechselkurs nahelegt.</p>
+      <div class="chart-card">
+        <h3 class="chart-title">BIP pro Kopf in Kaufkraftstandards (KKS)</h3>
+        <div class="chart-box">
+          <canvas id="chart-gdp-per-capita-pps" role="img" aria-label="Liniendiagramm: BIP je Einwohner in Kaufkraftstandards für Deutschland und die Schweiz 2015 bis 2024"></canvas>
+        </div>
+        <p class="footnote">Absolute Werte je Einwohner aus derselben Eurostat-Tabelle (prc_ppp_ind), PPP-Basis EU27_2020. 2025 ist für beide Länder noch nicht publiziert; die Linien enden deshalb 2024 mit einer Lücke.</p>
       </div>
     </section>
 
@@ -217,6 +235,8 @@
         <li><strong>Beschäftigungsbruch 2019:</strong> Die Schweizer Erwerbstätigenstatistik wechselte die Erhebungsgrundlage; die Landwirtschaft fiel von 152&nbsp;000 auf 133&nbsp;000 Erwerbstätige.</li>
         <li><strong>Zwei Inflationsmaße:</strong> Deutschland nutzt den HVPI (2025: 2,3 %), der nationale VPI liegt bei 2,2 %. Die Schweiz nutzt den LIK.</li>
         <li><strong>2025 ist vorläufig:</strong> Viele Werte sind erste Schätzungen und können revidiert werden. Für die Schweizer Sektoren fehlen 2025 noch die Daten.</li>
+        <li><strong>Nominal vs. real:</strong> Die nominale Kurve steigt durch die Inflation, die reale zeigt den Stillstand. Deutschland stagniert real seit 2023 und liegt 2025 je Einwohner mit 40&nbsp;240 EUR unter dem Stand von 2019 (40&nbsp;540 EUR), rund 0,7 % kumuliert darunter.</li>
+        <li><strong>Kaufkraftstandards (KKS):</strong> Beide Länder stammen aus derselben Eurostat-Tabelle, PPP-Basis EU27_2020. Die Werte für die Schweiz und Deutschland fehlen 2025 noch.</li>
       </ul>
     </section>
   </main>

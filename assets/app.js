@@ -99,6 +99,17 @@ function values(item) {
   return YEARS.map((year) => valueFor(item, year));
 }
 
+function indexedPoints(item, baseYear = 2015) {
+  const base = valueFor(item, baseYear);
+  if (base === null || base === 0) {
+    throw new Error(`Kennzahl "${item.id}": Basiswert ${baseYear} fehlt`);
+  }
+  return YEARS.map((year) => {
+    const value = valueFor(item, year);
+    return { x: year, y: value === null ? null : (value / base) * 100 };
+  });
+}
+
 /* ---------- Daten laden ---------- */
 
 async function loadCountry(path) {
@@ -218,6 +229,11 @@ function lineDataset(country, id, label, extra = {}) {
     spanGaps: false,
     fill: false
   }, extra);
+}
+
+function indexedDataset(country, id, label, extra = {}) {
+  const item = indicator(country, id);
+  return lineDataset(country, id, label, Object.assign({ data: indexedPoints(item) }, extra));
 }
 
 function barDataset(country, id, label, extra = {}) {
@@ -474,6 +490,16 @@ function buildCharts() {
     lineDataset("de", "gdp-per-capita", "Deutschland (EUR)", { unit: "EUR" }),
     lineDataset("ch", "gdp-per-capita", "Schweiz (CHF)", { unit: "CHF" })
   ], lineOptions({ yTitle: "je Einwohner (EUR / CHF)", unit: "EUR", decimals: 0 }));
+
+  lineChart("chart-gdp-per-capita-real", [
+    indexedDataset("de", "gdp-per-capita-real", "Deutschland", { unit: "Index" }),
+    indexedDataset("ch", "gdp-per-capita-real", "Schweiz", { unit: "Index" })
+  ], lineOptions({ yTitle: "Index 2015 = 100", unit: "Index" }));
+
+  lineChart("chart-gdp-per-capita-pps", [
+    lineDataset("de", "gdp-per-capita-pps", "Deutschland", { unit: "KKS", spanGaps: false }),
+    lineDataset("ch", "gdp-per-capita-pps", "Schweiz", { unit: "KKS", spanGaps: false })
+  ], lineOptions({ yTitle: "KKS je Einwohner", unit: "KKS", decimals: 0 }));
 
   barChart("chart-exports", [
     barDataset("de", "exports-goods-services", "Deutschland (Mrd. EUR)", {

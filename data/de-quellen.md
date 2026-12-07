@@ -1,6 +1,6 @@
 # Quellen und Definitionen — Wirtschaftsdaten Deutschland 2015–2025
 
-Abrufdatum für alle Angaben: **6. Dezember 2026**. Alle Werte wurden per Webabruf bei der genannten Primärquelle abgerufen (Destatis, Eurostat, EZB, Deutsche Bundesbank). OECD.Stat, IWF und BMF waren nicht nötig. 2025 ist, soweit nicht anders vermerkt, vorläufig. Für die Kennzahlen 26–30 gilt das Abrufdatum **7. Dezember 2026**.
+Abrufdatum für alle Angaben: **6. Dezember 2026**. Alle Werte wurden per Webabruf bei der genannten Primärquelle abgerufen (Destatis, Eurostat, EZB, Deutsche Bundesbank). OECD.Stat, IWF und BMF waren nicht nötig. 2025 ist, soweit nicht anders vermerkt, vorläufig. Für die Kennzahlen 26–32 gilt das Abrufdatum **7. Dezember 2026**; die Kennzahlen 31–32 wurden über die Eurostat-Statistics-API (`format=JSON`) abgerufen.
 
 Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein Jahr noch nicht veröffentlicht ist, steht in `de.json` `null`.
 
@@ -142,6 +142,25 @@ Hinweis zu den Zeitreihen: Die Werte sind Jahresergebnisse 2015–2025. Wo ein J
 **URL:** https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Industrie-Verarbeitendes-Gewerbe/_Grafik/_Interaktiv/auftragseingangsindex.html — https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Auftragseingang/kae211.html
 **Abrufdatum:** 7. Dezember 2026.
 **Besonderheiten:** Jahreswert = Mittel der kalender- und saisonbereinigten Monatswerte (X13 JDemetra+); die Abweichung zu den Jahresmitteln der Originalwerte liegt 2021–2025 unter 0,5 %. Umbasierung von 2021=100 auf 2015=100 mit Faktor 100/89,22 (Jahresmittel 2015). Chartdaten bis Oktober 2026. Der Index deckt „ausgewählte Wirtschaftszweige“ des Abschnitts C ab, nicht alle Branchen.
+
+## 31. BIP je Einwohner, real (`gdp-per-capita-real`)
+**Definition:** Preisbereinigtes (kettengebundenes) BIP je Einwohner in EUR, Preisbasis und Referenzjahr 2015, über alle Jahre konstant.
+**Quelle:** Eurostat `nama_10_pc`, Einheit `CLV15_EUR_HAB` („Chain linked volumes (2015), euro per capita“), Ursprung Destatis VGR.
+**Datensatz:** GDP and main components per capita – annual data (`nama_10_pc`), Datenstand 07.12.2026.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Eurostat/Destatis veröffentlichen die reale Pro-Kopf-Reihe direkt, eine eigene Division war nicht nötig. Bevölkerungsbasis ist die Jahresdurchschnittsbevölkerung der VGR, **nicht** der 31.12.-Stand; eine eigene Division durch 12411-0001 würde die Konsistenz zur nominalen Reihe zerstören. Rechnerisch implizierte Bevölkerung: 2015 81,3 Mio., 2024 83,5 Mio.
+**Kontrolle (nominal ≈ real × Preisindex):** Die nominale Reihe `gdp-per-capita` geteilt durch die reale Reihe ergibt exakt den impliziten BIP-Deflator (2015 = 100): 2020 108,7; 2022 118,4; 2024 130,8; 2025 134,8. Derselbe Wert folgt aus nominalem BIP ÷ realem BIP (`nama_10_gdp`, `CLV15_MEUR`). 2024: reales Pro-Kopf-Wachstum −0,3 % = reales BIP 0,0 % − Bevölkerungswachstum 0,3 %.
+**Bruch 2022/23:** Die implizierte Bevölkerung springt von 82,5 Mio. (2022) auf 83,3 Mio. (2023), die Bevölkerungsfortschreibung zeigt nur +0,1 %; der Sprung fällt mit der Umstellung der VGR auf die Zensus-2022-Bevölkerung zusammen (vgl. Notiz zu `gdp-per-capita`). Der Rückgang 2023 (−1,9 %) ist dadurch überzeichnet; ab 2023 ist die Reihe konsistent. 2023–2025 vorläufig.
+
+## 32. BIP je Einwohner in Kaufkraftstandards (`gdp-per-capita-pps`)
+**Definition:** Nominales BIP je Einwohner, mit den Kaufkraftparitäten in absolute Kaufkraftstandards (PPS) umgerechnet. 1 PPS entspricht dem EU27-Durchschnitt, Referenz EU27_2020; kein Index auf den EU-Durchschnitt.
+**Quelle:** Eurostat `prc_ppp_ind`, `ppp_cat = GDP`, `na_item = EXP_PPS_EU27_2020_HAB` („Real expenditure per inhabitant, in PPS_EU27_2020“).
+**Datensatz:** Purchasing power parities, price level indices, nominal and real expenditures (`prc_ppp_ind`), Datenstand 10.07.2025.
+**URL:** https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table?lang=de
+**Abrufdatum:** 7. Dezember 2026.
+**Besonderheiten:** Absolute PPS-Werte je Einwohner, PPP-Referenz EU27_2020. Gegenprobe innerhalb derselben Tabelle: nominales BIP je Einwohner (`EXP_EUR_HAB`) ÷ Preisniveauindex (`PLI_EU27_2020`) = PPS-Wert (2024: 50 827 ÷ 1,117 = 45 500). 2024 vorläufig; **2025 noch nicht veröffentlicht** (Datensatz endet 2024), in `de.json` als `null`. Die Absolutwerte beruhen auf einem älteren VGR-Stand als `gdp-per-capita` (2024: 4 305 Mrd. EUR statt 4 386,94 Mrd. EUR); PPPs und Preisniveauindizes sind dieselben wie in `nama_10_pc`.
+**Hinweis für die CH-Reihe:** Dieselbe Tabelle enthält die Schweiz (gleiche Filter, `geo = CH`): 2015 46 900; 2020 46 600; 2021 51 600; 2022 57 200; 2023 58 500; 2024 60 000 PPS. DE und CH sind damit auf identischer PPP-Basis (EU27_2020) vergleichbar; `nama_10_pc` enthält die Schweiz **nicht** und scheidet für den DE/CH-Vergleich aus.
 
 ---
 

@@ -1,7 +1,7 @@
 # Wirtschaftsdaten Schweiz 2015–2025 — Quellen und Definitionen
 
 Alle Werte in `ch.json` wurden am **6. und 7. Dezember 2026** direkt bei der jeweiligen Primärquelle
-abgerufen (BFS, SECO, SNB, EFV, ElCom). Es wurden keine Zahlen aus dem Gedächtnis ergänzt.
+abgerufen (BFS, SECO, SNB, EFV, ElCom, Eurostat). Es wurden keine Zahlen aus dem Gedächtnis ergänzt.
 Wo eine Kennzahl nicht verifizierbar war, steht in der Reihe `null` und die Lücke ist unten
 unter „Weggelassen / nicht verifizierbar" begründet.
 
@@ -37,6 +37,38 @@ Definition: BIP zu laufenden Preisen je Einwohnerin und Einwohner (ständige Woh
 Quelle: BFS, „Bruttoinlandprodukt pro Kopf" (BFS-Nr. je-d-04.02.01.05), Publikation 25.08.2026.
 URL: https://www.statistik.admin.ch/de/asset/36814403
 Besonderheiten: 2024 und 2025 sind laut BFS provisorisch.
+
+### BIP pro Kopf, real (`gdp-per-capita-real`, CHF zu Preisen von 1991)
+Definition: Bruttoinlandprodukt je Einwohnerin und Einwohner, preisbereinigt und kettengewichtet.
+Das BFS publiziert die reale Pro-Kopf-Reihe als «BIP pro Kopf zu Preisen des Vorjahres»
+(Index 1991 = 100). Das Niveau in Preisen von 1991 ist Index × nominales BIP pro Kopf 1991
+(57 310,48 CHF).
+Quelle: BFS, «Bruttoinlandprodukt pro Kopf» (BFS-Nr. je-d-04.02.01.05, Tabelle T 04.02.01.05),
+Stand der Daten 25.08.2026; gleiche VGR-Totalrevision 2025 wie `gdp-growth`.
+URL: https://www.statistik.admin.ch/de/asset/36814403 (DAM-Asset 36814403)
+Abruf: 07.12.2026.
+Besonderheiten: Bevölkerungsbasis ist das **Jahresmittel** der ständigen Wohnbevölkerung
+(STATPOP), nicht der Jahresendstand. 2025 = erste Schätzung. Die nominale Reihe
+`gdp-per-capita` bleibt unverändert. Konsistenz-Kontrolle mit dem Jahresendstand (STATPOP):
+2021 real pro Kopf 5,37 % ≈ `gdp-growth` 6,2 % − Bevölkerungswachstum 0,8 % (8 670 300 →
+8 738 791) = 5,4 %; 2024 real pro Kopf 0,50 % ≈ 1,5 % − 1,0 % (8 962 258 → 9 051 029) = 0,5 %.
+Die Restdifferenz von höchstens 0,03 Prozentpunkten folgt aus dem Bevölkerungsmittel der
+BFS-Reihe gegenüber dem Jahresendstand.
+
+### BIP pro Kopf in Kaufkraftstandards (`gdp-per-capita-pps`, KKS je Einwohner)
+Definition: BIP je Einwohnerin und Einwohner in Kaufkraftstandards (PPS). PPS sind eine
+Kunstwährung, die Preisniveauunterschiede zwischen Ländern herausrechnet; 1 PPS entspricht dem
+EU-Durchschnitt (EU27 ab 2020).
+Quelle: Eurostat, Tabelle `prc_ppp_ind`, Kategorie BIP (`ppp_cat=GDP`), Reihe
+`EXP_PPS_EU27_2020_HAB` («Real expenditure per capita, in PPS_EU27_2020»).
+URL: https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table?lang=de
+Datensatz/Abruf: JSON-Stat-API (`geo=CH`), Datenstand 10.07.2025, Abruf 07.12.2026.
+Besonderheiten: Absolutwerte je Einwohner, kein Index auf den EU-Durchschnitt; Eurostat rundet
+auf 100 PPS. Die Reihe endet 2024, **2025 ist noch nicht publiziert** (`null`). Dieselbe Tabelle
+und Einheit wie die deutsche Reihe (2024: DE 45 500, CH 60 000 PPS), damit sind beide Länder ohne
+Wechselkursverzerrung vergleichbar. PPS statt Umrechnung zum CHF/EUR-Kurs, weil der Franken ein
+«Safe Haven» ist und der Kurs stark schwankt (2015 Aufgabe des Euro-Mindestkurses); ein
+Wechselkursvergleich würde Kursbewegungen statt realer Produktionsunterschiede messen.
 
 ## Preise
 
@@ -293,3 +325,5 @@ existiert daher nicht; es wird kein Indikator angelegt.
   der Wert 0,378 % ist der letzte verfügbare Stand, kein 31.12.-Wert.
 - **Detaillierte MEM-Wertschöpfung:** Die BFS-Branchenrechnung weist die MEM-Industrie nicht als
   eigene Gruppe aus (nur NOGA-Abschnitte); deshalb nur der Exportanteil als Näherung.
+- **BIP pro Kopf in KKS 2025:** Eurostat `prc_ppp_ind` endet 2024 (Datenstand
+  10.07.2025); für 2025 liegt noch kein Wert vor (`null` in `ch.json`).
