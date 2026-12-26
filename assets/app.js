@@ -584,15 +584,15 @@ function buildCharts() {
     lineDataset("ch", "industrial-production-index", "Schweiz")
   ], lineOptions({ yTitle: "Index 2015 = 100", unit: "Index" }));
 
-  lineChart("chart-power-household", [
-    lineDataset("de", "electricity-price-household-vat-only", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
-    lineDataset("ch", "electricity-price-household", "Schweiz (Rp./kWh)", { unit: "Rp./kWh" })
-  ], lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 }));
-
-  lineChart("chart-power-industry", [
-    lineDataset("de", "electricity-price-industry-levies-no-vat", "Deutschland (ct/kWh)", { unit: "ct/kWh" }),
-    lineDataset("ch", "electricity-price-industry", "Schweiz (Rp./kWh)", { unit: "Rp./kWh" })
-  ], lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 }));
+  const powerOptions = lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 });
+  powerOptions.plugins.legend.labels.usePointStyle = false;
+  powerOptions.plugins.legend.labels.boxWidth = 24;
+  lineChart("chart-power", [
+    lineDataset("de", "electricity-price-household-vat-only", "Deutschland — Haushalte", { unit: "ct/kWh" }),
+    lineDataset("ch", "electricity-price-household", "Schweiz — Haushalte", { unit: "Rp./kWh" }),
+    lineDataset("de", "electricity-price-industry-levies-no-vat", "Deutschland — Industrie", { unit: "ct/kWh", borderDash: [6, 4] }),
+    lineDataset("ch", "electricity-price-industry", "Schweiz — Industrie", { unit: "Rp./kWh", borderDash: [6, 4] })
+  ], powerOptions);
 
   lineChart("chart-insolvencies", [
     lineDataset("de", "insolvencies-companies", "Deutschland", {
