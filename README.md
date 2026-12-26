@@ -4,7 +4,7 @@ Statische Website mit Kennzahlen 2015–2025 für Deutschland und die Schweiz: W
 
 ## Daten
 
-- `data/de.json` und `data/ch.json` enthalten je Land die Kennzahlen mit Zeitreihe, Quelle und Hinweisen; seit Dezember 2026 auch Außenhandel nach Warengruppen, Beschäftigung nach Branche, direkte Bundessteuer (CH) und steuerbare Umsätze.
+- `data/de.json` und `data/ch.json` enthalten je Land die Kennzahlen mit Zeitreihe, Quelle und Hinweisen; seit Dezember 2026 auch Außenhandel nach Warengruppen mit Detailaufschlüsselung (Metalle/Gold, Chemie/Pharma) und Top-10-Gütertabellen, Beschäftigung nach Branche, direkte Bundessteuer (CH) und steuerbare Umsätze.
 - Die Struktur: `{ country, countryCode, indicators: [{ id, name, unit, series: [{ year, value }], source, sourceUrl, note }] }`.
 - Fehlende Werte stehen als `null` und erscheinen im Chart als Lücke.
 - `data/de-quellen.md` und `data/ch-quellen.md` dokumentieren Definitionen, Quellen und Brüche. Die Seite bettet sie im Fußbereich ein.

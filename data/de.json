@@ -3781,6 +3781,762 @@
       "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
       "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
       "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. Restgröße: WZ D, E, M, N, O, P, R, S (Total minus benannte Abschnitte); Abschnitt O (Öffentliche Verwaltung) ist in der Veranlagungsstatistik nicht belegt (Status '-'). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-gold-de",
+      "name": "Anteil Gold an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 5.2
+        },
+        {
+          "year": 2016,
+          "value": 6.0
+        },
+        {
+          "year": 2017,
+          "value": 4.9
+        },
+        {
+          "year": 2018,
+          "value": 4.6
+        },
+        {
+          "year": 2019,
+          "value": 6.7
+        },
+        {
+          "year": 2020,
+          "value": 9.2
+        },
+        {
+          "year": 2021,
+          "value": 5.7
+        },
+        {
+          "year": 2022,
+          "value": 6.3
+        },
+        {
+          "year": 2023,
+          "value": 8.6
+        },
+        {
+          "year": 2024,
+          "value": 12.3
+        },
+        {
+          "year": 2025,
+          "value": 13.1
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-precious-de",
+      "name": "Anteil Silber/Platin an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.0
+        },
+        {
+          "year": 2016,
+          "value": 3.0
+        },
+        {
+          "year": 2017,
+          "value": 3.3
+        },
+        {
+          "year": 2018,
+          "value": 3.7
+        },
+        {
+          "year": 2019,
+          "value": 4.9
+        },
+        {
+          "year": 2020,
+          "value": 7.2
+        },
+        {
+          "year": 2021,
+          "value": 7.8
+        },
+        {
+          "year": 2022,
+          "value": 6.4
+        },
+        {
+          "year": 2023,
+          "value": 4.7
+        },
+        {
+          "year": 2024,
+          "value": 4.2
+        },
+        {
+          "year": 2025,
+          "value": 5.7
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-iron-steel-de",
+      "name": "Anteil Eisen und Stahl an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 27.4
+        },
+        {
+          "year": 2016,
+          "value": 25.9
+        },
+        {
+          "year": 2017,
+          "value": 27.4
+        },
+        {
+          "year": 2018,
+          "value": 27.6
+        },
+        {
+          "year": 2019,
+          "value": 25.8
+        },
+        {
+          "year": 2020,
+          "value": 23.1
+        },
+        {
+          "year": 2021,
+          "value": 25.9
+        },
+        {
+          "year": 2022,
+          "value": 28.6
+        },
+        {
+          "year": 2023,
+          "value": 27.3
+        },
+        {
+          "year": 2024,
+          "value": 25.4
+        },
+        {
+          "year": 2025,
+          "value": 23.1
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-aluminium-bm-de",
+      "name": "Anteil Aluminium und Buntmetalle an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 21.2
+        },
+        {
+          "year": 2016,
+          "value": 20.5
+        },
+        {
+          "year": 2017,
+          "value": 21.2
+        },
+        {
+          "year": 2018,
+          "value": 21.3
+        },
+        {
+          "year": 2019,
+          "value": 20.3
+        },
+        {
+          "year": 2020,
+          "value": 19.6
+        },
+        {
+          "year": 2021,
+          "value": 21.1
+        },
+        {
+          "year": 2022,
+          "value": 21.5
+        },
+        {
+          "year": 2023,
+          "value": 19.9
+        },
+        {
+          "year": 2024,
+          "value": 19.8
+        },
+        {
+          "year": 2025,
+          "value": 20.4
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-metal-goods-de",
+      "name": "Anteil übrige Metallwaren an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 43.2
+        },
+        {
+          "year": 2016,
+          "value": 44.6
+        },
+        {
+          "year": 2017,
+          "value": 43.2
+        },
+        {
+          "year": 2018,
+          "value": 42.8
+        },
+        {
+          "year": 2019,
+          "value": 42.3
+        },
+        {
+          "year": 2020,
+          "value": 40.9
+        },
+        {
+          "year": 2021,
+          "value": 39.5
+        },
+        {
+          "year": 2022,
+          "value": 37.2
+        },
+        {
+          "year": 2023,
+          "value": 39.5
+        },
+        {
+          "year": 2024,
+          "value": 38.3
+        },
+        {
+          "year": 2025,
+          "value": 37.7
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-export-pharma-de",
+      "name": "Anteil Pharma an der Chemiegruppe (Ausfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 36.4
+        },
+        {
+          "year": 2016,
+          "value": 36.6
+        },
+        {
+          "year": 2017,
+          "value": 36.6
+        },
+        {
+          "year": 2018,
+          "value": 38.5
+        },
+        {
+          "year": 2019,
+          "value": 38.2
+        },
+        {
+          "year": 2020,
+          "value": 40.8
+        },
+        {
+          "year": 2021,
+          "value": 39.6
+        },
+        {
+          "year": 2022,
+          "value": 39.7
+        },
+        {
+          "year": 2023,
+          "value": 41.4
+        },
+        {
+          "year": 2024,
+          "value": 42.5
+        },
+        {
+          "year": 2025,
+          "value": 43.7
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "Anteil an der SITC-Chemiegruppe (SITC 5) in %; Summe 100 %. Pharma = SITC 54 (Medizinische und pharmazeutische Erzeugnisse); übrige Chemie = SITC 5 ohne 54 (51–53 und 55–59). Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-export-other-de",
+      "name": "Anteil übrige Chemie an der Chemiegruppe (Ausfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 63.6
+        },
+        {
+          "year": 2016,
+          "value": 63.4
+        },
+        {
+          "year": 2017,
+          "value": 63.4
+        },
+        {
+          "year": 2018,
+          "value": 61.5
+        },
+        {
+          "year": 2019,
+          "value": 61.8
+        },
+        {
+          "year": 2020,
+          "value": 59.2
+        },
+        {
+          "year": 2021,
+          "value": 60.4
+        },
+        {
+          "year": 2022,
+          "value": 60.3
+        },
+        {
+          "year": 2023,
+          "value": 58.6
+        },
+        {
+          "year": 2024,
+          "value": 57.5
+        },
+        {
+          "year": 2025,
+          "value": 56.3
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "Anteil an der SITC-Chemiegruppe (SITC 5) in %; Summe 100 %. Pharma = SITC 54 (Medizinische und pharmazeutische Erzeugnisse); übrige Chemie = SITC 5 ohne 54 (51–53 und 55–59). Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-gold-de",
+      "name": "Anteil Gold an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 7.7
+        },
+        {
+          "year": 2016,
+          "value": 9.3
+        },
+        {
+          "year": 2017,
+          "value": 8.4
+        },
+        {
+          "year": 2018,
+          "value": 6.9
+        },
+        {
+          "year": 2019,
+          "value": 7.8
+        },
+        {
+          "year": 2020,
+          "value": 13.7
+        },
+        {
+          "year": 2021,
+          "value": 11.7
+        },
+        {
+          "year": 2022,
+          "value": 11.3
+        },
+        {
+          "year": 2023,
+          "value": 7.1
+        },
+        {
+          "year": 2024,
+          "value": 8.5
+        },
+        {
+          "year": 2025,
+          "value": 14.3
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-precious-de",
+      "name": "Anteil Silber/Platin an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.4
+        },
+        {
+          "year": 2016,
+          "value": 4.1
+        },
+        {
+          "year": 2017,
+          "value": 4.7
+        },
+        {
+          "year": 2018,
+          "value": 4.5
+        },
+        {
+          "year": 2019,
+          "value": 6.0
+        },
+        {
+          "year": 2020,
+          "value": 8.2
+        },
+        {
+          "year": 2021,
+          "value": 9.6
+        },
+        {
+          "year": 2022,
+          "value": 7.3
+        },
+        {
+          "year": 2023,
+          "value": 5.8
+        },
+        {
+          "year": 2024,
+          "value": 4.9
+        },
+        {
+          "year": 2025,
+          "value": 5.7
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-iron-steel-de",
+      "name": "Anteil Eisen und Stahl an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 30.3
+        },
+        {
+          "year": 2016,
+          "value": 28.4
+        },
+        {
+          "year": 2017,
+          "value": 30.4
+        },
+        {
+          "year": 2018,
+          "value": 31.7
+        },
+        {
+          "year": 2019,
+          "value": 29.4
+        },
+        {
+          "year": 2020,
+          "value": 24.5
+        },
+        {
+          "year": 2021,
+          "value": 27.9
+        },
+        {
+          "year": 2022,
+          "value": 28.4
+        },
+        {
+          "year": 2023,
+          "value": 28.6
+        },
+        {
+          "year": 2024,
+          "value": 26.9
+        },
+        {
+          "year": 2025,
+          "value": 23.6
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-aluminium-bm-de",
+      "name": "Anteil Aluminium und Buntmetalle an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 25.5
+        },
+        {
+          "year": 2016,
+          "value": 24.2
+        },
+        {
+          "year": 2017,
+          "value": 24.7
+        },
+        {
+          "year": 2018,
+          "value": 25.0
+        },
+        {
+          "year": 2019,
+          "value": 23.5
+        },
+        {
+          "year": 2020,
+          "value": 21.2
+        },
+        {
+          "year": 2021,
+          "value": 21.6
+        },
+        {
+          "year": 2022,
+          "value": 24.9
+        },
+        {
+          "year": 2023,
+          "value": 24.6
+        },
+        {
+          "year": 2024,
+          "value": 25.5
+        },
+        {
+          "year": 2025,
+          "value": 23.0
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-metal-goods-de",
+      "name": "Anteil übrige Metallwaren an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 32.1
+        },
+        {
+          "year": 2016,
+          "value": 34.0
+        },
+        {
+          "year": 2017,
+          "value": 31.8
+        },
+        {
+          "year": 2018,
+          "value": 31.9
+        },
+        {
+          "year": 2019,
+          "value": 33.3
+        },
+        {
+          "year": 2020,
+          "value": 32.4
+        },
+        {
+          "year": 2021,
+          "value": 29.2
+        },
+        {
+          "year": 2022,
+          "value": 28.1
+        },
+        {
+          "year": 2023,
+          "value": 33.9
+        },
+        {
+          "year": 2024,
+          "value": 34.2
+        },
+        {
+          "year": 2025,
+          "value": 33.4
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-/3-Steller, Tabellen 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ430",
+      "note": "Anteil an der SITC-Metallgruppe (SITC 67 + 68 + 69 + 97) in %; Summe 100 %. Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-import-pharma-de",
+      "name": "Anteil Pharma an der Chemiegruppe (Einfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 33.6
+        },
+        {
+          "year": 2016,
+          "value": 35.1
+        },
+        {
+          "year": 2017,
+          "value": 34.4
+        },
+        {
+          "year": 2018,
+          "value": 32.8
+        },
+        {
+          "year": 2019,
+          "value": 35.2
+        },
+        {
+          "year": 2020,
+          "value": 39.3
+        },
+        {
+          "year": 2021,
+          "value": 39.3
+        },
+        {
+          "year": 2022,
+          "value": 33.8
+        },
+        {
+          "year": 2023,
+          "value": 37.5
+        },
+        {
+          "year": 2024,
+          "value": 39.5
+        },
+        {
+          "year": 2025,
+          "value": 40.3
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "Anteil an der SITC-Chemiegruppe (SITC 5) in %; Summe 100 %. Pharma = SITC 54 (Medizinische und pharmazeutische Erzeugnisse); übrige Chemie = SITC 5 ohne 54 (51–53 und 55–59). Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-import-other-de",
+      "name": "Anteil übrige Chemie an der Chemiegruppe (Einfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 66.4
+        },
+        {
+          "year": 2016,
+          "value": 64.9
+        },
+        {
+          "year": 2017,
+          "value": 65.6
+        },
+        {
+          "year": 2018,
+          "value": 67.2
+        },
+        {
+          "year": 2019,
+          "value": 64.8
+        },
+        {
+          "year": 2020,
+          "value": 60.7
+        },
+        {
+          "year": 2021,
+          "value": 60.7
+        },
+        {
+          "year": 2022,
+          "value": 66.2
+        },
+        {
+          "year": 2023,
+          "value": 62.5
+        },
+        {
+          "year": 2024,
+          "value": 60.5
+        },
+        {
+          "year": 2025,
+          "value": 59.7
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "Anteil an der SITC-Chemiegruppe (SITC 5) in %; Summe 100 %. Pharma = SITC 54 (Medizinische und pharmazeutische Erzeugnisse); übrige Chemie = SITC 5 ohne 54 (51–53 und 55–59). Abruf 26.12.2026."
     }
   ]
 }

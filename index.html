@@ -26,6 +26,23 @@
     </div>
   </header>
 
+  <nav class="toc" aria-label="Kapitel">
+    <div class="wrap toc-links">
+      <a href="#h-wachstum">Wirtschaftswachstum</a>
+      <a href="#h-inflation">Inflation</a>
+      <a href="#h-arbeit">Arbeitslosigkeit</a>
+      <a href="#h-geld">Geldpolitik</a>
+      <a href="#h-haushalt">Staatshaushalt</a>
+      <a href="#h-sektoren">Sektoren</a>
+      <a href="#h-standort">Standort &amp; Strukturwandel</a>
+      <a href="#h-handel">Außenhandel</a>
+      <a href="#h-waren">Außenhandel: Waren</a>
+      <a href="#h-branchen">Beschäftigung nach Branche</a>
+      <a href="#h-steuern">Steuern nach Sektor</a>
+      <a href="#quellen">Quellen</a>
+    </div>
+  </nav>
+
   <main id="main" class="wrap">
     <div id="load-error" class="load-error" role="alert" hidden>
       <strong>Die Daten konnten nicht geladen werden.</strong>
@@ -45,6 +62,7 @@
         <div class="chart-box">
           <canvas id="chart-growth" role="img" aria-label="Liniendiagramm: reales BIP-Wachstum in Deutschland und der Schweiz 2015 bis 2025"></canvas>
         </div>
+        <p class="footnote">Schweizer VGR-Revision 2025: Das BFS hat die Volkswirtschaftliche Gesamtrechnung total revidiert. Alle BIP-Werte folgen der neuen Reihe; ältere Publikationen weichen ab. 2025 ist vorläufig: Viele Werte sind erste Schätzungen und können revidiert werden. Für die Schweizer Sektoren fehlen 2025 noch die Daten.</p>
       </div>
     </section>
 
@@ -55,6 +73,7 @@
         <div class="chart-box">
           <canvas id="chart-inflation" role="img" aria-label="Liniendiagramm: Inflationsrate in Deutschland und der Schweiz 2015 bis 2025"></canvas>
         </div>
+        <p class="footnote">Zwei Inflationsmaße: Deutschland nutzt den HVPI (2025: 2,3&nbsp;%), der nationale VPI liegt bei 2,2&nbsp;%. Die Schweiz nutzt den LIK.</p>
       </div>
     </section>
 
@@ -106,7 +125,7 @@
           </div>
         </div>
       </div>
-      <p class="footnote">Deutschland: Bruttoschulden des Gesamtstaats (Maastricht-Definition); Defizit negativ, Überschuss positiv. Schweiz: Gesamtstaat nach derselben Maastricht-Definition; der Wert 2025 (23,4&nbsp;%) ist eine EFV-Prognose.</p>
+      <p class="footnote">Deutschland: Bruttoschulden des Gesamtstaats (Maastricht-Definition); Defizit negativ, Überschuss positiv. Schweiz: Gesamtstaat nach derselben Maastricht-Definition; der Wert 2025 (23,4&nbsp;%) ist eine EFV-Prognose. Schuldenbruch Bund 2023: Das neue Rechnungsmodell (FHG-Revision) hebt die ausgewiesenen Nettoschulden des Bundes von 10,1&nbsp;% auf 16,9&nbsp;% des BIP. Schuldenquote Gesamtstaat: Die Schweizer Gesamtstaatsquote liegt mit 23,4&nbsp;% weit unter der deutschen von 62,8&nbsp;%; der Schweizer Wert 2025 ist eine Prognose der EFV.</p>
     </section>
 
     <section aria-labelledby="h-sektoren">
@@ -156,7 +175,7 @@
           <div class="chart-box">
             <canvas id="chart-insolvencies" role="img" aria-label="Liniendiagramm: Unternehmensinsolvenzen je 100 000 Einwohner in Deutschland und der Schweiz 2015 bis 2025"></canvas>
           </div>
-          <p class="footnote">Insolvenzen je 100&nbsp;000 Einwohner, berechnet aus den absoluten Verfahren und der Jahresdurchschnittsbevölkerung. Die Normalisierung macht die Ländergrössen vergleichbar. Deutschland ohne Verbraucher- und Nachtragsverfahren, Schweiz ohne Privatkonkurse.</p>
+          <p class="footnote">Insolvenzen je 100&nbsp;000 Einwohner, berechnet aus den absoluten Verfahren und der Jahresdurchschnittsbevölkerung. Die Normalisierung macht die Ländergrössen vergleichbar. Deutschland ohne Verbraucher- und Nachtragsverfahren, Schweiz ohne Privatkonkurse. Insolvenzbruch Schweiz 2025: Revidierter Fragebogen und seit 1.1.2025 Konkursbegehren auch bei unbezahlten öffentlich-rechtlichen Forderungen. Die Konkurse steigen um 61,2&nbsp;% auf 12&nbsp;485 (im Chart je 100&nbsp;000 Einwohner); frühere Gesamtzahlen zählen breiter und sind nicht vergleichbar.</p>
         </div>
         <div class="chart-card">
           <h3 class="chart-title">Auftragseingang Verarbeitendes Gewerbe (Schweiz: keine vergleichbare Reihe)</h3>
@@ -173,7 +192,7 @@
         <div class="chart-box">
           <canvas id="chart-gdp-per-capita" role="img" aria-label="Liniendiagramm: nominales BIP je Einwohner in Deutschland in Euro und in der Schweiz in Franken 2015 bis 2025"></canvas>
         </div>
-        <p class="footnote">Keine Währungsumrechnung: Deutschland in EUR, Schweiz in CHF. Währung und Preisniveau unterscheiden sich; vergleichbar ist der Verlauf, nicht das Niveau. Nominal heisst: inklusive Preisveränderungen. Die reale Entwicklung zeigt das Diagramm darunter.</p>
+        <p class="footnote">Keine Währungsumrechnung: Deutschland in EUR, Schweiz in CHF. Währung und Preisniveau unterscheiden sich; vergleichbar ist der Verlauf, nicht das Niveau. Nominal heisst: inklusive Preisveränderungen. Die reale Entwicklung zeigt das Diagramm darunter. Nominal vs. real: Die nominale Kurve steigt durch die Inflation, die reale zeigt den Stillstand. Deutschland stagniert real seit 2023 und liegt 2025 je Einwohner mit 40&nbsp;240 EUR unter dem Stand von 2019 (40&nbsp;540 EUR), rund 0,7&nbsp;% kumuliert darunter.</p>
       </div>
 
       <p class="explain">Reale Entwicklung ohne Preisveränderungen: Deutschland fällt von 40&nbsp;540 EUR je Einwohner im Jahr 2019 auf 40&nbsp;240 EUR im Jahr 2025, die Schweiz legt seit 2015 um rund 10 Prozent zu.</p>
@@ -191,7 +210,7 @@
         <div class="chart-box">
           <canvas id="chart-gdp-per-capita-pps" role="img" aria-label="Liniendiagramm: BIP je Einwohner in Kaufkraftstandards für Deutschland und die Schweiz 2015 bis 2024"></canvas>
         </div>
-        <p class="footnote">Absolute Werte je Einwohner aus derselben Eurostat-Tabelle (prc_ppp_ind), PPP-Basis EU27_2020. 2025 ist für beide Länder noch nicht publiziert; die Linien enden deshalb 2024 mit einer Lücke.</p>
+        <p class="footnote">Absolute Werte je Einwohner aus derselben Eurostat-Tabelle (prc_ppp_ind), PPP-Basis EU27_2020. 2025 ist für beide Länder noch nicht publiziert; die Linien enden deshalb 2024 mit einer Lücke. Kaufkraftstandards (KKS): Beide Länder stammen aus derselben Eurostat-Tabelle, PPP-Basis EU27_2020. Die Werte für die Schweiz und Deutschland fehlen 2025 noch.</p>
       </div>
     </section>
 
@@ -244,7 +263,177 @@
           </div>
         </div>
       </div>
-      <p class="footnote">Anteile in % der gesamten Warenaus- bzw. -einfuhren (Wert); die Gruppen summieren sich mit der Restgrösse «Übrige» auf 100 %. Schweiz: CPA-Warengruppen (BFS/BAZG, Tabelle je-d-06.05.05). Deutschland: SITC-Gruppen (Destatis, 1-/2-Steller 51000BJ410/51000BJ420, Totale 51000-0001; Abruf über DBnomics). Die Abgrenzungen unterscheiden sich: Deutschland fasst Chemie als SITC 5 (alle chemischen Erzeugnisse), Maschinen als SITC 71–77, Fahrzeuge als SITC 78–79, Metalle als SITC 67–69 plus Gold (SITC 97) und Lebensmittel als SITC 0+1+4; die Schweiz nutzt CPA-Gruppen (Chemie und Pharma, Maschinen/Elektronik/Apparate, Fahrzeuge, Metalle inkl. Gold, Uhren separat). Gold dominiert die schweizerische Metallgruppe; 2025 gingen grosse Goldlieferungen in die USA. Abruf 26.12.2026.</p>
+      <p class="footnote">Anteile in % der gesamten Warenaus- bzw. -einfuhren (Wert); die Gruppen summieren sich mit der Restgrösse «Übrige» auf 100 %. Schweiz: CPA-Warengruppen (BFS/BAZG, Tabelle je-d-06.05.05). Deutschland: SITC-Gruppen (Destatis, 1-/2-Steller 51000BJ410/51000BJ420, Totale 51000-0001; Abruf über DBnomics). Die Gruppen sind nur angenähert vergleichbar: Deutschland fasst Chemie als SITC 5 (alle chemischen Erzeugnisse), Maschinen als SITC 71–77, Fahrzeuge als SITC 78–79, Metalle als SITC 67–69 plus Gold (SITC 97) und Lebensmittel als SITC 0+1+4; die Schweiz nutzt CPA-Gruppen (Chemie und Pharma, Maschinen/Elektronik/Apparate, Fahrzeuge, Metalle inkl. Gold, Uhren separat). Gold dominiert die schweizerische Metallgruppe; 2025 gingen grosse Goldlieferungen in die USA. Abruf 26.12.2026.</p>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Metallgruppe im Detail: Ausfuhren</h3>
+          <div class="chart-grid">
+            <div>
+              <h4 class="chart-title">Schweiz</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-metals-detail-export-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Metallgruppe bei den Warenausfuhren der Schweiz 2015 bis 2025 in Prozent (Gold, übrige Edelmetalle, Eisen und Stahl, Aluminium und Buntmetalle, übrige Metallwaren, Restmetalle)"></canvas>
+              </div>
+            </div>
+            <div>
+              <h4 class="chart-title">Deutschland</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-metals-detail-export-de" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Metallgruppe bei den Warenausfuhren Deutschlands 2015 bis 2025 in Prozent (Gold, Silber/Platin, Eisen und Stahl, Aluminium und Buntmetalle, übrige Metallwaren)"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Metallgruppe im Detail: Einfuhren</h3>
+          <div class="chart-grid">
+            <div>
+              <h4 class="chart-title">Schweiz</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-metals-detail-import-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Metallgruppe bei den Wareneinfuhren der Schweiz 2015 bis 2025 in Prozent (Gold, übrige Edelmetalle, Eisen und Stahl, Aluminium und Buntmetalle, übrige Metallwaren, Restmetalle)"></canvas>
+              </div>
+            </div>
+            <div>
+              <h4 class="chart-title">Deutschland</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-metals-detail-import-de" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Metallgruppe bei den Wareneinfuhren Deutschlands 2015 bis 2025 in Prozent (Gold, Silber/Platin, Eisen und Stahl, Aluminium und Buntmetalle, übrige Metallwaren)"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Zusammensetzung der Metallgruppe, Anteile in % der jeweiligen Metallgruppe; auf 0,1&nbsp;% gerundet, die letzte Gruppe trägt die Rundungsdifferenz; Summe 100&nbsp;%. Schweiz: Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin; KN 7113 sind Bijouterie- und Juwelierwaren und zählen zur BFS-Gruppe Schmuckwaren, nicht zu den Edelmetallen); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen BFS-Metallgruppe (KN 79–81 sowie Zuordnungsrest). Deutschland: Gold = SITC 97 (Gold, nicht monetär); Silber/Platin = SITC 681 (3-Steller); Eisen und Stahl = SITC 67; Aluminium und Buntmetalle = SITC 68 ohne 681; übrige Metallwaren = SITC 69. Die schweizerische Metallgruppe inkl. Gold erreichte 2025 38,5&nbsp;% der Warenausfuhren (177,4 Mrd. CHF) und war von Goldlieferungen in die USA dominiert; Gold macht 2025 92,1&nbsp;% der Metallgruppe bei den Ausfuhren und 90,7&nbsp;% bei den Einfuhren aus. Quellen: Schweiz BAZG, Aussenhandelsstatistik nach KN-Positionen (TN8), Jahreswerte Wert_CHF, mit BFS/BAZG je-d-06.05.05 als Gruppentotal; Deutschland Destatis, Außenhandel nach SITC (1-/2-/3-Steller 51000BJ410/51000BJ420/51000BJ430; Totale 51000-0001), Abruf über DBnomics. Abruf 26.12.2026.</p>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Chemie und Pharma im Detail: Ausfuhren</h3>
+          <div class="chart-grid">
+            <div>
+              <h4 class="chart-title">Schweiz</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-chem-detail-export-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Chemiegruppe bei den Warenausfuhren der Schweiz 2015 bis 2025 in Prozent (Pharma, übrige Chemie)"></canvas>
+              </div>
+            </div>
+            <div>
+              <h4 class="chart-title">Deutschland</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-chem-detail-export-de" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Chemiegruppe bei den Warenausfuhren Deutschlands 2015 bis 2025 in Prozent (Pharma, übrige Chemie)"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Chemie und Pharma im Detail: Einfuhren</h3>
+          <div class="chart-grid">
+            <div>
+              <h4 class="chart-title">Schweiz</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-chem-detail-import-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Chemiegruppe bei den Wareneinfuhren der Schweiz 2015 bis 2025 in Prozent (Pharma, übrige Chemie)"></canvas>
+              </div>
+            </div>
+            <div>
+              <h4 class="chart-title">Deutschland</h4>
+              <div class="chart-box chart-box-sm">
+                <canvas id="chart-chem-detail-import-de" role="img" aria-label="Gestapeltes Balkendiagramm: Zusammensetzung der Chemiegruppe bei den Wareneinfuhren Deutschlands 2015 bis 2025 in Prozent (Pharma, übrige Chemie)"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Zusammensetzung der Chemiegruppe, Anteile in % der jeweiligen Chemiegruppe; auf 0,1&nbsp;% gerundet, die letzte Gruppe trägt die Rundungsdifferenz; Summe 100&nbsp;%. Schweiz: Pharma = CPA 21 (Zuordnung der TN8-Tarifnummern zur CPA 21 über die BAZG-Mappingtabelle, Stichtag 1.7. des Jahres); übrige Chemie = offizielle BFS-Chemiegruppe (je-d-06.05.05) minus Pharma, enthält CPA 20 und die Zuordnungsdifferenz zwischen TN8 und BFS-Gruppe (2015 rund 2,2 Mrd. CHF, 2025 0,6 Mrd. CHF). Deutschland: Pharma = SITC 54 (Medizinische und pharmazeutische Erzeugnisse); übrige Chemie = SITC 5 ohne 54 (51–53 und 55–59). Quellen: Schweiz BAZG, Aussenhandelsstatistik nach KN-Positionen (TN8), mit BFS/BAZG je-d-06.05.05 als Gruppentotal; Deutschland Destatis, Außenhandel nach SITC (1-/2-Steller 51000BJ410/51000BJ420; Totale 51000-0001), Abruf über DBnomics. Abruf 26.12.2026.</p>
+
+      <h3 class="chart-title">Die zehn grössten Warenpositionen 2025</h3>
+      <details class="source top-goods">
+        <summary>Schweiz: Ausfuhren 2025 — Top 10</summary>
+        <div class="source-body">
+          <p class="goods-meta">Quelle: BAZG, Aussenhandelsstatistik nach KN-Positionen (TN8), Tarifnummer8, Jahreswert 2025 (Wert_CHF), Warennamen gemäss BAZG; Anteile an den gesamten Warenausfuhren 2025 gemäss BFS/BAZG je-d-06.05.05 (461,0 Mrd. CHF). Abruf 26.12.2026.</p>
+          <div class="table-wrap">
+            <table class="goods-table">
+              <thead><tr><th>Rang</th><th>Code (KN)</th><th>Warenname (BAZG)</th><th>Wert (Mrd. CHF)</th><th>Anteil an Ausfuhren (%)</th></tr></thead>
+              <tbody>
+              <tr><td>1</td><td>7108.1200</td><td>Gold, einschl. platiniertes Gold, in Rohform, zu anderen als zu monetären Zwecken (ausg. als Pulver) im Spezialhandel ab 1.1.2012 enthalten</td><td>149,6</td><td>32,4</td></tr>
+              <tr><td>2</td><td>3002.1500</td><td>Immunologische Erzeugnisse, dosiert oder in Aufmachung für den Einzelverkauf (ausg. diagnostische Reagenzien)</td><td>48,8</td><td>10,6</td></tr>
+              <tr><td>3</td><td>3004.9000</td><td>Arzneiwaren, die aus gemischten oder ungemischten Erzeugnissen zu therapeutischen oder prophylaktischen Zwecken bestehen, dosiert einschliesslich solcher, die über die Haut verabreicht werden oder in Aufmachungen für den Einzelverkauf (ausg. Antibiotika, Hormone oder als Hormone gebrauchte Steroide, Alkaloide, Provitamine, Vitamine, ihre Derivate, aktive Substanzen gegen Malaria oder Sets für blinde klinische Studien enthaltend)</td><td>37,3</td><td>8,1</td></tr>
+              <tr><td>4</td><td>2933.9900</td><td>Verbindungen, heterocyclisch, nur mit Stickstoff als Heteroatome, a.n.g.</td><td>15,0</td><td>3,3</td></tr>
+              <tr><td>5</td><td>7108.1300</td><td>Gold, einschl. platiniertes Gold, als Halbzeug, zu anderen als zu monetären Zwecken</td><td>13,7</td><td>3,0</td></tr>
+              <tr><td>6</td><td>7113.1900</td><td>Bijouterie und Juwelierwaren sowie Teile davon, aus anderen Edelmetallen als Silber, auch mit Edelmetallen überzogen oder plattiert (ausg. solche über 100 Jahre alt)</td><td>12,6</td><td>2,7</td></tr>
+              <tr><td>7</td><td>9102.2100</td><td>Armbanduhren, einschl. Stoppuhren des gleichen Typs, mit automatischem Aufzug (ausg. solche aus Edelmetallen oder Edelmetallplattierungen)</td><td>11,6</td><td>2,5</td></tr>
+              <tr><td>8</td><td>2933.5900</td><td>Verbindungen, heterocyclisch, nur mit Stickstoff als Heteroatome, die einen Pyrimidinring, auch hydriert, oder einen Piperazinring in der Struktur enthalten, a.n.g.</td><td>9,1</td><td>2,0</td></tr>
+              <tr><td>9</td><td>9101.2100</td><td>Armbanduhren, einschl. Stoppuhren des gleichen Typs, aus Edelmetallen oder Edelmetallplattierungen, mit automatischem Aufzug (ausg. solche mit Boden aus Stahl)</td><td>6,8</td><td>1,5</td></tr>
+              <tr><td>10</td><td>3002.1400</td><td>Immunologische Erzeugnisse, gemischt, weder dosiert noch in Aufmachung für den Einzelverkauf (ausg. diagnostische Reagenzien)</td><td>5,1</td><td>1,1</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+      <details class="source top-goods">
+        <summary>Schweiz: Einfuhren 2025 — Top 10</summary>
+        <div class="source-body">
+          <p class="goods-meta">Quelle: BAZG, Aussenhandelsstatistik nach KN-Positionen (TN8), Tarifnummer8, Jahreswert 2025 (Wert_CHF), Warennamen gemäss BAZG; Anteile an den gesamten Wareneinfuhren 2025 gemäss BFS/BAZG je-d-06.05.05 (423,2 Mrd. CHF). Abruf 26.12.2026.</p>
+          <div class="table-wrap">
+            <table class="goods-table">
+              <thead><tr><th>Rang</th><th>Code (KN)</th><th>Warenname (BAZG)</th><th>Wert (Mrd. CHF)</th><th>Anteil an Einfuhren (%)</th></tr></thead>
+              <tbody>
+              <tr><td>1</td><td>7108.1200</td><td>Gold, einschl. platiniertes Gold, in Rohform, zu anderen als zu monetären Zwecken (ausg. als Pulver) im Spezialhandel ab 1.1.2012 enthalten</td><td>173,7</td><td>41,1</td></tr>
+              <tr><td>2</td><td>3004.9000</td><td>Arzneiwaren, die aus gemischten oder ungemischten Erzeugnissen zu therapeutischen oder prophylaktischen Zwecken bestehen, dosiert einschliesslich solcher, die über die Haut verabreicht werden oder in Aufmachungen für den Einzelverkauf (ausg. Antibiotika, Hormone oder als Hormone gebrauchte Steroide, Alkaloide, Provitamine, Vitamine, ihre Derivate, aktive Substanzen gegen Malaria oder Sets für blinde klinische Studien enthaltend)</td><td>42,5</td><td>10,0</td></tr>
+              <tr><td>3</td><td>3002.1500</td><td>Immunologische Erzeugnisse, dosiert oder in Aufmachung für den Einzelverkauf (ausg. diagnostische Reagenzien)</td><td>10,8</td><td>2,6</td></tr>
+              <tr><td>4</td><td>7113.1900</td><td>Bijouterie und Juwelierwaren sowie Teile davon, aus anderen Edelmetallen als Silber, auch mit Edelmetallen überzogen oder plattiert (ausg. solche über 100 Jahre alt)</td><td>9,1</td><td>2,1</td></tr>
+              <tr><td>5</td><td>7112.9100</td><td>Abfälle und Schrott von Gold, einschl. Goldplattierungen, und andere Abfälle und Schrott, Gold oder Goldverbindungen enthaltend, von der hauptsächlich zur Wiedergewinnung von Edelmetallen verwendeten Art (ausg. Aschen sowie eingeschmolzener und zu Rohblöcken, Masseln oder zu ähnl. Formen gegossener Abfall und Schrott von Gold, andere Edelmetalle enthaltende Rückstände Gekrätz und Asche sowie Abfälle oder Schrott von elektrischen und elektronischen Geräten unter Pos. 8549)</td><td>4,5</td><td>1,1</td></tr>
+              <tr><td>6</td><td>3002.1400</td><td>Immunologische Erzeugnisse, gemischt, weder dosiert noch in Aufmachung für den Einzelverkauf (ausg. diagnostische Reagenzien)</td><td>3,6</td><td>0,9</td></tr>
+              <tr><td>7</td><td>3002.1200</td><td>Antisera und andere Blutfraktionen, auch modifiziert oder auf biotechnologischem Wege gewonnen</td><td>3,4</td><td>0,8</td></tr>
+              <tr><td>8</td><td>2933.5900</td><td>Verbindungen, heterocyclisch, nur mit Stickstoff als Heteroatome, die einen Pyrimidinring, auch hydriert, oder einen Piperazinring in der Struktur enthalten, a.n.g.</td><td>3,1</td><td>0,7</td></tr>
+              <tr><td>9</td><td>2716.0000</td><td>Elektrischer Strom</td><td>2,9</td><td>0,7</td></tr>
+              <tr><td>10</td><td>3004.3900</td><td>Arzneiwaren, Hormone oder als Hormone gebrauchte Steroide, jedoch keine Antibiotika enthaltend, dosiert, einschl. derer, welche zur perkutanen Verabreichung bestimmt sind, oder in Aufmachungen für den Einzelverkauf (ausg. Arzneiwaren, Insulin oder Cortikosteroidhormone, ihre Derivate und strukturellen Analoge enthaltend)</td><td>2,3</td><td>0,5</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+      <details class="source top-goods">
+        <summary>Deutschland: Ausfuhren 2025 — Top 10</summary>
+        <div class="source-body">
+          <p class="goods-meta">Quelle: Destatis, Außenhandel nach SITC, Tabelle 51000BJ420 (SITC 2-Steller), Jahreswerte 2025 (WERTA), deutsche Warennamen gemäss Destatis-Tabelle 51000-0005; Anteile an den gesamten Warenausfuhren 2025 (Totale 51000-0001: 1&nbsp;572,3 Mrd. EUR). Abruf 26.12.2026.</p>
+          <div class="table-wrap">
+            <table class="goods-table">
+              <thead><tr><th>Rang</th><th>Code (SITC 2-Steller)</th><th>Warenname (Destatis)</th><th>Wert (Mrd. EUR)</th><th>Anteil an Ausfuhren (%)</th></tr></thead>
+              <tbody>
+              <tr><td>1</td><td>SITC 78</td><td>Straßenfahrzeuge</td><td>246,0</td><td>15,6</td></tr>
+              <tr><td>2</td><td>SITC 77</td><td>Elektrische Maschinen, Apparate und Geräte</td><td>139,2</td><td>8,9</td></tr>
+              <tr><td>3</td><td>SITC 54</td><td>Medizinische und pharmazeutische Erzeugnisse</td><td>117,3</td><td>7,5</td></tr>
+              <tr><td>4</td><td>SITC 74</td><td>Maschinen, Apparate u.Geräte für verschied. Zwecke</td><td>113,7</td><td>7,2</td></tr>
+              <tr><td>5</td><td>SITC 72</td><td>Arbeitsmaschinen für besondere Zwecke</td><td>63,5</td><td>4,0</td></tr>
+              <tr><td>6</td><td>SITC 87</td><td>Mess-, Prüf-u.Kontrollinstrum.,-apparate u.-geräte</td><td>59,8</td><td>3,8</td></tr>
+              <tr><td>7</td><td>SITC 71</td><td>Kraftmaschinen und Kraftmaschinenausrüstungen</td><td>52,3</td><td>3,3</td></tr>
+              <tr><td>8</td><td>SITC 89</td><td>Verschiedene bearbeitete Waren, a.n.g.</td><td>49,7</td><td>3,2</td></tr>
+              <tr><td>9</td><td>SITC 69</td><td>Metallwaren, a.n.g.</td><td>47,4</td><td>3,0</td></tr>
+              <tr><td>10</td><td>SITC 79</td><td>Andere Beförderungsmittel</td><td>46,9</td><td>3,0</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+      <details class="source top-goods">
+        <summary>Deutschland: Einfuhren 2025 — Top 10</summary>
+        <div class="source-body">
+          <p class="goods-meta">Quelle: Destatis, Außenhandel nach SITC, Tabelle 51000BJ420 (SITC 2-Steller), Jahreswerte 2025 (WERTE), deutsche Warennamen gemäss Destatis-Tabelle 51000-0005; Anteile an den gesamten Wareneinfuhren 2025 (Totale 51000-0001: 1&nbsp;374,4 Mrd. EUR). Abruf 26.12.2026.</p>
+          <div class="table-wrap">
+            <table class="goods-table">
+              <thead><tr><th>Rang</th><th>Code (SITC 2-Steller)</th><th>Warenname (Destatis)</th><th>Wert (Mrd. EUR)</th><th>Anteil an Einfuhren (%)</th></tr></thead>
+              <tbody>
+              <tr><td>1</td><td>SITC 77</td><td>Elektrische Maschinen, Apparate und Geräte</td><td>145,2</td><td>10,6</td></tr>
+              <tr><td>2</td><td>SITC 78</td><td>Straßenfahrzeuge</td><td>137,7</td><td>10,0</td></tr>
+              <tr><td>3</td><td>SITC 54</td><td>Medizinische und pharmazeutische Erzeugnisse</td><td>76,9</td><td>5,6</td></tr>
+              <tr><td>4</td><td>SITC 33</td><td>Erdöl, Erdölerzeugnisse und verwandte Waren</td><td>60,2</td><td>4,4</td></tr>
+              <tr><td>5</td><td>SITC 74</td><td>Maschinen, Apparate u.Geräte für verschied. Zwecke</td><td>59,8</td><td>4,4</td></tr>
+              <tr><td>6</td><td>SITC 89</td><td>Verschiedene bearbeitete Waren, a.n.g.</td><td>49,4</td><td>3,6</td></tr>
+              <tr><td>7</td><td>SITC 71</td><td>Kraftmaschinen und Kraftmaschinenausrüstungen</td><td>46,0</td><td>3,3</td></tr>
+              <tr><td>8</td><td>SITC 84</td><td>Bekleidung und Bekleidungszubehör</td><td>45,4</td><td>3,3</td></tr>
+              <tr><td>9</td><td>SITC 76</td><td>Geräte f.d.Nachrichtentechnik / Bild- u.Tongeräte</td><td>44,3</td><td>3,2</td></tr>
+              <tr><td>10</td><td>SITC 75</td><td>Büro- und automatische Datenverarbeitungsmaschinen</td><td>41,4</td><td>3,0</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
     </section>
 
     <section aria-labelledby="h-branchen">
@@ -276,7 +465,7 @@
         </div>
         <p class="footnote">Je Branche zwei Balken: Schweiz (rot) und Deutschland (blau) im über den Regler oben gewählten Jahr, Voreinstellung 2025. Die Anteile beziehen sich jeweils auf die Gesamtzahl der Erwerbstätigen des Landes; die Branchengruppierungen der beiden Statistiken sind eng, aber nicht identisch abgegrenzt.</p>
       </div>
-      <p class="footnote">Anteile in % der Erwerbstätigen (Jahresdurchschnitt). Schweiz: BFS-Erwerbstätigenstatistik (Inlandkonzept), Abschnitte B–C zusammengefasst; Deutschland: Destatis-Erwerbstätigenrechnung (Inlandskonzept), Abschnitte B+C. Handel und Verkehr = G–H, Gastgewerbe = I, Information und Kommunikation = J, Finanzen und Versicherungen = K, Gesundheit und Sozialwesen = Q, Öffentliche Verwaltung = O; Übrige = Rest (u. a. Landwirtschaft A, Energie/Wasser D–E, Grundstücke L, Unternehmensdienstleistungen M–N, Erziehung P, Kunst R, sonstige Dienstleistungen S, private Haushalte T). Die bestehenden Erwerbstätigenanteile nach Sektoren bleiben unverändert. 2025: Schweiz 5,362 Mio., Deutschland 45,878 Mio. Erwerbstätige. Abruf 26.12.2026.</p>
+      <p class="footnote">Anteile in % der Erwerbstätigen (Jahresdurchschnitt) nach NOGA 2008 (Schweiz, Erwerbstätigenstatistik Inlandkonzept) bzw. WZ 2008 (Deutschland, Erwerbstätigenrechnung). Schweiz: BFS-Erwerbstätigenstatistik (Inlandkonzept), Abschnitte B–C zusammengefasst; Deutschland: Destatis-Erwerbstätigenrechnung (Inlandskonzept), Abschnitte B+C. Die Gruppen sind gleich zugeschnitten: Industrie = B–C (CH) bzw. B+C (DE), Handel und Verkehr = G–H, Gastgewerbe = I, Information und Kommunikation = J, Finanzen und Versicherungen = K, Gesundheit und Sozialwesen = Q, Öffentliche Verwaltung = O; Übrige = Rest (u. a. Landwirtschaft A, Energie/Wasser D–E, Grundstücke L, Unternehmensdienstleistungen M–N, Erziehung P, Kunst R, sonstige Dienstleistungen S, private Haushalte T). Beschäftigungsbruch 2019: Die Schweizer Erwerbstätigenstatistik wechselte die Erhebungsgrundlage; die Landwirtschaft fiel von 152&nbsp;000 auf 133&nbsp;000 Erwerbstätige. Die bestehenden Erwerbstätigenanteile nach Sektoren bleiben unverändert. 2025: Schweiz 5,362 Mio., Deutschland 45,878 Mio. Erwerbstätige. Abruf 26.12.2026.</p>
     </section>
 
     <section aria-labelledby="h-steuern">
@@ -311,26 +500,21 @@
           </div>
         </div>
       </div>
-      <p class="footnote">Steuerbare Umsätze sind Bemessungsgrundlagen, keine Steuereinnahmen; die Balkencharts zeigen Anteile der neun Branchengruppen (Summe 100 %, rundungsbedingt). Schweiz: ESTV-MWST-Statistik mit neuester Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert), 2015–2024 in Mrd. CHF, 2025 fehlt. 2015 stammt aus der Publikation 2018 (alte Datenbank), Bruch 2015→2016; für 2022 sind in T 4.1 K, O, P und T geheim gehalten, die Werte stammen aus dem T-4.4-Aggregat K+LN bzw. OPQTUZ. Gruppen Schweiz: A; B+C; F; G+H; I; J; K+L+N; M; D+E+R+S+O+P+Q+T+U+Z. Deutschland: Destatis-Umsatzsteuerstatistik (Veranlagungen) 73321-0002, 2015–2022 in Mrd. EUR, Verzug rund vier Jahre (2022 publiziert 20.10.2026; 2023–2025 fehlen). Bruch 2021: Steuerfreie Bank- und Versicherungsumsätze werden ab 2021 einbezogen; K springt 2020→2021 von 87,9 auf 801,3 Mrd. EUR, K+L von 288,6 auf 1 016,4 Mrd. EUR. Gruppen Deutschland: A; B+C; F; G+H; I; J; K+L; Q; D+E+M+N+O+P+R+S (O nicht belegt). Unterschiedliche Währungen, Abgrenzungen und Perioden: Niveaus nicht vergleichen. Abruf 26.12.2026.</p>
+      <p class="footnote">Steuerbare Umsätze sind Bemessungsgrundlagen, keine Steuereinnahmen; die Balkencharts zeigen Anteile der neun Branchengruppen (Summe 100 %, rundungsbedingt). Schweiz: ESTV-MWST-Statistik mit neuester Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert), 2015–2024 in Mrd. CHF, 2025 fehlt. 2015 stammt aus der Publikation 2018 (alte Datenbank), Bruch 2015→2016; für 2022 sind in T 4.1 K, O, P und T geheim gehalten, die Werte stammen aus dem T-4.4-Aggregat K+LN bzw. OPQTUZ. Gruppen Schweiz: A; B+C; F; G+H; I; J; K+L+N; M; D+E+R+S+O+P+Q+T+U+Z. Deutschland: Destatis-Umsatzsteuerstatistik (Veranlagungen) 73321-0002, 2015–2022 in Mrd. EUR, Verzug rund vier Jahre (2022 publiziert 20.10.2026; 2023–2025 fehlen). Bruch 2021: Steuerfreie Bank- und Versicherungsumsätze werden ab 2021 einbezogen; K springt 2020→2021 von 87,9 auf 801,3 Mrd. EUR, K+L von 288,6 auf 1 016,4 Mrd. EUR. Gruppen Deutschland: A; B+C; F; G+H; I; J; K+L; Q; D+E+M+N+O+P+R+S (O nicht belegt). Unterschiedliche Währungen, Abgrenzungen und Perioden: Niveaus nicht vergleichen, nur Verläufe; 2025 fehlt. Abruf 26.12.2026.</p>
+      <div class="chart-card">
+        <h3 class="chart-title">Steuerbare Umsätze: Branchenvergleich im gewählten Jahr</h3>
+        <div class="year-picker">
+          <label for="vat-year">Jahr für den Branchenvergleich:</label>
+          <input type="range" id="vat-year" min="2015" max="2024" step="1" value="2022">
+          <output id="vat-year-label" for="vat-year">2022</output>
+        </div>
+        <div class="chart-box">
+          <canvas id="chart-vat-compare" role="img" aria-label="Balkendiagramm: Anteile der Branchen an den steuerbaren Umsätzen im über den Regler gewählten Jahr, je Branche zwei Balken für die Schweiz und Deutschland"></canvas>
+        </div>
+        <p class="footnote">Je Branche zwei Balken: Schweiz (rot) und Deutschland (blau) im über den Regler im Chart gewählten Jahr, Voreinstellung 2022 (letztes Jahr, für das beide Länder Daten haben). Anteile in % der gesamten steuerbaren Umsätze des jeweiligen Landes; die Branchengruppen sind ähnlich, aber nicht deckungsgleich: Schweiz neun Gruppen inkl. Freiberufliche/technische Dienste, Deutschland neun Gruppen inkl. Gesundheit und Sozialwesen; bei den letzten drei Gruppen nennt die Beschriftung beide Originalbezeichnungen. Deutschland endet 2022 (Verzug rund vier Jahre; 2023–2025 fehlen), die Schweiz reicht bis 2024 (2025 fehlt). Für 2022 sind in der Schweizer Tabelle T 4.1 K, O, P und T geheim gehalten; die Werte stammen aus dem T-4.4-Aggregat K+LN bzw. OPQTUZ. Abruf 26.12.2026.</p>
+      </div>
     </section>
 
-    <section class="reading" aria-labelledby="h-lesen">
-      <h2 id="h-lesen">Wie die Zahlen zu lesen sind</h2>
-      <ul>
-        <li><strong>Schweizer VGR-Revision 2025:</strong> Das BFS hat die Volkswirtschaftliche Gesamtrechnung total revidiert. Alle BIP-Werte folgen der neuen Reihe; ältere Publikationen weichen ab.</li>
-        <li><strong>Schuldenbruch Bund 2023:</strong> Das neue Rechnungsmodell (FHG-Revision) hebt die ausgewiesenen Nettoschulden des Bundes von 10,1 % auf 16,9 % des BIP.</li>
-        <li><strong>Schuldenquote Gesamtstaat:</strong> Die Schweizer Gesamtstaatsquote liegt mit 23,4&nbsp;% weit unter der deutschen von 62,8&nbsp;%; der Schweizer Wert 2025 ist eine Prognose der EFV.</li>
-        <li><strong>Insolvenzbruch Schweiz 2025:</strong> Revidierter Fragebogen und seit 1.1.2025 Konkursbegehren auch bei unbezahlten öffentlich-rechtlichen Forderungen. Die Konkurse steigen um 61,2 % auf 12&nbsp;485 (im Chart je 100&nbsp;000 Einwohner); frühere Gesamtzahlen zählen breiter und sind nicht vergleichbar.</li>
-        <li><strong>Beschäftigungsbruch 2019:</strong> Die Schweizer Erwerbstätigenstatistik wechselte die Erhebungsgrundlage; die Landwirtschaft fiel von 152&nbsp;000 auf 133&nbsp;000 Erwerbstätige.</li>
-        <li><strong>Zwei Inflationsmaße:</strong> Deutschland nutzt den HVPI (2025: 2,3 %), der nationale VPI liegt bei 2,2 %. Die Schweiz nutzt den LIK.</li>
-        <li><strong>2025 ist vorläufig:</strong> Viele Werte sind erste Schätzungen und können revidiert werden. Für die Schweizer Sektoren fehlen 2025 noch die Daten.</li>
-        <li><strong>Nominal vs. real:</strong> Die nominale Kurve steigt durch die Inflation, die reale zeigt den Stillstand. Deutschland stagniert real seit 2023 und liegt 2025 je Einwohner mit 40&nbsp;240 EUR unter dem Stand von 2019 (40&nbsp;540 EUR), rund 0,7 % kumuliert darunter.</li>
-        <li><strong>Kaufkraftstandards (KKS):</strong> Beide Länder stammen aus derselben Eurostat-Tabelle, PPP-Basis EU27_2020. Die Werte für die Schweiz und Deutschland fehlen 2025 noch.</li>
-        <li><strong>Außenhandel: Waren (SITC vs. CPA):</strong> Die Schweiz gliedert nach CPA-Warengruppen (BFS/BAZG), Deutschland nach SITC-Gruppen (Destatis, 1-/2-Steller 51000BJ410/51000BJ420, Totale 51000-0001). Die Gruppen sind nur angenähert vergleichbar: Deutschland fasst Chemie als SITC 5, Maschinen als 71–77, Fahrzeuge als 78–79, Metalle als 67–69 plus Gold (SITC 97) und Lebensmittel als 0+1+4; die Schweiz nutzt eigene CPA-Gruppen mit separaten Uhren. Gold dominiert die schweizerische Metallgruppe; 2025 gab es grosse Goldlieferungen in die USA. Die Handelsbilanz ist Ausfuhr minus Einfuhr von Waren in Mrd. CHF bzw. Mrd. EUR; Niveaus sind nicht vergleichbar. Die Schweizer Handelsbilanz nutzt das Gesamttotal inkl. Gold/Edelmetalle; das BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 statt 37,8 Mrd. CHF).</li>
-        <li><strong>Beschäftigung nach Branche:</strong> Anteile an allen Erwerbstätigen (Jahresdurchschnitt) nach NOGA 2008 (Schweiz, Erwerbstätigenstatistik Inlandkonzept) bzw. WZ 2008 (Deutschland, Erwerbstätigenrechnung). Die Gruppen sind gleich zugeschnitten: Industrie = B–C (CH) bzw. B+C (DE), Handel und Verkehr = G–H, Gastgewerbe = I, Information und Kommunikation = J, Finanzen und Versicherungen = K, Gesundheit und Sozialwesen = Q, Öffentliche Verwaltung = O; Übrige enthält u. a. Landwirtschaft, Energie, Grundstücke und Unternehmensdienstleistungen. Die bestehenden Erwerbstätigenanteile nach Sektoren bleiben unverändert.</li>
-        <li><strong>Steuern nach Sektor:</strong> Die ESTV schlüsselt die direkte Bundessteuer nur nach Jahren, Gesellschaftsformen und Kantonen auf; eine Branchenuntergliederung existiert nur in den gedruckten Berichten zu den Steuerperioden 1987/88–1993/94 (ASW), nicht für 2015–2025. Gezeigt ist daher das Gesamtaufkommen. Deutschland hat kein Branchen-Steueraufkommen. Steuerbare Umsätze sind Bemessungsgrundlagen, keine Steuereinnahmen: Schweiz MWST-Statistik mit neuester Publikation je Berichtsjahr T 4.4 (2015–2024, Mrd. CHF; 2015 alte Datenbank/Bruch 2015→2016, 2022 K, O, P und T in T 4.1 geheim, T-4.4-Aggregate), Deutschland Umsatzsteuerstatistik Veranlagungen 73321-0002 (2015–2022, Mrd. EUR, Verzug rund vier Jahre; Bruch 2021 durch Einbezug steuerfreier Bank-/Versicherungsumsätze). Unterschiedliche Währungen, Abgrenzungen und Berichtsperioden: Niveaus nicht vergleichen, nur Verläufe; 2025 fehlt.</li>
-      </ul>
-    </section>
   </main>
 
   <footer class="site-footer" id="quellen">

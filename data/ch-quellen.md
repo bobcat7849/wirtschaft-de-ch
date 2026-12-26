@@ -313,6 +313,48 @@ BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 Mrd. CHF) und w
 verwendet. Nur Warenhandel, keine Dienstleistungen; kein Vergleich mit der Waren- und
 Dienstleistungsbilanz der VGR. Quelle wie oben, Abruf 26.12.2026.
 
+### Metallgruppe im Detail (`metals-detail-*`, % der Metallgruppe)
+
+Definition: Anteile an der offiziellen BFS-Gruppe «Metalle und Metallerzeugnisse (inkl. Gold)»
+(je-d-06.05.05), getrennt nach Ausfuhren und Einfuhren. Gruppen: Gold = KN 7108; übrige
+Edelmetalle = KN 7106 (Silber) und 7110 (Platin; KN 7113 sind Bijouterie-/Juwelierwaren und
+zählen zur BFS-Gruppe Schmuckwaren, nicht zu den Edelmetallen); Eisen und Stahl = KN 72–73;
+Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo der
+offiziellen Gruppe minus Summe der genannten Positionen (enthält KN 79–81 und Zuordnungsrest).
+Anteile = Position ÷ offizielle Gruppensumme × 100, auf 0,1 % gerundet; die Restgruppe trägt die
+Rundungsdifferenz; Summe 100 %.
+Quelle: BAZG, Aussenhandelsstatistik nach KN-Positionen (TN8; Dateien `TN8_EXP_de.zip` bzw.
+`TN8_IMP_de.zip` unter https://ocean.nivel.bazg.admin.ch/open-data-reports/, Felder
+`Tarifnummer8`, `Tariffnummer8_Txt`, `Wert_CHF`), Jahre 2015–2025; Gruppentotal aus BFS/BAZG
+je-d-06.05.05. Abruf 26.12.2026.
+Kontrolle/Abweichung: Offizielle Gruppe 2015/2020/2025: Ausfuhren 79,5 / 78,8 / 177,4 Mrd. CHF,
+Einfuhren 81,2 / 97,6 / 193,1 Mrd. CHF. 2025: Goldanteil der Metallgruppe Ausfuhren 92,1 %,
+Einfuhren 90,7 %; die Metallgruppe inkl. Gold erreicht 38,5 % der Warenausfuhren und ist von
+Goldlieferungen in die USA dominiert. Die Summe der Detailpositionen weicht in einzelnen Jahren
+um wenige Zehntel Mrd. CHF von der offiziellen Gruppe ab; die Differenz steckt in Restmetallen
+(2025 Ausfuhren 0,2 Mrd. = 0,1 %, Einfuhren 0,9 Mrd. = 0,5 %). 2021 Ausfuhren liegt die
+Differenz mit −0,04 Mrd. minimal negativ; Restmetalle stehen dort auf 0 und die übrigen Anteile
+sind auf die Summe der Positionen (100 %) normiert.
+
+### Chemiegruppe im Detail (`chem-detail-*`, % der Chemiegruppe)
+
+Definition: Anteile an der offiziellen BFS-Gruppe «Chemische und Pharmazeutische Erzeugnisse»
+(je-d-06.05.05), getrennt nach Ausfuhren und Einfuhren. Pharma = CPA 21 (Zuordnung der
+TN8-Tarifnummern über die BAZG-Mappingtabelle `CPA_TN_MAPPING.csv`, Stichtag 1.7. des Jahres);
+übrige Chemie = offizielle Gruppe minus Pharma, enthält CPA 20 und die Zuordnungsdifferenz
+zwischen TN8 und BFS-Gruppe (2015 rund 2,2 Mrd. CHF, 2025 0,6 Mrd. CHF). Anteile auf 0,1 %
+gerundet; Summe 100 %. Quelle: BAZG TN8 wie oben; BFS/BAZG je-d-06.05.05. Abruf 26.12.2026.
+Kontrolle: Pharmaanteil 2015/2020/2025: Ausfuhren 79,0 / 81,9 / 77,4 %, Einfuhren
+66,2 / 73,7 / 83,1 %.
+
+### Top-10-Warenpositionen 2025 (Tabellen im Abschnitt «Außenhandel: Waren»)
+
+Definition: Die zehn grössten KN-8-Positionen (`Tarifnummer8`) nach `Wert_CHF` 2025 für
+Ausfuhren und Einfuhren; Warennamen verbatim aus dem TN8-Feld `Tariffnummer8_Txt` (BAZG);
+Anteil = Position ÷ offizielles Gesamttotal 2025 (je-d-06.05.05: 461,0 Mrd. CHF Ausfuhren,
+423,2 Mrd. CHF Einfuhren) × 100. Werte in Mrd. CHF auf 1 Dezimale, Anteile auf 0,1 % gerundet.
+Quelle: BAZG `TN8_EXP_de.zip` / `TN8_IMP_de.zip`, Abruf 26.12.2026.
+
 ### Wichtigste Handelspartner (nur Text, keine Zeitreihe)
 Quelle: BFS/BAZG, „Ausfuhr nach Handelspartnern (Länder)" (BFS-Nr. je-d-06.05.04),
 Publikation 02.06.2026. URL: https://www.bfs.admin.ch/asset/de/je-d-06.05.04

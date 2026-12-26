@@ -131,6 +131,76 @@ const VAT_GROUPS = {
   ]
 };
 
+const METALS_DETAIL_COLORS = {
+  de: ["#d4a017", "#94a3b8", "#0f2347", "#2f5597", "#93afda"],
+  ch: ["#d4a017", "#94a3b8", "#6e1218", "#b4232a", "#d97a80", "#cbd5e1"]
+};
+
+const METALS_DETAIL_GROUPS = {
+  export: {
+    ch: [
+      ["metals-detail-export-gold-ch", "Gold"],
+      ["metals-detail-export-precious-ch", "Übrige Edelmetalle"],
+      ["metals-detail-export-iron-steel-ch", "Eisen und Stahl"],
+      ["metals-detail-export-aluminium-bm-ch", "Aluminium und Buntmetalle"],
+      ["metals-detail-export-metal-goods-ch", "Übrige Metallwaren"],
+      ["metals-detail-export-rest-ch", "Restmetalle"]
+    ],
+    de: [
+      ["metals-detail-export-gold-de", "Gold"],
+      ["metals-detail-export-precious-de", "Silber/Platin"],
+      ["metals-detail-export-iron-steel-de", "Eisen und Stahl"],
+      ["metals-detail-export-aluminium-bm-de", "Aluminium und Buntmetalle"],
+      ["metals-detail-export-metal-goods-de", "Übrige Metallwaren"]
+    ]
+  },
+  import: {
+    ch: [
+      ["metals-detail-import-gold-ch", "Gold"],
+      ["metals-detail-import-precious-ch", "Übrige Edelmetalle"],
+      ["metals-detail-import-iron-steel-ch", "Eisen und Stahl"],
+      ["metals-detail-import-aluminium-bm-ch", "Aluminium und Buntmetalle"],
+      ["metals-detail-import-metal-goods-ch", "Übrige Metallwaren"],
+      ["metals-detail-import-rest-ch", "Restmetalle"]
+    ],
+    de: [
+      ["metals-detail-import-gold-de", "Gold"],
+      ["metals-detail-import-precious-de", "Silber/Platin"],
+      ["metals-detail-import-iron-steel-de", "Eisen und Stahl"],
+      ["metals-detail-import-aluminium-bm-de", "Aluminium und Buntmetalle"],
+      ["metals-detail-import-metal-goods-de", "Übrige Metallwaren"]
+    ]
+  }
+};
+
+const CHEM_DETAIL_COLORS = {
+  de: ["#0f2347", "#93afda"],
+  ch: ["#6e1218", "#e6a1a5"]
+};
+
+const CHEM_DETAIL_GROUPS = {
+  export: {
+    ch: [
+      ["chem-detail-export-pharma-ch", "Pharma"],
+      ["chem-detail-export-other-ch", "Übrige Chemie"]
+    ],
+    de: [
+      ["chem-detail-export-pharma-de", "Pharma"],
+      ["chem-detail-export-other-de", "Übrige Chemie"]
+    ]
+  },
+  import: {
+    ch: [
+      ["chem-detail-import-pharma-ch", "Pharma"],
+      ["chem-detail-import-other-ch", "Übrige Chemie"]
+    ],
+    de: [
+      ["chem-detail-import-pharma-de", "Pharma"],
+      ["chem-detail-import-other-de", "Übrige Chemie"]
+    ]
+  }
+};
+
 const CORE = {
   de: {
     note: "Werte 2025 · vorläufig",
@@ -657,6 +727,16 @@ function buildCharts() {
     max: 101
   }));
 
+  detailChart("chart-metals-detail-export-ch", "ch", METALS_DETAIL_GROUPS.export.ch, METALS_DETAIL_COLORS, "% der Metallgruppe");
+  detailChart("chart-metals-detail-export-de", "de", METALS_DETAIL_GROUPS.export.de, METALS_DETAIL_COLORS, "% der Metallgruppe");
+  detailChart("chart-metals-detail-import-ch", "ch", METALS_DETAIL_GROUPS.import.ch, METALS_DETAIL_COLORS, "% der Metallgruppe");
+  detailChart("chart-metals-detail-import-de", "de", METALS_DETAIL_GROUPS.import.de, METALS_DETAIL_COLORS, "% der Metallgruppe");
+
+  detailChart("chart-chem-detail-export-ch", "ch", CHEM_DETAIL_GROUPS.export.ch, CHEM_DETAIL_COLORS, "% der Chemiegruppe");
+  detailChart("chart-chem-detail-export-de", "de", CHEM_DETAIL_GROUPS.export.de, CHEM_DETAIL_COLORS, "% der Chemiegruppe");
+  detailChart("chart-chem-detail-import-ch", "ch", CHEM_DETAIL_GROUPS.import.ch, CHEM_DETAIL_COLORS, "% der Chemiegruppe");
+  detailChart("chart-chem-detail-import-de", "de", CHEM_DETAIL_GROUPS.import.de, CHEM_DETAIL_COLORS, "% der Chemiegruppe");
+
   lineChart("chart-trade-balance", [
     lineDataset("de", "trade-balance", "Deutschland (Mrd. EUR)", { unit: "Mrd. EUR" }),
     lineDataset("ch", "trade-balance", "Schweiz (Mrd. CHF)", { unit: "Mrd. CHF" })
@@ -677,11 +757,16 @@ function buildCharts() {
   }));
 
   const employmentCompareChart = barChart("chart-employment-compare", [
-    employmentCompareDataset("ch", EMPLOYMENT_GROUPS.ch),
-    employmentCompareDataset("de", EMPLOYMENT_GROUPS.de)
-  ], employmentCompareOptions(), EMPLOYMENT_GROUPS.ch.map(([, label]) => label));
+    compareDataset("ch", employmentShares("ch", 2025)),
+    compareDataset("de", employmentShares("de", 2025))
+  ], compareOptions("% der Erwerbstätigen"), EMPLOYMENT_GROUPS.ch.map(([, label]) => label));
 
-  wireEmploymentYearPicker(employmentCompareChart);
+  wireCompareYearPicker({
+    chart: employmentCompareChart,
+    pickerId: "employment-year",
+    labelId: "employment-year-label",
+    valuesFor: employmentShares
+  });
 
   lineChart("chart-tax-dbst-ch", [
     lineDataset("ch", "tax-dbst-ch", "Direkte Bundessteuer (Bruttoertrag)", { unit: "Mrd. CHF" })
@@ -705,6 +790,18 @@ function buildCharts() {
     stacked: true,
     max: 101
   }));
+
+  const vatCompareChart = barChart("chart-vat-compare", [
+    compareDataset("ch", vatCompareShares("ch", 2022)),
+    compareDataset("de", vatCompareShares("de", 2022))
+  ], compareOptions("% der steuerbaren Umsätze"), vatCompareLabels());
+
+  wireCompareYearPicker({
+    chart: vatCompareChart,
+    pickerId: "vat-year",
+    labelId: "vat-year-label",
+    valuesFor: vatCompareShares
+  });
 }
 
 function sectorDatasets(country) {
@@ -725,6 +822,15 @@ function sectorDatasets(country) {
   });
 }
 
+function detailChart(canvasId, country, groups, colors, yTitle) {
+  barChart(canvasId, stackedShareDatasets(country, groups, colors), barOptions({
+    yTitle,
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+}
+
 function stackedShareDatasets(country, groups, colors) {
   return groups.map(([id, label], index) => {
     const item = indicator(country, id);
@@ -743,10 +849,10 @@ function stackedShareDatasets(country, groups, colors) {
   });
 }
 
-function employmentCompareDataset(country, groups) {
+function compareDataset(country, data) {
   return {
     label: state[country].name,
-    data: groups.map(([id]) => valueFor(indicator(country, id), 2025)),
+    data,
     backgroundColor: COLOR[country],
     borderColor: COLOR[country],
     borderWidth: 0,
@@ -758,7 +864,7 @@ function employmentCompareDataset(country, groups) {
   };
 }
 
-function employmentCompareOptions() {
+function compareOptions(yTitle) {
   return {
     responsive: true,
     maintainAspectRatio: false,
@@ -769,7 +875,13 @@ function employmentCompareOptions() {
       tooltip: {
         filter: (item) => item.parsed.x !== null && item.parsed.x !== undefined,
         callbacks: {
-          title: (items) => (items.length ? String(items[0].label) : ""),
+          title: (items) => {
+            if (!items.length) {
+              return "";
+            }
+            const label = items[0].label;
+            return Array.isArray(label) ? label.join(" / ") : String(label);
+          },
           label: (context) => `${context.dataset.label}: ${fmt(context.parsed.x, 1)} %`
         }
       }
@@ -790,7 +902,7 @@ function employmentCompareOptions() {
         },
         title: {
           display: true,
-          text: "% der Erwerbstätigen",
+          text: yTitle,
           color: COLOR.muted,
           font: { size: 11 }
         }
@@ -800,30 +912,62 @@ function employmentCompareOptions() {
         border: { display: false },
         ticks: {
           color: COLOR.text,
-          font: { size: 11 }
+          font: { size: 11 },
+          autoSkip: false
         }
       }
     }
   };
 }
 
-function wireEmploymentYearPicker(chart) {
-  const picker = document.getElementById("employment-year");
-  const label = document.getElementById("employment-year-label");
+function wireCompareYearPicker({ chart, pickerId, labelId, valuesFor }) {
+  const picker = document.getElementById(pickerId);
+  const label = document.getElementById(labelId);
   if (!picker) {
     return;
   }
-  picker.addEventListener("input", () => {
-    const year = Number(picker.value);
+  const update = (year) => {
     if (label) {
       label.textContent = String(year);
     }
     // datasets[0] = ch, datasets[1] = de — Reihenfolge wie in buildCharts
     ["ch", "de"].forEach((country, index) => {
-      chart.data.datasets[index].data = EMPLOYMENT_GROUPS[country].map(([id]) => valueFor(indicator(country, id), year));
+      chart.data.datasets[index].data = valuesFor(country, year);
     });
     chart.update();
+  };
+  picker.addEventListener("input", () => update(Number(picker.value)));
+  update(Number(picker.value));
+}
+
+function employmentShares(country, year) {
+  return EMPLOYMENT_GROUPS[country].map(([id]) => valueFor(indicator(country, id), year));
+}
+
+function vatCompareLabels() {
+  return VAT_GROUPS.ch.map(([, chLabel], index) => {
+    const deLabel = VAT_GROUPS.de[index][1];
+    return chLabel === deLabel ? chLabel : [`${chLabel} (CH)`, `${deLabel} (DE)`];
   });
+}
+
+function vatCompareShares(country, year) {
+  const raw = VAT_GROUPS[country].map(([id]) => valueFor(indicator(country, id), year));
+  if (raw.some((value) => value === null)) {
+    return raw.map(() => null);
+  }
+  return roundedShares(raw);
+}
+
+function roundedShares(raw) {
+  const total = raw.reduce((sum, value) => sum + value, 0);
+  if (!(total > 0)) {
+    return raw.map(() => null);
+  }
+  const shares = raw.map((value) => Math.round((value / total) * 1000) / 10);
+  const diff = Math.round((100 - shares.reduce((sum, value) => sum + value, 0)) * 10) / 10;
+  shares[shares.length - 1] = Math.round((shares[shares.length - 1] + diff) * 10) / 10;
+  return shares;
 }
 
 function vatShareRows(items) {
@@ -832,14 +976,7 @@ function vatShareRows(items) {
     if (raw.some((value) => value === null)) {
       return null;
     }
-    const total = raw.reduce((sum, value) => sum + value, 0);
-    if (!(total > 0)) {
-      return null;
-    }
-    const shares = raw.map((value) => Math.round((value / total) * 1000) / 10);
-    const diff = Math.round((100 - shares.reduce((sum, value) => sum + value, 0)) * 10) / 10;
-    shares[shares.length - 1] = Math.round((shares[shares.length - 1] + diff) * 10) / 10;
-    return shares;
+    return roundedShares(raw);
   });
 }
 
@@ -971,7 +1108,7 @@ function inline(text) {
 }
 
 function wireSources() {
-  document.querySelectorAll("details.source").forEach((details) => {
+  document.querySelectorAll("details.source[data-src]").forEach((details) => {
     details.addEventListener("toggle", async () => {
       if (!details.open || details.dataset.loaded === "true") {
         return;
@@ -993,10 +1130,81 @@ function wireSources() {
   });
 }
 
+/* ---------- Fussnoten einklappen ---------- */
+
+function wireFootnotes() {
+  document.querySelectorAll("p.footnote").forEach((note) => {
+    if (note.closest("details.source") || note.closest("details.footnote-collapse")) {
+      return;
+    }
+    const details = document.createElement("details");
+    details.className = "footnote-collapse";
+    const summary = document.createElement("summary");
+    summary.textContent = "Hinweise";
+    note.parentNode.insertBefore(details, note);
+    details.append(summary, note);
+  });
+}
+
+/* ---------- Kapitelübersicht (Scroll-Spy) ---------- */
+
+function wireToc() {
+  const toc = document.querySelector(".toc");
+  if (!toc || toc.dataset.wired === "true" || typeof IntersectionObserver === "undefined") {
+    return;
+  }
+  toc.dataset.wired = "true";
+
+  const entries = [];
+  toc.querySelectorAll('a[href^="#"]').forEach((link) => {
+    const target = document.getElementById(link.getAttribute("href").slice(1));
+    if (!target) {
+      return;
+    }
+    entries.push({ link, section: target.closest("section") || target });
+  });
+  if (!entries.length) {
+    return;
+  }
+
+  const setActive = (activeEntry) => {
+    entries.forEach((entry) => {
+      const active = entry === activeEntry;
+      entry.link.classList.toggle("active", active);
+      if (active) {
+        entry.link.setAttribute("aria-current", "true");
+      } else {
+        entry.link.removeAttribute("aria-current");
+      }
+    });
+  };
+
+  const visible = new Set();
+  const update = () => {
+    const current = entries.find((entry) => visible.has(entry.section)) || entries[0];
+    setActive(current);
+  };
+  const observer = new IntersectionObserver((observed) => {
+    observed.forEach((item) => {
+      if (item.isIntersecting) {
+        visible.add(item.target);
+      } else {
+        visible.delete(item.target);
+      }
+    });
+    update();
+  }, { rootMargin: "-64px 0px -65% 0px", threshold: 0 });
+
+  entries.forEach((entry) => observer.observe(entry.section));
+  update();
+}
+
 /* ---------- Start ---------- */
 
 async function init() {
   wireSources();
+  wireFootnotes();
+  wireToc();
 
   try {
     if (typeof Chart === "undefined") {

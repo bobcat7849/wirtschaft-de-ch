@@ -3673,6 +3673,870 @@
       "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
       "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
       "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. Restgrösse: NOGA D+E+R+S+O+P+Q+T+U+Z (T-4.4-Gruppen DE + RS + OPQTUZ), d. h. inkl. Energie/Wasser, Kunst/Unterhaltung/sonstige Dienstleistungen sowie Gesundheit, öffentliche Verwaltung, Bildung und übrige; 2022 trotz Geheimhaltung in T 4.1 als T-4.4-Aggregat verfügbar. Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-gold-ch",
+      "name": "Anteil Gold an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 86.8
+        },
+        {
+          "year": 2016,
+          "value": 88.7
+        },
+        {
+          "year": 2017,
+          "value": 85.5
+        },
+        {
+          "year": 2018,
+          "value": 83.8
+        },
+        {
+          "year": 2019,
+          "value": 83.4
+        },
+        {
+          "year": 2020,
+          "value": 85.2
+        },
+        {
+          "year": 2021,
+          "value": 85.1
+        },
+        {
+          "year": 2022,
+          "value": 86.8
+        },
+        {
+          "year": 2023,
+          "value": 88.5
+        },
+        {
+          "year": 2024,
+          "value": 89.6
+        },
+        {
+          "year": 2025,
+          "value": 92.1
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-precious-ch",
+      "name": "Anteil übrige Edelmetalle an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.4
+        },
+        {
+          "year": 2016,
+          "value": 1.9
+        },
+        {
+          "year": 2017,
+          "value": 2.4
+        },
+        {
+          "year": 2018,
+          "value": 2.6
+        },
+        {
+          "year": 2019,
+          "value": 3.7
+        },
+        {
+          "year": 2020,
+          "value": 4.1
+        },
+        {
+          "year": 2021,
+          "value": 4.2
+        },
+        {
+          "year": 2022,
+          "value": 3.1
+        },
+        {
+          "year": 2023,
+          "value": 2.3
+        },
+        {
+          "year": 2024,
+          "value": 2.5
+        },
+        {
+          "year": 2025,
+          "value": 2.8
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-iron-steel-ch",
+      "name": "Anteil Eisen und Stahl an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.7
+        },
+        {
+          "year": 2016,
+          "value": 4.1
+        },
+        {
+          "year": 2017,
+          "value": 5.3
+        },
+        {
+          "year": 2018,
+          "value": 6.0
+        },
+        {
+          "year": 2019,
+          "value": 5.4
+        },
+        {
+          "year": 2020,
+          "value": 4.3
+        },
+        {
+          "year": 2021,
+          "value": 4.7
+        },
+        {
+          "year": 2022,
+          "value": 4.4
+        },
+        {
+          "year": 2023,
+          "value": 3.8
+        },
+        {
+          "year": 2024,
+          "value": 3.3
+        },
+        {
+          "year": 2025,
+          "value": 1.9
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-aluminium-bm-ch",
+      "name": "Anteil Aluminium und Buntmetalle an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.3
+        },
+        {
+          "year": 2016,
+          "value": 2.8
+        },
+        {
+          "year": 2017,
+          "value": 3.8
+        },
+        {
+          "year": 2018,
+          "value": 4.2
+        },
+        {
+          "year": 2019,
+          "value": 4.0
+        },
+        {
+          "year": 2020,
+          "value": 3.3
+        },
+        {
+          "year": 2021,
+          "value": 3.4
+        },
+        {
+          "year": 2022,
+          "value": 3.4
+        },
+        {
+          "year": 2023,
+          "value": 3.1
+        },
+        {
+          "year": 2024,
+          "value": 2.6
+        },
+        {
+          "year": 2025,
+          "value": 1.8
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-metal-goods-ch",
+      "name": "Anteil übrige Metallwaren an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.5
+        },
+        {
+          "year": 2016,
+          "value": 2.2
+        },
+        {
+          "year": 2017,
+          "value": 2.8
+        },
+        {
+          "year": 2018,
+          "value": 3.1
+        },
+        {
+          "year": 2019,
+          "value": 3.0
+        },
+        {
+          "year": 2020,
+          "value": 2.6
+        },
+        {
+          "year": 2021,
+          "value": 2.6
+        },
+        {
+          "year": 2022,
+          "value": 2.1
+        },
+        {
+          "year": 2023,
+          "value": 2.1
+        },
+        {
+          "year": 2024,
+          "value": 2.0
+        },
+        {
+          "year": 2025,
+          "value": 1.3
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-export-rest-ch",
+      "name": "Anteil Restmetalle an der Metallgruppe (Ausfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.3
+        },
+        {
+          "year": 2016,
+          "value": 0.3
+        },
+        {
+          "year": 2017,
+          "value": 0.2
+        },
+        {
+          "year": 2018,
+          "value": 0.3
+        },
+        {
+          "year": 2019,
+          "value": 0.5
+        },
+        {
+          "year": 2020,
+          "value": 0.5
+        },
+        {
+          "year": 2021,
+          "value": 0.0
+        },
+        {
+          "year": 2022,
+          "value": 0.2
+        },
+        {
+          "year": 2023,
+          "value": 0.2
+        },
+        {
+          "year": 2024,
+          "value": 0.0
+        },
+        {
+          "year": 2025,
+          "value": 0.1
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-gold-ch",
+      "name": "Anteil Gold an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 84.4
+        },
+        {
+          "year": 2016,
+          "value": 86.5
+        },
+        {
+          "year": 2017,
+          "value": 83.4
+        },
+        {
+          "year": 2018,
+          "value": 80.3
+        },
+        {
+          "year": 2019,
+          "value": 79.7
+        },
+        {
+          "year": 2020,
+          "value": 84.8
+        },
+        {
+          "year": 2021,
+          "value": 82.2
+        },
+        {
+          "year": 2022,
+          "value": 82.5
+        },
+        {
+          "year": 2023,
+          "value": 84.5
+        },
+        {
+          "year": 2024,
+          "value": 85.5
+        },
+        {
+          "year": 2025,
+          "value": 90.7
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-precious-ch",
+      "name": "Anteil übrige Edelmetalle an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 1.7
+        },
+        {
+          "year": 2016,
+          "value": 1.6
+        },
+        {
+          "year": 2017,
+          "value": 1.7
+        },
+        {
+          "year": 2018,
+          "value": 2.1
+        },
+        {
+          "year": 2019,
+          "value": 3.4
+        },
+        {
+          "year": 2020,
+          "value": 3.8
+        },
+        {
+          "year": 2021,
+          "value": 4.2
+        },
+        {
+          "year": 2022,
+          "value": 3.2
+        },
+        {
+          "year": 2023,
+          "value": 2.7
+        },
+        {
+          "year": 2024,
+          "value": 2.9
+        },
+        {
+          "year": 2025,
+          "value": 2.6
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-iron-steel-ch",
+      "name": "Anteil Eisen und Stahl an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 6.7
+        },
+        {
+          "year": 2016,
+          "value": 5.8
+        },
+        {
+          "year": 2017,
+          "value": 7.4
+        },
+        {
+          "year": 2018,
+          "value": 8.8
+        },
+        {
+          "year": 2019,
+          "value": 8.3
+        },
+        {
+          "year": 2020,
+          "value": 5.5
+        },
+        {
+          "year": 2021,
+          "value": 7.0
+        },
+        {
+          "year": 2022,
+          "value": 7.3
+        },
+        {
+          "year": 2023,
+          "value": 6.2
+        },
+        {
+          "year": 2024,
+          "value": 5.6
+        },
+        {
+          "year": 2025,
+          "value": 3.1
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-aluminium-bm-ch",
+      "name": "Anteil Aluminium und Buntmetalle an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.4
+        },
+        {
+          "year": 2016,
+          "value": 3.6
+        },
+        {
+          "year": 2017,
+          "value": 4.8
+        },
+        {
+          "year": 2018,
+          "value": 5.7
+        },
+        {
+          "year": 2019,
+          "value": 5.4
+        },
+        {
+          "year": 2020,
+          "value": 3.6
+        },
+        {
+          "year": 2021,
+          "value": 4.3
+        },
+        {
+          "year": 2022,
+          "value": 4.8
+        },
+        {
+          "year": 2023,
+          "value": 4.2
+        },
+        {
+          "year": 2024,
+          "value": 3.7
+        },
+        {
+          "year": 2025,
+          "value": 2.2
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-metal-goods-ch",
+      "name": "Anteil übrige Metallwaren an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.0
+        },
+        {
+          "year": 2016,
+          "value": 1.7
+        },
+        {
+          "year": 2017,
+          "value": 2.0
+        },
+        {
+          "year": 2018,
+          "value": 2.3
+        },
+        {
+          "year": 2019,
+          "value": 2.3
+        },
+        {
+          "year": 2020,
+          "value": 1.6
+        },
+        {
+          "year": 2021,
+          "value": 1.8
+        },
+        {
+          "year": 2022,
+          "value": 1.6
+        },
+        {
+          "year": 2023,
+          "value": 1.7
+        },
+        {
+          "year": 2024,
+          "value": 1.6
+        },
+        {
+          "year": 2025,
+          "value": 0.9
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "metals-detail-import-rest-ch",
+      "name": "Anteil Restmetalle an der Metallgruppe (Einfuhren)",
+      "unit": "% der Metallgruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 0.8
+        },
+        {
+          "year": 2016,
+          "value": 0.8
+        },
+        {
+          "year": 2017,
+          "value": 0.7
+        },
+        {
+          "year": 2018,
+          "value": 0.8
+        },
+        {
+          "year": 2019,
+          "value": 0.9
+        },
+        {
+          "year": 2020,
+          "value": 0.7
+        },
+        {
+          "year": 2021,
+          "value": 0.5
+        },
+        {
+          "year": 2022,
+          "value": 0.6
+        },
+        {
+          "year": 2023,
+          "value": 0.7
+        },
+        {
+          "year": 2024,
+          "value": 0.7
+        },
+        {
+          "year": 2025,
+          "value": 0.5
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Metallgruppe in % (je-d-06.05.05), die Gold enthält; Summe mit Restmetallen 100 %. Gold = KN 7108; übrige Edelmetalle = KN 7106 (Silber) und 7110 (Platin); Eisen und Stahl = KN 72–73; Aluminium und Buntmetalle = KN 74–78; übrige Metallwaren = KN 82–83; Restmetalle = Saldo zur offiziellen Gruppe (KN 79–81 sowie Zuordnungs-/Abgrenzungsrest). Definition/Daten: TN8 nach Tarifnummer8, Jahreswerte Wert_CHF, Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-export-pharma-ch",
+      "name": "Anteil Pharma an der Chemiegruppe (Ausfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 79.0
+        },
+        {
+          "year": 2016,
+          "value": 79.9
+        },
+        {
+          "year": 2017,
+          "value": 80.3
+        },
+        {
+          "year": 2018,
+          "value": 79.4
+        },
+        {
+          "year": 2019,
+          "value": 81.4
+        },
+        {
+          "year": 2020,
+          "value": 81.9
+        },
+        {
+          "year": 2021,
+          "value": 80.8
+        },
+        {
+          "year": 2022,
+          "value": 79.4
+        },
+        {
+          "year": 2023,
+          "value": 77.6
+        },
+        {
+          "year": 2024,
+          "value": 77.1
+        },
+        {
+          "year": 2025,
+          "value": 77.4
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Chemiegruppe in % (je-d-06.05.05); Summe 100 %. Pharma = CPA 21 (Zuordnung der TN8-Tarifnummern zur CPA 21 über die BAZG-Mappingtabelle, Stichtag 1.7. des Jahres); übrige Chemie = offizielle Gruppe minus Pharma (enthält CPA 20 und die Zuordnungsdifferenz zwischen TN8 und BFS-Gruppe). Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-export-other-ch",
+      "name": "Anteil übrige Chemie an der Chemiegruppe (Ausfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 21.0
+        },
+        {
+          "year": 2016,
+          "value": 20.1
+        },
+        {
+          "year": 2017,
+          "value": 19.7
+        },
+        {
+          "year": 2018,
+          "value": 20.6
+        },
+        {
+          "year": 2019,
+          "value": 18.6
+        },
+        {
+          "year": 2020,
+          "value": 18.1
+        },
+        {
+          "year": 2021,
+          "value": 19.2
+        },
+        {
+          "year": 2022,
+          "value": 20.6
+        },
+        {
+          "year": 2023,
+          "value": 22.4
+        },
+        {
+          "year": 2024,
+          "value": 22.9
+        },
+        {
+          "year": 2025,
+          "value": 22.6
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_de/TN8_EXP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Chemiegruppe in % (je-d-06.05.05); Summe 100 %. Pharma = CPA 21 (Zuordnung der TN8-Tarifnummern zur CPA 21 über die BAZG-Mappingtabelle, Stichtag 1.7. des Jahres); übrige Chemie = offizielle Gruppe minus Pharma (enthält CPA 20 und die Zuordnungsdifferenz zwischen TN8 und BFS-Gruppe). Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-import-pharma-ch",
+      "name": "Anteil Pharma an der Chemiegruppe (Einfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 66.2
+        },
+        {
+          "year": 2016,
+          "value": 67.5
+        },
+        {
+          "year": 2017,
+          "value": 70.3
+        },
+        {
+          "year": 2018,
+          "value": 70.1
+        },
+        {
+          "year": 2019,
+          "value": 70.4
+        },
+        {
+          "year": 2020,
+          "value": 73.7
+        },
+        {
+          "year": 2021,
+          "value": 72.3
+        },
+        {
+          "year": 2022,
+          "value": 73.7
+        },
+        {
+          "year": 2023,
+          "value": 77.7
+        },
+        {
+          "year": 2024,
+          "value": 80.6
+        },
+        {
+          "year": 2025,
+          "value": 83.1
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Chemiegruppe in % (je-d-06.05.05); Summe 100 %. Pharma = CPA 21 (Zuordnung der TN8-Tarifnummern zur CPA 21 über die BAZG-Mappingtabelle, Stichtag 1.7. des Jahres); übrige Chemie = offizielle Gruppe minus Pharma (enthält CPA 20 und die Zuordnungsdifferenz zwischen TN8 und BFS-Gruppe). Abruf 26.12.2026."
+    },
+    {
+      "id": "chem-detail-import-other-ch",
+      "name": "Anteil übrige Chemie an der Chemiegruppe (Einfuhren)",
+      "unit": "% der Chemiegruppe",
+      "series": [
+        {
+          "year": 2015,
+          "value": 33.8
+        },
+        {
+          "year": 2016,
+          "value": 32.5
+        },
+        {
+          "year": 2017,
+          "value": 29.7
+        },
+        {
+          "year": 2018,
+          "value": 29.9
+        },
+        {
+          "year": 2019,
+          "value": 29.6
+        },
+        {
+          "year": 2020,
+          "value": 26.3
+        },
+        {
+          "year": 2021,
+          "value": 27.7
+        },
+        {
+          "year": 2022,
+          "value": 26.3
+        },
+        {
+          "year": 2023,
+          "value": 22.3
+        },
+        {
+          "year": 2024,
+          "value": 19.4
+        },
+        {
+          "year": 2025,
+          "value": 16.9
+        }
+      ],
+      "source": "BAZG – Aussenhandelsstatistik nach KN-Positionen (TN8); BFS – Aussenhandel nach ausgewählten Warengruppen (CPA), je-d-06.05.05",
+      "sourceUrl": "https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_de/TN8_IMP_de.zip",
+      "note": "Anteil an der offiziellen BFS-Chemiegruppe in % (je-d-06.05.05); Summe 100 %. Pharma = CPA 21 (Zuordnung der TN8-Tarifnummern zur CPA 21 über die BAZG-Mappingtabelle, Stichtag 1.7. des Jahres); übrige Chemie = offizielle Gruppe minus Pharma (enthält CPA 20 und die Zuordnungsdifferenz zwischen TN8 und BFS-Gruppe). Abruf 26.12.2026."
     }
   ]
 }
