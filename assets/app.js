@@ -25,6 +25,112 @@ const SECTOR_IDS = {
   ch: ["gva-agriculture", "gva-industry", "gva-services"]
 };
 
+const TRADE_COLORS = {
+  de: ["#0f2347", "#1f3a6e", "#2f5597", "#4b74b8", "#6e8fc9", "#93afda", "#b7c9e8"],
+  ch: ["#6e1218", "#8f1a21", "#b4232a", "#c94a50", "#d97a80", "#e6a1a5", "#f0c9cc"]
+};
+
+const EMPLOYMENT_COLORS = {
+  de: ["#0f2347", "#1f3a6e", "#2f5597", "#4b74b8", "#6e8fc9", "#93afda", "#b7c9e8", "#cbd8ee", "#dde5f4"],
+  ch: ["#6e1218", "#8f1a21", "#b4232a", "#c94a50", "#d97a80", "#e6a1a5", "#f0c9cc", "#f3d6d8", "#f7e6e8"]
+};
+
+const TRADE_GROUPS = {
+  export: {
+    ch: [
+      ["export-share-food", "Lebensmittel"],
+      ["export-share-pharma-chem", "Chemie und Pharma"],
+      ["export-share-metals", "Metalle inkl. Gold"],
+      ["export-share-machinery", "Maschinen und Elektronik"],
+      ["export-share-vehicles", "Fahrzeuge"],
+      ["export-share-watches", "Uhren"],
+      ["export-share-other", "Übrige"]
+    ],
+    de: [
+      ["export-share-food", "Lebensmittel und Landwirtschaft"],
+      ["export-share-pharma-chem", "Chemie"],
+      ["export-share-metals", "Metalle inkl. Gold"],
+      ["export-share-machinery", "Maschinen und Elektronik"],
+      ["export-share-vehicles", "Fahrzeuge"],
+      ["export-share-other", "Übrige"]
+    ]
+  },
+  import: {
+    ch: [
+      ["import-share-food", "Lebensmittel"],
+      ["import-share-pharma-chem", "Chemie und Pharma"],
+      ["import-share-metals", "Metalle inkl. Gold"],
+      ["import-share-machinery", "Maschinen und Elektronik"],
+      ["import-share-vehicles", "Fahrzeuge"],
+      ["import-share-watches", "Uhren"],
+      ["import-share-other", "Übrige"]
+    ],
+    de: [
+      ["import-share-food", "Lebensmittel und Landwirtschaft"],
+      ["import-share-pharma-chem", "Chemie"],
+      ["import-share-metals", "Metalle inkl. Gold"],
+      ["import-share-machinery", "Maschinen und Elektronik"],
+      ["import-share-vehicles", "Fahrzeuge"],
+      ["import-share-other", "Übrige"]
+    ]
+  }
+};
+
+const EMPLOYMENT_GROUPS = {
+  ch: [
+    ["employment-noga-industry", "Industrie"],
+    ["employment-noga-construction", "Bau"],
+    ["employment-noga-trade-transport", "Handel und Verkehr"],
+    ["employment-noga-hospitality", "Gastgewerbe"],
+    ["employment-noga-ict", "Information und Kommunikation"],
+    ["employment-noga-finance", "Finanzen und Versicherungen"],
+    ["employment-noga-health", "Gesundheit und Sozialwesen"],
+    ["employment-noga-public", "Öffentliche Verwaltung"],
+    ["employment-noga-other", "Übrige"]
+  ],
+  de: [
+    ["employment-wz-industry", "Industrie"],
+    ["employment-wz-construction", "Bau"],
+    ["employment-wz-trade-transport", "Handel und Verkehr"],
+    ["employment-wz-hospitality", "Gastgewerbe"],
+    ["employment-wz-ict", "Information und Kommunikation"],
+    ["employment-wz-finance", "Finanzen und Versicherungen"],
+    ["employment-wz-health", "Gesundheit und Sozialwesen"],
+    ["employment-wz-public", "Öffentliche Verwaltung"],
+    ["employment-wz-other", "Übrige"]
+  ]
+};
+
+const VAT_COLORS = {
+  de: ["#0f2347", "#1f3a6e", "#2f5597", "#4b74b8", "#6e8fc9", "#93afda", "#b7c9e8", "#cbd8ee", "#dde5f4"],
+  ch: ["#6e1218", "#8f1a21", "#b4232a", "#c94a50", "#d97a80", "#e6a1a5", "#f0c9cc", "#f3d6d8", "#f7e6e8"]
+};
+
+const VAT_GROUPS = {
+  ch: [
+    ["vat-turnover-agriculture", "Landwirtschaft"],
+    ["vat-turnover-industry", "Industrie"],
+    ["vat-turnover-construction", "Bau"],
+    ["vat-turnover-trade-transport", "Handel und Verkehr"],
+    ["vat-turnover-hospitality", "Gastgewerbe"],
+    ["vat-turnover-ict", "Information und Kommunikation"],
+    ["vat-turnover-finance-realestate", "Finanzen/Immobilien/Unternehmensdienste"],
+    ["vat-turnover-professional-services", "Freiberufliche/technische Dienste"],
+    ["vat-turnover-other", "Übrige (inkl. Energie/Gesundheit)"]
+  ],
+  de: [
+    ["vat-turnover-agriculture", "Landwirtschaft"],
+    ["vat-turnover-industry", "Industrie"],
+    ["vat-turnover-construction", "Bau"],
+    ["vat-turnover-trade-transport", "Handel und Verkehr"],
+    ["vat-turnover-hospitality", "Gastgewerbe"],
+    ["vat-turnover-ict", "Information und Kommunikation"],
+    ["vat-turnover-finance-realestate", "Finanzen und Immobilien"],
+    ["vat-turnover-health", "Gesundheit und Sozialwesen"],
+    ["vat-turnover-other", "Übrige"]
+  ]
+};
+
 const CORE = {
   de: {
     note: "Werte 2025 · vorläufig",
@@ -522,6 +628,76 @@ function buildCharts() {
     lineDataset("de", "export-quote", "Deutschland"),
     lineDataset("ch", "export-quota", "Schweiz")
   ], lineOptions({ yTitle: "% des BIP", unit: "% des BIP" }));
+
+  barChart("chart-trade-export-ch", stackedShareDatasets("ch", TRADE_GROUPS.export.ch, TRADE_COLORS), barOptions({
+    yTitle: "% der Ausfuhren",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  barChart("chart-trade-export-de", stackedShareDatasets("de", TRADE_GROUPS.export.de, TRADE_COLORS), barOptions({
+    yTitle: "% der Ausfuhren",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  barChart("chart-trade-import-ch", stackedShareDatasets("ch", TRADE_GROUPS.import.ch, TRADE_COLORS), barOptions({
+    yTitle: "% der Einfuhren",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  barChart("chart-trade-import-de", stackedShareDatasets("de", TRADE_GROUPS.import.de, TRADE_COLORS), barOptions({
+    yTitle: "% der Einfuhren",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  lineChart("chart-trade-balance", [
+    lineDataset("de", "trade-balance", "Deutschland (Mrd. EUR)", { unit: "Mrd. EUR" }),
+    lineDataset("ch", "trade-balance", "Schweiz (Mrd. CHF)", { unit: "Mrd. CHF" })
+  ], lineOptions({ yTitle: "Mrd. EUR bzw. Mrd. CHF", unit: "Mrd.", decimals: 1 }));
+
+  barChart("chart-employment-ch", stackedShareDatasets("ch", EMPLOYMENT_GROUPS.ch, EMPLOYMENT_COLORS), barOptions({
+    yTitle: "% der Erwerbstätigen",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  barChart("chart-employment-de", stackedShareDatasets("de", EMPLOYMENT_GROUPS.de, EMPLOYMENT_COLORS), barOptions({
+    yTitle: "% der Erwerbstätigen",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  lineChart("chart-tax-dbst-ch", [
+    lineDataset("ch", "tax-dbst-ch", "Direkte Bundessteuer (Bruttoertrag)", { unit: "Mrd. CHF" })
+  ], lineOptions({ yTitle: "Mrd. CHF", unit: "Mrd. CHF", decimals: 2 }));
+
+  lineChart("chart-vat-turnover", [
+    lineDataset("ch", "vat-turnover-total", "Schweiz (Mrd. CHF)", { unit: "Mrd. CHF" }),
+    lineDataset("de", "vat-turnover-total", "Deutschland (Mrd. EUR)", { unit: "Mrd. EUR" })
+  ], lineOptions({ yTitle: "Mrd. CHF bzw. Mrd. EUR", unit: "Mrd.", decimals: 1 }));
+
+  barChart("chart-vat-sectors-ch", vatShareDatasets("ch", VAT_GROUPS.ch, VAT_COLORS), barOptions({
+    yTitle: "% der steuerbaren Umsätze",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
+
+  barChart("chart-vat-sectors-de", vatShareDatasets("de", VAT_GROUPS.de, VAT_COLORS), barOptions({
+    yTitle: "% der steuerbaren Umsätze",
+    unit: "%",
+    stacked: true,
+    max: 101
+  }));
 }
 
 function sectorDatasets(country) {
@@ -540,6 +716,58 @@ function sectorDatasets(country) {
       unit: "%"
     };
   });
+}
+
+function stackedShareDatasets(country, groups, colors) {
+  return groups.map(([id, label], index) => {
+    const item = indicator(country, id);
+    return {
+      label,
+      data: values(item),
+      backgroundColor: colors[country][index],
+      borderColor: colors[country][index],
+      borderWidth: 0,
+      stack: country,
+      maxBarThickness: 26,
+      categoryPercentage: 0.78,
+      barPercentage: 0.9,
+      unit: item.unit
+    };
+  });
+}
+
+function vatShareRows(items) {
+  return YEARS.map((year) => {
+    const raw = items.map((item) => valueFor(item, year));
+    if (raw.some((value) => value === null)) {
+      return null;
+    }
+    const total = raw.reduce((sum, value) => sum + value, 0);
+    if (!(total > 0)) {
+      return null;
+    }
+    const shares = raw.map((value) => Math.round((value / total) * 1000) / 10);
+    const diff = Math.round((100 - shares.reduce((sum, value) => sum + value, 0)) * 10) / 10;
+    shares[shares.length - 1] = Math.round((shares[shares.length - 1] + diff) * 10) / 10;
+    return shares;
+  });
+}
+
+function vatShareDatasets(country, groups, colors) {
+  const items = groups.map(([id, label]) => [indicator(country, id), label]);
+  const rows = vatShareRows(items.map(([item]) => item));
+  return items.map(([, label], index) => ({
+    label,
+    data: rows.map((row) => (row ? row[index] : null)),
+    backgroundColor: colors[country][index],
+    borderColor: colors[country][index],
+    borderWidth: 0,
+    stack: country,
+    maxBarThickness: 26,
+    categoryPercentage: 0.78,
+    barPercentage: 0.9,
+    unit: "%"
+  }));
 }
 
 /* ---------- Quelldateien (Markdown) ---------- */

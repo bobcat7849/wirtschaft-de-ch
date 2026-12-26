@@ -1891,6 +1891,1788 @@
       "source": "BFS – Statistik der Bevölkerung und der Haushalte (STATPOP), Bevölkerungsstand am 1. Januar und 31. Dezember",
       "sourceUrl": "https://www.statistik.admin.ch/de/asset/ts-x-01.02.04.05-b",
       "note": "Ständige Wohnbevölkerung der Schweiz; Jahresmittel = Durchschnitt aus Bestand am 1.1. und 31.12. desselben Jahres (BFS-Nr. ts-x-01.02.04.05-b, Felder POP_JAN/POP_DEC), gerundet auf ganze Personen. 2025 = letzter verfügbarer Wert (Jahresendstand 31.12.2025 = 9 127 125); STATPOP-Revisionen bleiben vorbehalten. Gleiche STATPOP-Basis wie gdp-per-capita-real. Dient der Normalisierung der Konkurszahlen (Konkurse je 100 000 Einwohner), weil companies-count (UDEMO) nur bis 2024 reicht."
+    },
+    {
+      "id": "export-share-food",
+      "name": "Anteil Lebensmittel an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.1
+        },
+        {
+          "year": 2016,
+          "value": 3.0
+        },
+        {
+          "year": 2017,
+          "value": 3.1
+        },
+        {
+          "year": 2018,
+          "value": 3.1
+        },
+        {
+          "year": 2019,
+          "value": 3.1
+        },
+        {
+          "year": 2020,
+          "value": 3.1
+        },
+        {
+          "year": 2021,
+          "value": 2.9
+        },
+        {
+          "year": 2022,
+          "value": 2.7
+        },
+        {
+          "year": 2023,
+          "value": 2.6
+        },
+        {
+          "year": 2024,
+          "value": 2.6
+        },
+        {
+          "year": 2025,
+          "value": 2.2
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Nahrungs-, Futter- und Genussmittel'. Anteil an den gesamten Warenausfuhren (Mio. CHF). Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-metals",
+      "name": "Anteil Metalle inkl. Gold an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 28.5
+        },
+        {
+          "year": 2016,
+          "value": 30.5
+        },
+        {
+          "year": 2017,
+          "value": 26.4
+        },
+        {
+          "year": 2018,
+          "value": 24.6
+        },
+        {
+          "year": 2019,
+          "value": 23.6
+        },
+        {
+          "year": 2020,
+          "value": 26.3
+        },
+        {
+          "year": 2021,
+          "value": 26.8
+        },
+        {
+          "year": 2022,
+          "value": 28.8
+        },
+        {
+          "year": 2023,
+          "value": 28.8
+        },
+        {
+          "year": 2024,
+          "value": 29.1
+        },
+        {
+          "year": 2025,
+          "value": 38.5
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Metalle und Metallerzeugnisse (inkl. Gold)'. 2025: 38,5 % (177,4 Mrd. CHF) wegen der Goldlieferungen in die USA; eine Zerlegung Gold/Nicht-Gold publiziert die Tabelle nicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-vehicles",
+      "name": "Anteil Fahrzeuge an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.2
+        },
+        {
+          "year": 2016,
+          "value": 1.8
+        },
+        {
+          "year": 2017,
+          "value": 2.0
+        },
+        {
+          "year": 2018,
+          "value": 1.8
+        },
+        {
+          "year": 2019,
+          "value": 2.0
+        },
+        {
+          "year": 2020,
+          "value": 1.7
+        },
+        {
+          "year": 2021,
+          "value": 1.6
+        },
+        {
+          "year": 2022,
+          "value": 1.5
+        },
+        {
+          "year": 2023,
+          "value": 1.5
+        },
+        {
+          "year": 2024,
+          "value": 1.4
+        },
+        {
+          "year": 2025,
+          "value": 1.4
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Fahrzeuge'. Anteil an den gesamten Warenausfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-watches",
+      "name": "Anteil Uhren an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 7.6
+        },
+        {
+          "year": 2016,
+          "value": 6.4
+        },
+        {
+          "year": 2017,
+          "value": 6.7
+        },
+        {
+          "year": 2018,
+          "value": 6.9
+        },
+        {
+          "year": 2019,
+          "value": 6.9
+        },
+        {
+          "year": 2020,
+          "value": 5.6
+        },
+        {
+          "year": 2021,
+          "value": 6.3
+        },
+        {
+          "year": 2022,
+          "value": 6.4
+        },
+        {
+          "year": 2023,
+          "value": 7.0
+        },
+        {
+          "year": 2024,
+          "value": 6.5
+        },
+        {
+          "year": 2025,
+          "value": 5.5
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Uhren'. Schweizer Besonderheit; Anteil an den gesamten Warenausfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-other",
+      "name": "Anteil übrige Warengruppen an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 11.2
+        },
+        {
+          "year": 2016,
+          "value": 10.5
+        },
+        {
+          "year": 2017,
+          "value": 11.2
+        },
+        {
+          "year": 2018,
+          "value": 11.8
+        },
+        {
+          "year": 2019,
+          "value": 11.1
+        },
+        {
+          "year": 2020,
+          "value": 9.0
+        },
+        {
+          "year": 2021,
+          "value": 10.0
+        },
+        {
+          "year": 2022,
+          "value": 11.3
+        },
+        {
+          "year": 2023,
+          "value": 10.0
+        },
+        {
+          "year": 2024,
+          "value": 9.2
+        },
+        {
+          "year": 2025,
+          "value": 8.0
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "Restgrösse zu 100 %: Textilien/Bekleidung/Schuhe, Papier/Pappe, Kunststoffwaren, Schmuckwaren (Gold- und Silberschmiedewaren), Elektrischer Strom und andere Produkte; eigene Berechnung (Total minus benannte Gruppen). Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-food",
+      "name": "Anteil Lebensmittel an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.7
+        },
+        {
+          "year": 2016,
+          "value": 4.4
+        },
+        {
+          "year": 2017,
+          "value": 4.7
+        },
+        {
+          "year": 2018,
+          "value": 4.7
+        },
+        {
+          "year": 2019,
+          "value": 4.6
+        },
+        {
+          "year": 2020,
+          "value": 4.7
+        },
+        {
+          "year": 2021,
+          "value": 4.8
+        },
+        {
+          "year": 2022,
+          "value": 4.4
+        },
+        {
+          "year": 2023,
+          "value": 4.5
+        },
+        {
+          "year": 2024,
+          "value": 4.7
+        },
+        {
+          "year": 2025,
+          "value": 3.9
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Nahrungs-, Futter- und Genussmittel'. Anteil an den gesamten Wareneinfuhren (Mio. CHF). Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-pharma-chem",
+      "name": "Anteil Chemie und Pharma an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 15.9
+        },
+        {
+          "year": 2016,
+          "value": 16.5
+        },
+        {
+          "year": 2017,
+          "value": 17.7
+        },
+        {
+          "year": 2018,
+          "value": 18.5
+        },
+        {
+          "year": 2019,
+          "value": 19.2
+        },
+        {
+          "year": 2020,
+          "value": 18.8
+        },
+        {
+          "year": 2021,
+          "value": 18.6
+        },
+        {
+          "year": 2022,
+          "value": 19.2
+        },
+        {
+          "year": 2023,
+          "value": 21.2
+        },
+        {
+          "year": 2024,
+          "value": 23.1
+        },
+        {
+          "year": 2025,
+          "value": 19.8
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Chemische und Pharmazeutische Erzeugnisse'. Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-metals",
+      "name": "Anteil Metalle inkl. Gold an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 33.3
+        },
+        {
+          "year": 2016,
+          "value": 35.8
+        },
+        {
+          "year": 2017,
+          "value": 31.4
+        },
+        {
+          "year": 2018,
+          "value": 28.3
+        },
+        {
+          "year": 2019,
+          "value": 27.5
+        },
+        {
+          "year": 2020,
+          "value": 35.7
+        },
+        {
+          "year": 2021,
+          "value": 34.8
+        },
+        {
+          "year": 2022,
+          "value": 33.6
+        },
+        {
+          "year": 2023,
+          "value": 33.0
+        },
+        {
+          "year": 2024,
+          "value": 33.5
+        },
+        {
+          "year": 2025,
+          "value": 45.6
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Metalle und Metallerzeugnisse (inkl. Gold)'. 2025: 45,6 %; 2015: 33,3 %. Goldhaltige Einfuhren dominieren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-machinery",
+      "name": "Anteil Maschinen, Elektronik und Apparate an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 15.2
+        },
+        {
+          "year": 2016,
+          "value": 14.1
+        },
+        {
+          "year": 2017,
+          "value": 15.0
+        },
+        {
+          "year": 2018,
+          "value": 15.4
+        },
+        {
+          "year": 2019,
+          "value": 15.3
+        },
+        {
+          "year": 2020,
+          "value": 14.5
+        },
+        {
+          "year": 2021,
+          "value": 14.7
+        },
+        {
+          "year": 2022,
+          "value": 14.0
+        },
+        {
+          "year": 2023,
+          "value": 14.1
+        },
+        {
+          "year": 2024,
+          "value": 13.3
+        },
+        {
+          "year": 2025,
+          "value": 10.2
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Maschinen, Elektronik und Apparate'. Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-vehicles",
+      "name": "Anteil Fahrzeuge an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 7.0
+        },
+        {
+          "year": 2016,
+          "value": 7.3
+        },
+        {
+          "year": 2017,
+          "value": 7.3
+        },
+        {
+          "year": 2018,
+          "value": 7.2
+        },
+        {
+          "year": 2019,
+          "value": 7.3
+        },
+        {
+          "year": 2020,
+          "value": 6.5
+        },
+        {
+          "year": 2021,
+          "value": 6.1
+        },
+        {
+          "year": 2022,
+          "value": 5.6
+        },
+        {
+          "year": 2023,
+          "value": 6.6
+        },
+        {
+          "year": 2024,
+          "value": 6.3
+        },
+        {
+          "year": 2025,
+          "value": 5.0
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Fahrzeuge'. Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-watches",
+      "name": "Anteil Uhren an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 1.3
+        },
+        {
+          "year": 2016,
+          "value": 1.2
+        },
+        {
+          "year": 2017,
+          "value": 1.1
+        },
+        {
+          "year": 2018,
+          "value": 1.2
+        },
+        {
+          "year": 2019,
+          "value": 1.1
+        },
+        {
+          "year": 2020,
+          "value": 0.8
+        },
+        {
+          "year": 2021,
+          "value": 0.9
+        },
+        {
+          "year": 2022,
+          "value": 0.9
+        },
+        {
+          "year": 2023,
+          "value": 0.9
+        },
+        {
+          "year": 2024,
+          "value": 0.8
+        },
+        {
+          "year": 2025,
+          "value": 0.6
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "CPA-Gruppe 'Uhren'. Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-other",
+      "name": "Anteil übrige Warengruppen an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 22.6
+        },
+        {
+          "year": 2016,
+          "value": 20.7
+        },
+        {
+          "year": 2017,
+          "value": 22.8
+        },
+        {
+          "year": 2018,
+          "value": 24.7
+        },
+        {
+          "year": 2019,
+          "value": 25.0
+        },
+        {
+          "year": 2020,
+          "value": 19.0
+        },
+        {
+          "year": 2021,
+          "value": 20.1
+        },
+        {
+          "year": 2022,
+          "value": 22.3
+        },
+        {
+          "year": 2023,
+          "value": 19.7
+        },
+        {
+          "year": 2024,
+          "value": 18.3
+        },
+        {
+          "year": 2025,
+          "value": 14.9
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "Restgrösse zu 100 %: Energieträger, Textilien/Bekleidung/Schuhe, Papier/Pappe, Kunststoffwaren, Schmuckwaren (Gold- und Silberschmiedewaren) und andere Produkte; eigene Berechnung (Total minus benannte Gruppen). Abruf 26.12.2026."
+    },
+    {
+      "id": "trade-balance",
+      "name": "Handelsbilanz (Waren)",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 35.4
+        },
+        {
+          "year": 2016,
+          "value": 32.3
+        },
+        {
+          "year": 2017,
+          "value": 29.3
+        },
+        {
+          "year": 2018,
+          "value": 30.5
+        },
+        {
+          "year": 2019,
+          "value": 35.9
+        },
+        {
+          "year": 2020,
+          "value": 25.7
+        },
+        {
+          "year": 2021,
+          "value": 51.2
+        },
+        {
+          "year": 2022,
+          "value": 41.7
+        },
+        {
+          "year": 2023,
+          "value": 48.8
+        },
+        {
+          "year": 2024,
+          "value": 66.3
+        },
+        {
+          "year": 2025,
+          "value": 37.8
+        }
+      ],
+      "source": "BFS / BAZG – Aussenhandel nach ausgewählten Warengruppen (CPA)",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/je-d-06.05.05",
+      "note": "Ausfuhr minus Einfuhr von Waren in Mrd. CHF (Totalwerte der Tabelle je-d-06.05.05, Stand 02.06.2026), Basis Gesamttotal inkl. Gold/Edelmetalle. 2025: 37,8 Mrd. CHF, 2024: 66,3 Mrd. CHF. Das BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 Mrd. CHF) und wird hier nicht verwendet. Nur Warenhandel, keine Dienstleistungen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-industry",
+      "name": "Erwerbstätige Industrie (B–C)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 13.6
+        },
+        {
+          "year": 2016,
+          "value": 13.3
+        },
+        {
+          "year": 2017,
+          "value": 13.1
+        },
+        {
+          "year": 2018,
+          "value": 13.0
+        },
+        {
+          "year": 2019,
+          "value": 13.0
+        },
+        {
+          "year": 2020,
+          "value": 12.9
+        },
+        {
+          "year": 2021,
+          "value": 12.6
+        },
+        {
+          "year": 2022,
+          "value": 12.5
+        },
+        {
+          "year": 2023,
+          "value": 12.4
+        },
+        {
+          "year": 2024,
+          "value": 12.3
+        },
+        {
+          "year": 2025,
+          "value": 12.1
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitt B–C (Bergbau und Verarbeitendes Gewerbe; die BFS-Tabelle führt B–C zusammengefasst). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-construction",
+      "name": "Erwerbstätige Bau (F)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 6.9
+        },
+        {
+          "year": 2016,
+          "value": 6.8
+        },
+        {
+          "year": 2017,
+          "value": 6.9
+        },
+        {
+          "year": 2018,
+          "value": 6.8
+        },
+        {
+          "year": 2019,
+          "value": 6.8
+        },
+        {
+          "year": 2020,
+          "value": 6.8
+        },
+        {
+          "year": 2021,
+          "value": 6.8
+        },
+        {
+          "year": 2022,
+          "value": 6.8
+        },
+        {
+          "year": 2023,
+          "value": 6.7
+        },
+        {
+          "year": 2024,
+          "value": 6.6
+        },
+        {
+          "year": 2025,
+          "value": 6.6
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitt F (Baugewerbe). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-trade-transport",
+      "name": "Erwerbstätige Handel und Verkehr (G–H)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 17.5
+        },
+        {
+          "year": 2016,
+          "value": 17.2
+        },
+        {
+          "year": 2017,
+          "value": 17.0
+        },
+        {
+          "year": 2018,
+          "value": 16.7
+        },
+        {
+          "year": 2019,
+          "value": 16.5
+        },
+        {
+          "year": 2020,
+          "value": 16.5
+        },
+        {
+          "year": 2021,
+          "value": 16.3
+        },
+        {
+          "year": 2022,
+          "value": 16.0
+        },
+        {
+          "year": 2023,
+          "value": 15.9
+        },
+        {
+          "year": 2024,
+          "value": 15.8
+        },
+        {
+          "year": 2025,
+          "value": 15.5
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitte G–H (Handel; Verkehr und Lagerei). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-hospitality",
+      "name": "Erwerbstätige Gastgewerbe (I)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.9
+        },
+        {
+          "year": 2016,
+          "value": 4.9
+        },
+        {
+          "year": 2017,
+          "value": 4.8
+        },
+        {
+          "year": 2018,
+          "value": 5.0
+        },
+        {
+          "year": 2019,
+          "value": 5.0
+        },
+        {
+          "year": 2020,
+          "value": 4.6
+        },
+        {
+          "year": 2021,
+          "value": 4.2
+        },
+        {
+          "year": 2022,
+          "value": 4.6
+        },
+        {
+          "year": 2023,
+          "value": 4.8
+        },
+        {
+          "year": 2024,
+          "value": 4.8
+        },
+        {
+          "year": 2025,
+          "value": 4.8
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitt I (Gastgewerbe/Beherbergung). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-ict",
+      "name": "Erwerbstätige Information und Kommunikation (J)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.2
+        },
+        {
+          "year": 2016,
+          "value": 3.2
+        },
+        {
+          "year": 2017,
+          "value": 3.2
+        },
+        {
+          "year": 2018,
+          "value": 3.3
+        },
+        {
+          "year": 2019,
+          "value": 3.3
+        },
+        {
+          "year": 2020,
+          "value": 3.4
+        },
+        {
+          "year": 2021,
+          "value": 3.5
+        },
+        {
+          "year": 2022,
+          "value": 3.5
+        },
+        {
+          "year": 2023,
+          "value": 3.6
+        },
+        {
+          "year": 2024,
+          "value": 3.6
+        },
+        {
+          "year": 2025,
+          "value": 3.5
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitt J (Information und Kommunikation). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-finance",
+      "name": "Erwerbstätige Finanzen und Versicherungen (K)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.7
+        },
+        {
+          "year": 2016,
+          "value": 4.6
+        },
+        {
+          "year": 2017,
+          "value": 4.6
+        },
+        {
+          "year": 2018,
+          "value": 4.4
+        },
+        {
+          "year": 2019,
+          "value": 4.4
+        },
+        {
+          "year": 2020,
+          "value": 4.4
+        },
+        {
+          "year": 2021,
+          "value": 4.5
+        },
+        {
+          "year": 2022,
+          "value": 4.5
+        },
+        {
+          "year": 2023,
+          "value": 4.5
+        },
+        {
+          "year": 2024,
+          "value": 4.5
+        },
+        {
+          "year": 2025,
+          "value": 4.4
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitt K (Finanz- und Versicherungsdienstleistungen). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-health",
+      "name": "Erwerbstätige Gesundheit und Sozialwesen (Q)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 13.0
+        },
+        {
+          "year": 2016,
+          "value": 13.4
+        },
+        {
+          "year": 2017,
+          "value": 13.6
+        },
+        {
+          "year": 2018,
+          "value": 13.8
+        },
+        {
+          "year": 2019,
+          "value": 13.9
+        },
+        {
+          "year": 2020,
+          "value": 14.2
+        },
+        {
+          "year": 2021,
+          "value": 14.5
+        },
+        {
+          "year": 2022,
+          "value": 14.5
+        },
+        {
+          "year": 2023,
+          "value": 14.4
+        },
+        {
+          "year": 2024,
+          "value": 14.7
+        },
+        {
+          "year": 2025,
+          "value": 15.0
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitt Q (Gesundheits- und Sozialwesen). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-public",
+      "name": "Erwerbstätige Öffentliche Verwaltung (O)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.9
+        },
+        {
+          "year": 2016,
+          "value": 3.9
+        },
+        {
+          "year": 2017,
+          "value": 3.9
+        },
+        {
+          "year": 2018,
+          "value": 3.8
+        },
+        {
+          "year": 2019,
+          "value": 3.8
+        },
+        {
+          "year": 2020,
+          "value": 4.0
+        },
+        {
+          "year": 2021,
+          "value": 4.0
+        },
+        {
+          "year": 2022,
+          "value": 3.9
+        },
+        {
+          "year": 2023,
+          "value": 3.9
+        },
+        {
+          "year": 2024,
+          "value": 3.9
+        },
+        {
+          "year": 2025,
+          "value": 3.9
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Abschnitt O (Öffentliche Verwaltung, Verteidigung; Sozialversicherung). Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-noga-other",
+      "name": "Erwerbstätige übrige Branchen",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 32.3
+        },
+        {
+          "year": 2016,
+          "value": 32.7
+        },
+        {
+          "year": 2017,
+          "value": 32.9
+        },
+        {
+          "year": 2018,
+          "value": 33.2
+        },
+        {
+          "year": 2019,
+          "value": 33.3
+        },
+        {
+          "year": 2020,
+          "value": 33.2
+        },
+        {
+          "year": 2021,
+          "value": 33.6
+        },
+        {
+          "year": 2022,
+          "value": 33.7
+        },
+        {
+          "year": 2023,
+          "value": 33.8
+        },
+        {
+          "year": 2024,
+          "value": 33.8
+        },
+        {
+          "year": 2025,
+          "value": 34.2
+        }
+      ],
+      "source": "BFS – Erwerbstätigenstatistik (ETS), Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren und Wirtschaftsabschnitten",
+      "sourceUrl": "https://www.bfs.admin.ch/asset/de/37064893",
+      "note": "Restgrösse: Landwirtschaft (A), Energie (D), Wasser (E), Grundstücke (L), freiberufliche Dienste (M), sonstige wirtschaftliche Dienste (N), Erziehung (P), Kunst (R), sonstige Dienstleistungen (S), private Haushalte (T); eigene Berechnung aus Total minus benannte Abschnitte. Anteil an allen Erwerbstätigen (Inlandkonzept, Jahresdurchschnitt, 1991–2025). Abruf 26.12.2026."
+    },
+    {
+      "id": "tax-dbst-ch",
+      "name": "Direkte Bundessteuer: Aufkommen (Bruttoertrag)",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 20.13
+        },
+        {
+          "year": 2016,
+          "value": 21.06
+        },
+        {
+          "year": 2017,
+          "value": 20.94
+        },
+        {
+          "year": 2018,
+          "value": 22.45
+        },
+        {
+          "year": 2019,
+          "value": 23.27
+        },
+        {
+          "year": 2020,
+          "value": 24.15
+        },
+        {
+          "year": 2021,
+          "value": 25.39
+        },
+        {
+          "year": 2022,
+          "value": 26.33
+        },
+        {
+          "year": 2023,
+          "value": 27.84
+        },
+        {
+          "year": 2024,
+          "value": 29.81
+        },
+        {
+          "year": 2025,
+          "value": 32.1
+        }
+      ],
+      "source": "ESTV – Fiskaleinnahmen des Bundes, Rechnung (Direkte Bundessteuer)",
+      "sourceUrl": "https://www.estv.admin.ch/de/fiskaleinnahmen-des-bundes",
+      "note": "Bruttoertrag der direkten Bundessteuer gemäss Staatsrechnung (Rechnungsjahr, 1000 CHF → Mrd. CHF), inkl. Kantonsanteile. 2025: 32,10 Mrd. CHF, 2024: 29,81 Mrd. CHF. Die ESTV schlüsselt die direkte Bundessteuer nur nach Jahren, Gesellschaftsformen und Kantonen auf; eine Branchenuntergliederung existiert nur in den gedruckten Berichten zu den Steuerperioden 1987/88–1993/94 (ASW), nicht für 2015–2025. Das Gesamtaufkommen wird deshalb als Karte gezeigt. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-total",
+      "name": "Steuerbarer Umsatz insgesamt (MWST)",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 848.7
+        },
+        {
+          "year": 2016,
+          "value": 841.2
+        },
+        {
+          "year": 2017,
+          "value": 860.6
+        },
+        {
+          "year": 2018,
+          "value": 897.0
+        },
+        {
+          "year": 2019,
+          "value": 917.6
+        },
+        {
+          "year": 2020,
+          "value": 883.6
+        },
+        {
+          "year": 2021,
+          "value": 969.8
+        },
+        {
+          "year": 2022,
+          "value": 1096.2
+        },
+        {
+          "year": 2023,
+          "value": 1108.9
+        },
+        {
+          "year": 2024,
+          "value": 1071.5
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, Berichtsjahre 2015–2024; keine Steuereinnahme, sondern Bemessungsgrundlage. Neueste ESTV-Publikation je Berichtsjahr: T 4.4 (Publikationen 2018–2023) bzw. T 4.1 für 2024, aggregiert auf die T-4.4-Gruppen; 2016–2023 verwenden die revidierten Werte der jeweils neueren Publikation. 2015 stammt aus der Publikation 2018 (alte Datenbank), Bruch 2015→2016. 2024: 1 071,5 Mrd. CHF (publiziert 21.09.2026); 2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-agriculture",
+      "name": "Steuerbarer Umsatz Land- und Forstwirtschaft",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.2
+        },
+        {
+          "year": 2016,
+          "value": 4.3
+        },
+        {
+          "year": 2017,
+          "value": 4.3
+        },
+        {
+          "year": 2018,
+          "value": 4.4
+        },
+        {
+          "year": 2019,
+          "value": 4.7
+        },
+        {
+          "year": 2020,
+          "value": 4.9
+        },
+        {
+          "year": 2021,
+          "value": 5.2
+        },
+        {
+          "year": 2022,
+          "value": 5.4
+        },
+        {
+          "year": 2023,
+          "value": 5.8
+        },
+        {
+          "year": 2024,
+          "value": 5.8
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA-Abschnitt A (Land- und Forstwirtschaft, Fischerei). Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-industry",
+      "name": "Steuerbarer Umsatz Industrie",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 117.6
+        },
+        {
+          "year": 2016,
+          "value": 123.7
+        },
+        {
+          "year": 2017,
+          "value": 125.3
+        },
+        {
+          "year": 2018,
+          "value": 129.3
+        },
+        {
+          "year": 2019,
+          "value": 131.5
+        },
+        {
+          "year": 2020,
+          "value": 126.3
+        },
+        {
+          "year": 2021,
+          "value": 135.9
+        },
+        {
+          "year": 2022,
+          "value": 144.1
+        },
+        {
+          "year": 2023,
+          "value": 144.0
+        },
+        {
+          "year": 2024,
+          "value": 140.8
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA-Abschnitte B+C (Bergbau; Verarbeitendes Gewerbe). 2019: 131,5 Mrd. CHF (revidierter Wert; frühere Publikation 122,0). Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-construction",
+      "name": "Steuerbarer Umsatz Bau",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 89.6
+        },
+        {
+          "year": 2016,
+          "value": 90.3
+        },
+        {
+          "year": 2017,
+          "value": 91.9
+        },
+        {
+          "year": 2018,
+          "value": 92.5
+        },
+        {
+          "year": 2019,
+          "value": 94.3
+        },
+        {
+          "year": 2020,
+          "value": 93.8
+        },
+        {
+          "year": 2021,
+          "value": 96.8
+        },
+        {
+          "year": 2022,
+          "value": 101.3
+        },
+        {
+          "year": 2023,
+          "value": 105.1
+        },
+        {
+          "year": 2024,
+          "value": 103.7
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA-Abschnitt F (Baugewerbe). 2019: 94,3 Mrd. CHF (früher 91,1). Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-trade-transport",
+      "name": "Steuerbarer Umsatz Handel und Verkehr",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 329.5
+        },
+        {
+          "year": 2016,
+          "value": 349.0
+        },
+        {
+          "year": 2017,
+          "value": 360.0
+        },
+        {
+          "year": 2018,
+          "value": 384.4
+        },
+        {
+          "year": 2019,
+          "value": 391.4
+        },
+        {
+          "year": 2020,
+          "value": 379.3
+        },
+        {
+          "year": 2021,
+          "value": 417.5
+        },
+        {
+          "year": 2022,
+          "value": 464.6
+        },
+        {
+          "year": 2023,
+          "value": 465.7
+        },
+        {
+          "year": 2024,
+          "value": 439.2
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA-Abschnitte G+H (Handel; Verkehr und Lagerei). 2019: 391,4 Mrd. CHF (früher 367,6). Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-hospitality",
+      "name": "Steuerbarer Umsatz Gastgewerbe",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 25.5
+        },
+        {
+          "year": 2016,
+          "value": 25.2
+        },
+        {
+          "year": 2017,
+          "value": 25.6
+        },
+        {
+          "year": 2018,
+          "value": 25.9
+        },
+        {
+          "year": 2019,
+          "value": 26.8
+        },
+        {
+          "year": 2020,
+          "value": 18.5
+        },
+        {
+          "year": 2021,
+          "value": 19.6
+        },
+        {
+          "year": 2022,
+          "value": 27.4
+        },
+        {
+          "year": 2023,
+          "value": 29.5
+        },
+        {
+          "year": 2024,
+          "value": 29.7
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA-Abschnitt I (Gastgewerbe/Beherbergung). Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-ict",
+      "name": "Steuerbarer Umsatz Information und Kommunikation",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 46.7
+        },
+        {
+          "year": 2016,
+          "value": 46.0
+        },
+        {
+          "year": 2017,
+          "value": 46.7
+        },
+        {
+          "year": 2018,
+          "value": 47.0
+        },
+        {
+          "year": 2019,
+          "value": 49.5
+        },
+        {
+          "year": 2020,
+          "value": 50.3
+        },
+        {
+          "year": 2021,
+          "value": 53.8
+        },
+        {
+          "year": 2022,
+          "value": 58.3
+        },
+        {
+          "year": 2023,
+          "value": 61.3
+        },
+        {
+          "year": 2024,
+          "value": 64.6
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA-Abschnitt J (Information und Kommunikation). 2019: 49,5 Mrd. CHF (früher 50,7). Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-finance-realestate",
+      "name": "Steuerbarer Umsatz Finanzen, Immobilien und Unternehmensdienste",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 103.2
+        },
+        {
+          "year": 2016,
+          "value": 70.9
+        },
+        {
+          "year": 2017,
+          "value": 73.0
+        },
+        {
+          "year": 2018,
+          "value": 74.1
+        },
+        {
+          "year": 2019,
+          "value": 76.4
+        },
+        {
+          "year": 2020,
+          "value": 74.0
+        },
+        {
+          "year": 2021,
+          "value": 84.6
+        },
+        {
+          "year": 2022,
+          "value": 100.2
+        },
+        {
+          "year": 2023,
+          "value": 103.5
+        },
+        {
+          "year": 2024,
+          "value": 98.5
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA K+LN (= K+L+N: Finanz-/Versicherungsdienstleistungen; Grundstücks-/Wohnungswesen; sonstige wirtschaftliche Dienstleistungen). 2018: 74,1, 2019: 76,4 (K 32,2 + LN 44,1; frühere K+L-Reihe 77,3/79,2). 2022 in T 4.1 K geheim gehalten, T 4.4 weist K und LN aus (49,1 + 51,1 = 100,2). 2024: 98,5. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-professional-services",
+      "name": "Steuerbarer Umsatz Freiberufliche, wissenschaftliche und technische Dienste",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 63.2
+        },
+        {
+          "year": 2016,
+          "value": 59.6
+        },
+        {
+          "year": 2017,
+          "value": 60.4
+        },
+        {
+          "year": 2018,
+          "value": 61.4
+        },
+        {
+          "year": 2019,
+          "value": 63.5
+        },
+        {
+          "year": 2020,
+          "value": 63.4
+        },
+        {
+          "year": 2021,
+          "value": 67.6
+        },
+        {
+          "year": 2022,
+          "value": 70.3
+        },
+        {
+          "year": 2023,
+          "value": 72.5
+        },
+        {
+          "year": 2024,
+          "value": 72.5
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. NOGA-Abschnitt M (Freiberufliche, wissenschaftliche und technische Dienste). Ersetzt die frühere Reihe für Q, die in T 4.4 nicht mehr separat ausgewiesen wird. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-other",
+      "name": "Steuerbarer Umsatz übrige Branchen",
+      "unit": "Mrd. CHF",
+      "series": [
+        {
+          "year": 2015,
+          "value": 69.3
+        },
+        {
+          "year": 2016,
+          "value": 72.4
+        },
+        {
+          "year": 2017,
+          "value": 73.3
+        },
+        {
+          "year": 2018,
+          "value": 78.0
+        },
+        {
+          "year": 2019,
+          "value": 79.5
+        },
+        {
+          "year": 2020,
+          "value": 73.0
+        },
+        {
+          "year": 2021,
+          "value": 88.9
+        },
+        {
+          "year": 2022,
+          "value": 124.5
+        },
+        {
+          "year": 2023,
+          "value": 121.4
+        },
+        {
+          "year": 2024,
+          "value": 116.7
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "ESTV – Die Mehrwertsteuer in der Schweiz, T 4.4 (Wirtschaftszweige; neueste Publikation je Berichtsjahr) und T 4.1 für 2024",
+      "sourceUrl": "https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer",
+      "note": "Steuerbarer Umsatz in Mrd. CHF, 2015–2024; neueste ESTV-Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert); 2015 alte Datenbank (Bruch 2015→2016); 2025 nicht verfügbar. Restgrösse: NOGA D+E+R+S+O+P+Q+T+U+Z (T-4.4-Gruppen DE + RS + OPQTUZ), d. h. inkl. Energie/Wasser, Kunst/Unterhaltung/sonstige Dienstleistungen sowie Gesundheit, öffentliche Verwaltung, Bildung und übrige; 2022 trotz Geheimhaltung in T 4.1 als T-4.4-Aggregat verfügbar. Abruf 26.12.2026."
     }
   ]
 }

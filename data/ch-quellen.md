@@ -1,7 +1,9 @@
 # Wirtschaftsdaten Schweiz 2015–2025 — Quellen und Definitionen
 
 Alle Werte in `ch.json` wurden am **6. und 7. Dezember 2026** direkt bei der jeweiligen Primärquelle
-abgerufen (BFS, SECO, SNB, EFV, ElCom, Eurostat). Es wurden keine Zahlen aus dem Gedächtnis ergänzt.
+abgerufen (BFS, SECO, SNB, EFV, ElCom, Eurostat). Die neuen Reihen zu Warengruppen, Handelsbilanz,
+Beschäftigung nach Wirtschaftsabschnitten, direkter Bundessteuer und MWST-Umsätzen wurden am
+**26. Dezember 2026** abgerufen (BAZG/BFS, BFS, ESTV). Es wurden keine Zahlen aus dem Gedächtnis ergänzt.
 Wo eine Kennzahl nicht verifizierbar war, steht in der Reihe `null` und die Lücke ist unten
 unter „Weggelassen / nicht verifizierbar" begründet.
 
@@ -228,6 +230,22 @@ Besonderheiten: **Bruch 2019** — Wechsel der Erhebungsgrundlage; die Zahl der 
 Landwirtschaft Erwerbstätigen fällt von 152 437 (2018) auf 132 736 (2019). Der Strukturwandel
 ist real, der Sprung ist aber teilweise methodisch.
 
+### Beschäftigung nach Wirtschaftsabschnitten (`employment-noga-*`, % der Erwerbstätigen)
+Definition: Anteil der NOGA-2008-Wirtschaftsabschnitte an allen Erwerbstätigen (Inlandkonzept,
+Jahresdurchschnitt). Gruppen: Industrie = B–C (die Tabelle führt Bergbau und Verarbeitendes Gewerbe
+als B–C zusammen), Bau = F, Handel und Verkehr = G+H, Gastgewerbe = I, Information und Kommunikation = J,
+Finanzen und Versicherungen = K, Gesundheit und Sozialwesen = Q, Öffentliche Verwaltung = O; übrige =
+A, D, E, L, M, N, P, R, S, T. Die bestehenden Reihen `employment-agriculture`, `employment-industry`
+und `employment-services` bleiben unverändert daneben bestehen.
+Quelle: BFS, Erwerbstätigenstatistik (ETS), „Erwerbstätige (Inlandkonzept) nach Wirtschaftssektoren
+und Wirtschaftsabschnitte, durchschnittliche Quartals- und Jahreswerte" (Asset 37064893), Abruf
+26.12.2026; URL: https://www.bfs.admin.ch/asset/de/37064893 (CSV: https://dam-api.bfs.admin.ch/hub/api/dam/assets/37064893/master).
+Berechnung: Anteile aus den Jahreswerten (in Personen) am Total aller Erwerbstätigen, auf 0,1 %
+gerundet; übrige = 100 − Summe der gerundeten benannten Gruppen. Jahreswerte bis 2025
+(Total 2025: 5 361 835,3 Personen ≈ 5,36 Mio.); Quartalswerte reichen bis 2026-Q3, hier nicht verwendet.
+Abgrenzung: Inlandkonzept (alle auf dem Schweizer Arbeitsmarkt Erwerbstätigen) wie die bestehende
+Reihe `employment-*`; die BFS-Tabelle weist B–C nur zusammengefasst aus. Abruf 26.12.2026.
+
 ### Produktionsindex Verarbeitendes Gewerbe (`industrial-production-index`, Index 2015 = 100)
 Definition: Produktionsindex des verarbeitenden Gewerbes (NOGA-Abschnitt C, 10–33),
 Jahresdurchschnitt der unbereinigten Monatsindizes, umbasiert auf 2015 = 100.
@@ -269,6 +287,31 @@ URL: https://www.statistik.admin.ch/de/asset/ts-x-04.02.01.02
 Besonderheiten: Die Quote ist eine der höchsten der Welt und steigt 2015–2025 von 63,3 % auf
 78,0 %. Der Anstieg 2025 geht überwiegend auf Waren zurück: Die Warenausfuhren legen um
 67,2 Mrd. zu, davon 62,8 Mrd. in der Gruppe Metalle inkl. Gold.
+
+### Warenausfuhren und -einfuhren nach Warengruppen (`export-share-*`, `import-share-*`, %)
+Definition: Anteil der CPA-Warengruppen an den gesamten Warenausfuhren bzw. -einfuhren (Wert in
+Mio. CHF). Die bestehenden Reihen `export-share-pharma-chem` und `export-share-machinery` bleiben
+unverändert; neu sind food, metals, vehicles, watches und other sowie die Importreihen.
+Quelle: BFS/BAZG, „Aussenhandel nach ausgewählten Warengruppen (CPA)" (BFS-Nr. je-d-06.05.05),
+Publikation 02.06.2026, Abruf 26.12.2026; URL: https://www.bfs.admin.ch/asset/de/je-d-06.05.05
+(DAM-Asset 36664820, Blatt „In Millionen Franken").
+Berechnung: Anteile = Gruppe ÷ Total × 100, auf 0,1 % gerundet; „übrige" = 100 − Summe der
+gerundeten benannten Gruppen. Gruppen: Nahrungs-, Futter- und Genussmittel; Chemische und
+Pharmazeutische Erzeugnisse; Metalle und Metallerzeugnisse (inkl. Gold); Maschinen, Elektronik und
+Apparate; Fahrzeuge; Uhren; übrige (Textilien/Bekleidung/Schuhe, Papier/Pappe, Kunststoffwaren,
+Schmuckwaren, Elektrischer Strom und andere Produkte; bei Einfuhren zusätzlich Energieträger).
+Abgrenzung: Die Metalle-Gruppe enthält Gold; eine Zerlegung Gold/Nicht-Gold liegt in dieser Tabelle
+nicht vor. 2025 steigt die Metallgruppe wegen der Goldlieferungen in die USA auf 38,5 % (2024: 29,1 %).
+Die Importtabelle führt keinen separaten Posten „Elektrischer Strom"; die Restgrösse enthält ihn.
+Alle Jahre 2015–2025 vorhanden. Abruf 26.12.2026.
+
+### Handelsbilanz (`trade-balance`, Mrd. CHF)
+Definition: Ausfuhr minus Einfuhr von Waren in Mrd. CHF, aus den Totalwerten derselben Tabelle
+(je-d-06.05.05, Summe Exporte bzw. Importe in Mio. CHF ÷ 1000, auf 0,1 Mrd. CHF gerundet), Basis
+**Gesamttotal inkl. Gold/Edelmetalle**. 2025: 37,8 Mrd. CHF (2024: 66,3 Mrd. CHF). Das
+BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 Mrd. CHF) und wird hier nicht
+verwendet. Nur Warenhandel, keine Dienstleistungen; kein Vergleich mit der Waren- und
+Dienstleistungsbilanz der VGR. Quelle wie oben, Abruf 26.12.2026.
 
 ### Wichtigste Handelspartner (nur Text, keine Zeitreihe)
 Quelle: BFS/BAZG, „Ausfuhr nach Handelspartnern (Länder)" (BFS-Nr. je-d-06.05.04),
@@ -400,6 +443,47 @@ Konsistenz-Kontrolle (MwSt-Varianten müssen über den exkl.-MwSt-Reihen liegen)
 Gegen eine publizierte Inklusiv-Zahl liess sich nicht kontrollieren, weil keine solche Reihe
 existiert; die Werte sind aus den verifizierten ElCom-Nettowerten und dem gesetzlichen Satz
 exakt nachrechenbar.
+
+## Steuern
+
+### Direkte Bundessteuer: Gesamtaufkommen (`tax-dbst-ch`, Mrd. CHF)
+Definition: Bruttoertrag der direkten Bundessteuer gemäss Staatsrechnung (Rechnungsjahr), inkl.
+Kantonsanteile; 1000 CHF ÷ 1 000 000 = Mrd. CHF (2 Dezimalstellen). 2025: 32,10 Mrd. CHF;
+2024: 29,81 Mrd. CHF; 2015: 20,13 Mrd. CHF.
+Quelle: ESTV, „Fiskaleinnahmen des Bundes 2025" (XLSX, 24.04.2026), Blatt „Rechnung", Zeile
+„Direkte Bundessteuer"; URL: https://www.estv.admin.ch/de/fiskaleinnahmen-des-bundes.
+Abruf: 26.12.2026.
+Abgrenzung: Die ESTV schlüsselt die direkte Bundessteuer nur nach Jahren, Gesellschaftsformen und
+Kantonen auf; eine Branchenuntergliederung existiert nur in den gedruckten Berichten zu den
+Steuerperioden 1987/88–1993/94 (ASW), nicht für 2015–2025. Der Auftraggeber hat am 26.12.2026
+entschieden, das Gesamtaufkommen als Karte zu zeigen und die historischen Branchenreihen nicht zu
+führen.
+
+### Steuerbare Umsätze nach Wirtschaftszweigen (`vat-turnover-*`, Mrd. CHF)
+Definition: Steuerbarer Umsatz der Mehrwertsteuerstatistik (deklarierter Gesamtumsatz nach Abzug von
+Exporten, Ausland-Ausland-Umsätzen, ausgenommenen Umsätzen und übrigen Abzügen) in Mrd. CHF.
+Gliederung nach T 4.4: Landwirtschaft = A; Industrie = B+C; Bau = F; Handel und Verkehr = G+H;
+Gastgewerbe = I; Information und Kommunikation = J; Finanzen, Immobilien und Unternehmensdienste =
+K+LN (= K+L+N); Freiberufliche, wissenschaftliche und technische Dienste = M; übrige =
+D+E+R+S+O+P+Q+T+U+Z (T-4.4-Gruppen DE+RS+OPQTUZ). Total = Summe aller steuerbaren Umsätze.
+Berechnung: Mio. CHF ÷ 1000 = Mrd. CHF (1 Dezimalstelle); die Summe der Gruppen kann
+rundungsbedingt um 0,1–0,2 Mrd. vom Total abweichen. Die frühere Q-Reihe entfällt, weil T 4.4
+Gesundheit (Q) nicht separat ausweist.
+Quelle: ESTV, „Die Mehrwertsteuer in der Schweiz", neueste Publikation je Berichtsjahr: 2015 aus
+der Publikation 2018 (T 4.4; die Publikation 2019 weist 2015 als 0,0 aus), 2016 aus 2020, 2017 aus
+2021, 2018 aus 2022, 2019–2023 aus 2023 (jeweils T 4.4), 2024 aus der Publikation 2024 (T 4.1,
+auf die T-4.4-Gruppen aggregiert); 2024 publiziert 21.09.2026; URL:
+https://www.estv.admin.ch/de/statistiken-zur-mehrwertsteuer. Abruf: 26.12.2026.
+Vintage/Bruch: 2015 stammt aus der alten Datenbank; 2016–2023 verwenden die revidierten Werte der
+jeweils neueren Publikation (z. B. 2019: B+C 131,5 statt 122,0; F 94,3 statt 91,1; G+H 391,4 statt
+367,6; J 49,5 statt 50,7). Bruch 2015→2016 (u. a. K+LN 103,2→70,9); 2015 daher nicht mit den
+neueren Werten gleichsetzen.
+Geheimhaltung 2022: In T 4.1 sind K, O, P und T unterdrückt; verwendet werden die vollständigen
+T-4.4-Aggregate K+LN und OPQTUZ.
+Periodizität/Lücken: jährlich; **2025 noch nicht veröffentlicht** (`null`).
+Hinweis: Steuerbarer Umsatz ist eine Bemessungsgrundlage, keine Steuereinnahme. Die von der BAZG
+erhobene Einfuhrsteuer und die Netto-Steuerforderung sind nicht enthalten; ein Vergleich mit
+Steuereinnahmen ist unzulässig. Abruf 26.12.2026.
 
 ## Nicht verfügbar
 

@@ -279,47 +279,47 @@
       "series": [
         {
           "year": 2015,
-          "value": -0.30
+          "value": -0.3
         },
         {
           "year": 2016,
-          "value": -0.40
+          "value": -0.4
         },
         {
           "year": 2017,
-          "value": -0.40
+          "value": -0.4
         },
         {
           "year": 2018,
-          "value": -0.40
+          "value": -0.4
         },
         {
           "year": 2019,
-          "value": -0.50
+          "value": -0.5
         },
         {
           "year": 2020,
-          "value": -0.50
+          "value": -0.5
         },
         {
           "year": 2021,
-          "value": -0.50
+          "value": -0.5
         },
         {
           "year": 2022,
-          "value": 2.00
+          "value": 2.0
         },
         {
           "year": 2023,
-          "value": 4.00
+          "value": 4.0
         },
         {
           "year": 2024,
-          "value": 3.00
+          "value": 3.0
         },
         {
           "year": 2025,
-          "value": 2.00
+          "value": 2.0
         }
       ],
       "source": "Europäische Zentralbank (EZB)",
@@ -337,35 +337,35 @@
         },
         {
           "year": 2016,
-          "value": 0.00
+          "value": 0.0
         },
         {
           "year": 2017,
-          "value": 0.00
+          "value": 0.0
         },
         {
           "year": 2018,
-          "value": 0.00
+          "value": 0.0
         },
         {
           "year": 2019,
-          "value": 0.00
+          "value": 0.0
         },
         {
           "year": 2020,
-          "value": 0.00
+          "value": 0.0
         },
         {
           "year": 2021,
-          "value": 0.00
+          "value": 0.0
         },
         {
           "year": 2022,
-          "value": 2.50
+          "value": 2.5
         },
         {
           "year": 2023,
-          "value": 4.50
+          "value": 4.5
         },
         {
           "year": 2024,
@@ -1567,8 +1567,7 @@
       "source": "Destatis (Volumenindex des Auftragseingangs, Monatswerte)",
       "sourceUrl": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Industrie-Verarbeitendes-Gewerbe/_Grafik/_Interaktiv/auftragseingangsindex.html",
       "note": "Volumenindex (preisbereinigt, in Preisen des Basisjahres 2021) für ausgewählte Wirtschaftszweige des Verarbeitenden Gewerbes. Jahresmittel der kalender- und saisonbereinigten Monatswerte (X13 JDemetra+), von 2021=100 auf 2015=100 umbasiert (Faktor 100/89,22). Abweichung zu Jahresmitteln der Originalwerte unter 0,5 %. Chartdaten bis Oktober 2026."
-    }
-,
+    },
     {
       "id": "gdp-per-capita-real",
       "name": "BIP je Einwohner, real (Preise 2015)",
@@ -2054,6 +2053,1734 @@
       "source": "Eigene Berechnung aus Eurostat (nrg_pc_205, I_TAX, Band IC) und gesetzlichem MwSt-Satz",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=de",
       "note": "ABGELEITETE REIHE (Rechenprodukt), keine eigene Eurostat-Dimension: electricity-price-industry-incl-taxes (I_TAX, Band IC) je Halbjahr durch den damals geltenden MwSt-Faktor geteilt (1,19; 2020 H2 1,16) und gemittelt, Basis nrg_pc_205. Abgrenzung 'alle Steuern und Abgaben, ohne MwSt' = Basis der CH-ElCom-Reihe. 2020: 18,56 ct/kWh; die Alternative ÷1,19 ergäbe 18,32 ct (−1,3 %, Unterzeichnung). Basis-Datenstand 19.10.2026."
+    },
+    {
+      "id": "export-share-food",
+      "name": "Anteil Lebensmittel und Landwirtschaft an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 5.4
+        },
+        {
+          "year": 2016,
+          "value": 5.5
+        },
+        {
+          "year": 2017,
+          "value": 5.4
+        },
+        {
+          "year": 2018,
+          "value": 5.1
+        },
+        {
+          "year": 2019,
+          "value": 5.3
+        },
+        {
+          "year": 2020,
+          "value": 5.8
+        },
+        {
+          "year": 2021,
+          "value": 5.4
+        },
+        {
+          "year": 2022,
+          "value": 5.5
+        },
+        {
+          "year": 2023,
+          "value": 5.8
+        },
+        {
+          "year": 2024,
+          "value": 6.1
+        },
+        {
+          "year": 2025,
+          "value": 6.4
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ410",
+      "note": "SITC-Abschnitte 0 (Nahrungsmittel, lebende Tiere), 1 (Getränke, Tabak) und 4 (tierische/pflanzliche Öle, Fette). Anteil an den gesamten Warenausfuhren (Wert). Andere Abgrenzung als die CH-CPA-Gruppe 'Nahrungs-, Futter- und Genussmittel'. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-pharma-chem",
+      "name": "Anteil Chemie an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 15.8
+        },
+        {
+          "year": 2016,
+          "value": 15.8
+        },
+        {
+          "year": 2017,
+          "value": 16.1
+        },
+        {
+          "year": 2018,
+          "value": 16.3
+        },
+        {
+          "year": 2019,
+          "value": 16.2
+        },
+        {
+          "year": 2020,
+          "value": 17.7
+        },
+        {
+          "year": 2021,
+          "value": 18.6
+        },
+        {
+          "year": 2022,
+          "value": 19.0
+        },
+        {
+          "year": 2023,
+          "value": 17.2
+        },
+        {
+          "year": 2024,
+          "value": 17.4
+        },
+        {
+          "year": 2025,
+          "value": 17.1
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ410",
+      "note": "SITC-Abschnitt 5 (chemische Erzeugnisse und verwandte Produkte). Andere Abgrenzung als CH (dort CPA 'Chemie und Pharma'). Anteil an den gesamten Warenausfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-metals",
+      "name": "Anteil Metalle inkl. Gold an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 7.3
+        },
+        {
+          "year": 2016,
+          "value": 7.1
+        },
+        {
+          "year": 2017,
+          "value": 7.4
+        },
+        {
+          "year": 2018,
+          "value": 7.5
+        },
+        {
+          "year": 2019,
+          "value": 7.4
+        },
+        {
+          "year": 2020,
+          "value": 7.7
+        },
+        {
+          "year": 2021,
+          "value": 8.1
+        },
+        {
+          "year": 2022,
+          "value": 8.2
+        },
+        {
+          "year": 2023,
+          "value": 7.8
+        },
+        {
+          "year": 2024,
+          "value": 8.0
+        },
+        {
+          "year": 2025,
+          "value": 8.0
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "SITC 67–69 (Eisen/Stahl, NE-Metalle, Metallwaren) plus 97 (Gold, nicht monetär). Nicht der ganze SITC-Abschnitt 6 (dieser enthält auch Textilien, Papier, Mineralerzeugnisse usw.). Anteil an den gesamten Warenausfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-machinery",
+      "name": "Anteil Maschinen und Elektronik an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 26.8
+        },
+        {
+          "year": 2016,
+          "value": 26.9
+        },
+        {
+          "year": 2017,
+          "value": 27.8
+        },
+        {
+          "year": 2018,
+          "value": 28.4
+        },
+        {
+          "year": 2019,
+          "value": 28.6
+        },
+        {
+          "year": 2020,
+          "value": 28.8
+        },
+        {
+          "year": 2021,
+          "value": 28.2
+        },
+        {
+          "year": 2022,
+          "value": 26.5
+        },
+        {
+          "year": 2023,
+          "value": 28.1
+        },
+        {
+          "year": 2024,
+          "value": 27.4
+        },
+        {
+          "year": 2025,
+          "value": 27.6
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "SITC 71–77 (Maschinen und Elektronik/Apparate, ohne Fahrzeuge). Die 1-Steller-Tabelle SITC-Abschnitt 7 kombiniert Maschinen und Fahrzeuge; hier aus den 2-Stellern getrennt. Anteil an den gesamten Warenausfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-vehicles",
+      "name": "Anteil Fahrzeuge an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 22.4
+        },
+        {
+          "year": 2016,
+          "value": 22.6
+        },
+        {
+          "year": 2017,
+          "value": 21.7
+        },
+        {
+          "year": 2018,
+          "value": 20.5
+        },
+        {
+          "year": 2019,
+          "value": 20.1
+        },
+        {
+          "year": 2020,
+          "value": 18.0
+        },
+        {
+          "year": 2021,
+          "value": 17.3
+        },
+        {
+          "year": 2022,
+          "value": 17.4
+        },
+        {
+          "year": 2023,
+          "value": 19.4
+        },
+        {
+          "year": 2024,
+          "value": 19.1
+        },
+        {
+          "year": 2025,
+          "value": 18.6
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "SITC 78–79 (Straßenfahrzeuge; andere Transportmittel). Anteil an den gesamten Warenausfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "export-share-other",
+      "name": "Anteil übrige Warengruppen an den Warenausfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 22.3
+        },
+        {
+          "year": 2016,
+          "value": 22.1
+        },
+        {
+          "year": 2017,
+          "value": 21.6
+        },
+        {
+          "year": 2018,
+          "value": 22.2
+        },
+        {
+          "year": 2019,
+          "value": 22.4
+        },
+        {
+          "year": 2020,
+          "value": 22.0
+        },
+        {
+          "year": 2021,
+          "value": 22.4
+        },
+        {
+          "year": 2022,
+          "value": 23.4
+        },
+        {
+          "year": 2023,
+          "value": 21.7
+        },
+        {
+          "year": 2024,
+          "value": 22.0
+        },
+        {
+          "year": 2025,
+          "value": 22.3
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "Restgröße zu 100 %: SITC 2, 3, 6 ohne 67–69, 8 und 9 ohne 97; enthält u. a. Rohstoffe, Brennstoffe, Textilien/Bekleidung, sonstige Fertigwaren und Uhren (keine eigene DE-Gruppe); eigene Berechnung. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-food",
+      "name": "Anteil Lebensmittel und Landwirtschaft an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 7.5
+        },
+        {
+          "year": 2016,
+          "value": 7.7
+        },
+        {
+          "year": 2017,
+          "value": 7.4
+        },
+        {
+          "year": 2018,
+          "value": 7.0
+        },
+        {
+          "year": 2019,
+          "value": 7.1
+        },
+        {
+          "year": 2020,
+          "value": 7.8
+        },
+        {
+          "year": 2021,
+          "value": 7.0
+        },
+        {
+          "year": 2022,
+          "value": 6.6
+        },
+        {
+          "year": 2023,
+          "value": 7.6
+        },
+        {
+          "year": 2024,
+          "value": 8.5
+        },
+        {
+          "year": 2025,
+          "value": 9.1
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ410",
+      "note": "SITC-Abschnitte 0, 1 und 4. Anteil an den gesamten Wareneinfuhren (Wert). Andere Abgrenzung als die CH-CPA-Gruppe 'Nahrungs-, Futter- und Genussmittel'. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-pharma-chem",
+      "name": "Anteil Chemie an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 13.3
+        },
+        {
+          "year": 2016,
+          "value": 13.3
+        },
+        {
+          "year": 2017,
+          "value": 13.4
+        },
+        {
+          "year": 2018,
+          "value": 13.8
+        },
+        {
+          "year": 2019,
+          "value": 13.6
+        },
+        {
+          "year": 2020,
+          "value": 14.6
+        },
+        {
+          "year": 2021,
+          "value": 14.5
+        },
+        {
+          "year": 2022,
+          "value": 15.3
+        },
+        {
+          "year": 2023,
+          "value": 13.6
+        },
+        {
+          "year": 2024,
+          "value": 14.1
+        },
+        {
+          "year": 2025,
+          "value": 13.9
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ410",
+      "note": "SITC-Abschnitt 5 (chemische Erzeugnisse und verwandte Produkte). Andere Abgrenzung als CH (dort CPA 'Chemie und Pharma'). Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-metals",
+      "name": "Anteil Metalle inkl. Gold an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 8.3
+        },
+        {
+          "year": 2016,
+          "value": 8.1
+        },
+        {
+          "year": 2017,
+          "value": 8.5
+        },
+        {
+          "year": 2018,
+          "value": 8.5
+        },
+        {
+          "year": 2019,
+          "value": 7.9
+        },
+        {
+          "year": 2020,
+          "value": 8.1
+        },
+        {
+          "year": 2021,
+          "value": 9.4
+        },
+        {
+          "year": 2022,
+          "value": 9.3
+        },
+        {
+          "year": 2023,
+          "value": 7.9
+        },
+        {
+          "year": 2024,
+          "value": 7.7
+        },
+        {
+          "year": 2025,
+          "value": 8.4
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "SITC 67–69 plus 97 (Gold, nicht monetär). Nicht der ganze SITC-Abschnitt 6. Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-machinery",
+      "name": "Anteil Maschinen und Elektronik an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 23.8
+        },
+        {
+          "year": 2016,
+          "value": 24.3
+        },
+        {
+          "year": 2017,
+          "value": 24.4
+        },
+        {
+          "year": 2018,
+          "value": 24.5
+        },
+        {
+          "year": 2019,
+          "value": 24.5
+        },
+        {
+          "year": 2020,
+          "value": 25.1
+        },
+        {
+          "year": 2021,
+          "value": 24.7
+        },
+        {
+          "year": 2022,
+          "value": 23.4
+        },
+        {
+          "year": 2023,
+          "value": 26.4
+        },
+        {
+          "year": 2024,
+          "value": 25.8
+        },
+        {
+          "year": 2025,
+          "value": 26.6
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "SITC 71–77 (Maschinen und Elektronik/Apparate, ohne Fahrzeuge); Trennung aus den 2-Stellern. Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-vehicles",
+      "name": "Anteil Fahrzeuge an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 12.2
+        },
+        {
+          "year": 2016,
+          "value": 12.6
+        },
+        {
+          "year": 2017,
+          "value": 12.4
+        },
+        {
+          "year": 2018,
+          "value": 12.0
+        },
+        {
+          "year": 2019,
+          "value": 12.9
+        },
+        {
+          "year": 2020,
+          "value": 12.2
+        },
+        {
+          "year": 2021,
+          "value": 10.5
+        },
+        {
+          "year": 2022,
+          "value": 9.6
+        },
+        {
+          "year": 2023,
+          "value": 11.9
+        },
+        {
+          "year": 2024,
+          "value": 11.5
+        },
+        {
+          "year": 2025,
+          "value": 11.8
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "SITC 78–79 (Straßenfahrzeuge; andere Transportmittel). Anteil an den gesamten Wareneinfuhren. Abruf 26.12.2026."
+    },
+    {
+      "id": "import-share-other",
+      "name": "Anteil übrige Warengruppen an den Wareneinfuhren",
+      "unit": "%",
+      "series": [
+        {
+          "year": 2015,
+          "value": 34.9
+        },
+        {
+          "year": 2016,
+          "value": 34.0
+        },
+        {
+          "year": 2017,
+          "value": 33.9
+        },
+        {
+          "year": 2018,
+          "value": 34.2
+        },
+        {
+          "year": 2019,
+          "value": 34.0
+        },
+        {
+          "year": 2020,
+          "value": 32.2
+        },
+        {
+          "year": 2021,
+          "value": 33.9
+        },
+        {
+          "year": 2022,
+          "value": 35.8
+        },
+        {
+          "year": 2023,
+          "value": 32.6
+        },
+        {
+          "year": 2024,
+          "value": 32.4
+        },
+        {
+          "year": 2025,
+          "value": 30.2
+        }
+      ],
+      "source": "Destatis – Außenhandel nach SITC (1-/2-Steller, Tabellen 51000BJ410/51000BJ420; Totale 51000-0001)",
+      "sourceUrl": "https://db.nomics.world/DESTATIS/51000BJ420",
+      "note": "Restgröße zu 100 %: SITC 2, 3, 6 ohne 67–69, 8 und 9 ohne 97; enthält u. a. Rohstoffe, Brennstoffe, Textilien/Bekleidung, sonstige Fertigwaren und Uhren (keine eigene DE-Gruppe); eigene Berechnung. Abruf 26.12.2026."
+    },
+    {
+      "id": "trade-balance",
+      "name": "Handelsbilanz (Waren)",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 244.3
+        },
+        {
+          "year": 2016,
+          "value": 248.9
+        },
+        {
+          "year": 2017,
+          "value": 247.9
+        },
+        {
+          "year": 2018,
+          "value": 228.7
+        },
+        {
+          "year": 2019,
+          "value": 224.0
+        },
+        {
+          "year": 2020,
+          "value": 180.4
+        },
+        {
+          "year": 2021,
+          "value": 175.9
+        },
+        {
+          "year": 2022,
+          "value": 88.1
+        },
+        {
+          "year": 2023,
+          "value": 207.1
+        },
+        {
+          "year": 2024,
+          "value": 233.1
+        },
+        {
+          "year": 2025,
+          "value": 197.9
+        }
+      ],
+      "source": "Destatis – Außenhandel, GENESIS 51000-0001 (Jahreswerte Ausfuhr/Einfuhr Wert)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/51000/table/51000-0001",
+      "note": "Ausfuhr minus Einfuhr von Waren in Mrd. EUR (Tabelle 51000-0001, Datenstand 20.11.2026). 2025: 197,9 Mrd. EUR, 2024: 233,1 Mrd. EUR. Nur Warenhandel, keine Dienstleistungen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-industry",
+      "name": "Erwerbstätige Industrie (B+C)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 17.6
+        },
+        {
+          "year": 2016,
+          "value": 17.4
+        },
+        {
+          "year": 2017,
+          "value": 17.3
+        },
+        {
+          "year": 2018,
+          "value": 17.3
+        },
+        {
+          "year": 2019,
+          "value": 17.3
+        },
+        {
+          "year": 2020,
+          "value": 17.0
+        },
+        {
+          "year": 2021,
+          "value": 16.7
+        },
+        {
+          "year": 2022,
+          "value": 16.5
+        },
+        {
+          "year": 2023,
+          "value": 16.4
+        },
+        {
+          "year": 2024,
+          "value": 16.2
+        },
+        {
+          "year": 2025,
+          "value": 15.9
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitte B+C (Bergbau und Verarbeitendes Gewerbe). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-construction",
+      "name": "Erwerbstätige Bau (F)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 5.6
+        },
+        {
+          "year": 2016,
+          "value": 5.6
+        },
+        {
+          "year": 2017,
+          "value": 5.6
+        },
+        {
+          "year": 2018,
+          "value": 5.6
+        },
+        {
+          "year": 2019,
+          "value": 5.7
+        },
+        {
+          "year": 2020,
+          "value": 5.8
+        },
+        {
+          "year": 2021,
+          "value": 5.8
+        },
+        {
+          "year": 2022,
+          "value": 5.8
+        },
+        {
+          "year": 2023,
+          "value": 5.8
+        },
+        {
+          "year": 2024,
+          "value": 5.7
+        },
+        {
+          "year": 2025,
+          "value": 5.6
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitt F (Baugewerbe). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-trade-transport",
+      "name": "Erwerbstätige Handel und Verkehr (G+H)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 18.6
+        },
+        {
+          "year": 2016,
+          "value": 18.6
+        },
+        {
+          "year": 2017,
+          "value": 18.5
+        },
+        {
+          "year": 2018,
+          "value": 18.5
+        },
+        {
+          "year": 2019,
+          "value": 18.5
+        },
+        {
+          "year": 2020,
+          "value": 18.4
+        },
+        {
+          "year": 2021,
+          "value": 18.4
+        },
+        {
+          "year": 2022,
+          "value": 18.2
+        },
+        {
+          "year": 2023,
+          "value": 18.0
+        },
+        {
+          "year": 2024,
+          "value": 17.9
+        },
+        {
+          "year": 2025,
+          "value": 17.8
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitte G+H (Handel; Verkehr und Lagerei). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-hospitality",
+      "name": "Erwerbstätige Gastgewerbe (I)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 4.2
+        },
+        {
+          "year": 2016,
+          "value": 4.2
+        },
+        {
+          "year": 2017,
+          "value": 4.2
+        },
+        {
+          "year": 2018,
+          "value": 4.2
+        },
+        {
+          "year": 2019,
+          "value": 4.2
+        },
+        {
+          "year": 2020,
+          "value": 3.9
+        },
+        {
+          "year": 2021,
+          "value": 3.6
+        },
+        {
+          "year": 2022,
+          "value": 3.8
+        },
+        {
+          "year": 2023,
+          "value": 4.0
+        },
+        {
+          "year": 2024,
+          "value": 4.0
+        },
+        {
+          "year": 2025,
+          "value": 4.0
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitt I (Gastgewerbe/Beherbergung). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-ict",
+      "name": "Erwerbstätige Information und Kommunikation (J)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.8
+        },
+        {
+          "year": 2016,
+          "value": 2.9
+        },
+        {
+          "year": 2017,
+          "value": 2.9
+        },
+        {
+          "year": 2018,
+          "value": 3.0
+        },
+        {
+          "year": 2019,
+          "value": 3.0
+        },
+        {
+          "year": 2020,
+          "value": 3.1
+        },
+        {
+          "year": 2021,
+          "value": 3.2
+        },
+        {
+          "year": 2022,
+          "value": 3.3
+        },
+        {
+          "year": 2023,
+          "value": 3.4
+        },
+        {
+          "year": 2024,
+          "value": 3.4
+        },
+        {
+          "year": 2025,
+          "value": 3.4
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitt J (Information und Kommunikation). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-finance",
+      "name": "Erwerbstätige Finanzen und Versicherungen (K)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.7
+        },
+        {
+          "year": 2016,
+          "value": 2.7
+        },
+        {
+          "year": 2017,
+          "value": 2.6
+        },
+        {
+          "year": 2018,
+          "value": 2.5
+        },
+        {
+          "year": 2019,
+          "value": 2.4
+        },
+        {
+          "year": 2020,
+          "value": 2.4
+        },
+        {
+          "year": 2021,
+          "value": 2.4
+        },
+        {
+          "year": 2022,
+          "value": 2.4
+        },
+        {
+          "year": 2023,
+          "value": 2.3
+        },
+        {
+          "year": 2024,
+          "value": 2.4
+        },
+        {
+          "year": 2025,
+          "value": 2.4
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitt K (Finanz- und Versicherungsdienstleistungen). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-health",
+      "name": "Erwerbstätige Gesundheit und Sozialwesen (Q)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 12.7
+        },
+        {
+          "year": 2016,
+          "value": 13.0
+        },
+        {
+          "year": 2017,
+          "value": 13.1
+        },
+        {
+          "year": 2018,
+          "value": 13.2
+        },
+        {
+          "year": 2019,
+          "value": 13.3
+        },
+        {
+          "year": 2020,
+          "value": 13.6
+        },
+        {
+          "year": 2021,
+          "value": 13.9
+        },
+        {
+          "year": 2022,
+          "value": 13.9
+        },
+        {
+          "year": 2023,
+          "value": 14.0
+        },
+        {
+          "year": 2024,
+          "value": 14.1
+        },
+        {
+          "year": 2025,
+          "value": 14.4
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitt Q (Gesundheits- und Sozialwesen). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-public",
+      "name": "Erwerbstätige Öffentliche Verwaltung (O)",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 5.9
+        },
+        {
+          "year": 2016,
+          "value": 5.9
+        },
+        {
+          "year": 2017,
+          "value": 5.9
+        },
+        {
+          "year": 2018,
+          "value": 5.9
+        },
+        {
+          "year": 2019,
+          "value": 5.9
+        },
+        {
+          "year": 2020,
+          "value": 6.1
+        },
+        {
+          "year": 2021,
+          "value": 6.2
+        },
+        {
+          "year": 2022,
+          "value": 6.3
+        },
+        {
+          "year": 2023,
+          "value": 6.3
+        },
+        {
+          "year": 2024,
+          "value": 6.4
+        },
+        {
+          "year": 2025,
+          "value": 6.5
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Abschnitt O (Öffentliche Verwaltung, Verteidigung; Sozialversicherung). Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "employment-wz-other",
+      "name": "Erwerbstätige übrige Branchen",
+      "unit": "% der Erwerbstätigen",
+      "series": [
+        {
+          "year": 2015,
+          "value": 29.9
+        },
+        {
+          "year": 2016,
+          "value": 29.7
+        },
+        {
+          "year": 2017,
+          "value": 29.9
+        },
+        {
+          "year": 2018,
+          "value": 29.8
+        },
+        {
+          "year": 2019,
+          "value": 29.7
+        },
+        {
+          "year": 2020,
+          "value": 29.7
+        },
+        {
+          "year": 2021,
+          "value": 29.8
+        },
+        {
+          "year": 2022,
+          "value": 29.8
+        },
+        {
+          "year": 2023,
+          "value": 29.8
+        },
+        {
+          "year": 2024,
+          "value": 29.9
+        },
+        {
+          "year": 2025,
+          "value": 30.0
+        }
+      ],
+      "source": "Destatis – Erwerbstätigenrechnung, Erwerbstätige nach Wirtschaftsbereichen (GENESIS 81000-0123)",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/81000/table/81000-0123",
+      "note": "Restgröße: Land-/Forstwirtschaft (A), Energie (D), Wasser (E), Grundstücke (L), freiberufliche/wissenschaftliche Dienste (M), sonstige wirtschaftliche Dienste (N), Erziehung (P), Kunst (R), sonstige Dienstleistungen (S), private Haushalte (T); eigene Berechnung aus Summe A–T minus benannte Abschnitte. Anteil an allen Erwerbstätigen (Inlandskonzept, Jahresdurchschnitt, WZ 2008; Datenstand 20.11.2026). 2025 = Jahresdurchschnitt; Summe A–T 2025: 45 878 Tsd. Personen. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-total",
+      "name": "Steuerbarer Umsatz insgesamt (USt)",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 6208.2
+        },
+        {
+          "year": 2016,
+          "value": 6308.5
+        },
+        {
+          "year": 2017,
+          "value": 6581.8
+        },
+        {
+          "year": 2018,
+          "value": 6859.3
+        },
+        {
+          "year": 2019,
+          "value": 7014.4
+        },
+        {
+          "year": 2020,
+          "value": 6775.9
+        },
+        {
+          "year": 2021,
+          "value": 8118.9
+        },
+        {
+          "year": 2022,
+          "value": 9170.2
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. Total 'Steuerbarer Umsatz: Lieferungen und Leistungen' (ohne innergemeinschaftliche Erwerbe), Tsd. EUR → Mrd. EUR. Letzte verfügbare Veranlagungsperiode 2022 (publiziert 20.10.2026; Verzug rund vier Jahre); 2023–2025 noch nicht veröffentlicht. Bruch 2021: Steuerfreie Bank- und Versicherungsumsätze werden ab Berichtsjahr 2021 einbezogen; Total 2020→2021 von 6 775,9 auf 8 118,9 Mrd. EUR. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-agriculture",
+      "name": "Steuerbarer Umsatz Land- und Forstwirtschaft",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 48.8
+        },
+        {
+          "year": 2016,
+          "value": 50.0
+        },
+        {
+          "year": 2017,
+          "value": 52.8
+        },
+        {
+          "year": 2018,
+          "value": 54.3
+        },
+        {
+          "year": 2019,
+          "value": 56.5
+        },
+        {
+          "year": 2020,
+          "value": 59.3
+        },
+        {
+          "year": 2021,
+          "value": 63.8
+        },
+        {
+          "year": 2022,
+          "value": 83.3
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitt A (Land- und Forstwirtschaft, Fischerei). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-industry",
+      "name": "Steuerbarer Umsatz Industrie",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2117.9
+        },
+        {
+          "year": 2016,
+          "value": 2119.1
+        },
+        {
+          "year": 2017,
+          "value": 2224.6
+        },
+        {
+          "year": 2018,
+          "value": 2282.3
+        },
+        {
+          "year": 2019,
+          "value": 2249.4
+        },
+        {
+          "year": 2020,
+          "value": 2079.9
+        },
+        {
+          "year": 2021,
+          "value": 2324.0
+        },
+        {
+          "year": 2022,
+          "value": 2674.4
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitte B+C (Bergbau und Verarbeitendes Gewerbe). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-construction",
+      "name": "Steuerbarer Umsatz Bau",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 276.9
+        },
+        {
+          "year": 2016,
+          "value": 288.2
+        },
+        {
+          "year": 2017,
+          "value": 304.7
+        },
+        {
+          "year": 2018,
+          "value": 329.0
+        },
+        {
+          "year": 2019,
+          "value": 349.8
+        },
+        {
+          "year": 2020,
+          "value": 375.7
+        },
+        {
+          "year": 2021,
+          "value": 379.9
+        },
+        {
+          "year": 2022,
+          "value": 423.6
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitt F (Baugewerbe). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-trade-transport",
+      "name": "Steuerbarer Umsatz Handel und Verkehr",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2173.8
+        },
+        {
+          "year": 2016,
+          "value": 2220.6
+        },
+        {
+          "year": 2017,
+          "value": 2299.0
+        },
+        {
+          "year": 2018,
+          "value": 2378.7
+        },
+        {
+          "year": 2019,
+          "value": 2458.5
+        },
+        {
+          "year": 2020,
+          "value": 2441.8
+        },
+        {
+          "year": 2021,
+          "value": 2656.6
+        },
+        {
+          "year": 2022,
+          "value": 3034.7
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitte G+H (Handel; Verkehr und Lagerei). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-hospitality",
+      "name": "Steuerbarer Umsatz Gastgewerbe",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 82.5
+        },
+        {
+          "year": 2016,
+          "value": 86.5
+        },
+        {
+          "year": 2017,
+          "value": 90.3
+        },
+        {
+          "year": 2018,
+          "value": 94.7
+        },
+        {
+          "year": 2019,
+          "value": 98.1
+        },
+        {
+          "year": 2020,
+          "value": 66.8
+        },
+        {
+          "year": 2021,
+          "value": 70.2
+        },
+        {
+          "year": 2022,
+          "value": 104.6
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitt I (Gastgewerbe/Beherbergung). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-ict",
+      "name": "Steuerbarer Umsatz Information und Kommunikation",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 210.9
+        },
+        {
+          "year": 2016,
+          "value": 214.3
+        },
+        {
+          "year": 2017,
+          "value": 223.7
+        },
+        {
+          "year": 2018,
+          "value": 248.9
+        },
+        {
+          "year": 2019,
+          "value": 254.8
+        },
+        {
+          "year": 2020,
+          "value": 248.5
+        },
+        {
+          "year": 2021,
+          "value": 263.6
+        },
+        {
+          "year": 2022,
+          "value": 280.5
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitt J (Information und Kommunikation). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-finance-realestate",
+      "name": "Steuerbarer Umsatz Finanzen und Immobilien",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 241.6
+        },
+        {
+          "year": 2016,
+          "value": 242.0
+        },
+        {
+          "year": 2017,
+          "value": 250.5
+        },
+        {
+          "year": 2018,
+          "value": 269.7
+        },
+        {
+          "year": 2019,
+          "value": 293.3
+        },
+        {
+          "year": 2020,
+          "value": 288.6
+        },
+        {
+          "year": 2021,
+          "value": 1016.4
+        },
+        {
+          "year": 2022,
+          "value": 937.6
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitte K+L (Finanz-/Versicherungsdienstleistungen; Grundstücks- und Wohnungswesen). Bruch 2021: Ab Berichtsjahr 2021 werden steuerfreie Bank- und Versicherungsumsätze ohne Vorsteuerabzug nicht mehr gelöscht, sondern den Lieferungen und Leistungen zugerechnet; WZ K springt 2020→2021 von 87,9 auf 801,3 Mrd. EUR, K+L von 288,6 auf 1 016,4 Mrd. EUR. Vorjahresvergleiche über 2021 hinweg nur eingeschränkt zulässig. 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-health",
+      "name": "Steuerbarer Umsatz Gesundheit und Sozialwesen",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 178.5
+        },
+        {
+          "year": 2016,
+          "value": 187.5
+        },
+        {
+          "year": 2017,
+          "value": 198.1
+        },
+        {
+          "year": 2018,
+          "value": 215.1
+        },
+        {
+          "year": 2019,
+          "value": 229.2
+        },
+        {
+          "year": 2020,
+          "value": 246.2
+        },
+        {
+          "year": 2021,
+          "value": 260.6
+        },
+        {
+          "year": 2022,
+          "value": 271.7
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. WZ 2008 Abschnitt Q (Gesundheits- und Sozialwesen). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
+    },
+    {
+      "id": "vat-turnover-other",
+      "name": "Steuerbarer Umsatz übrige Branchen",
+      "unit": "Mrd. EUR",
+      "series": [
+        {
+          "year": 2015,
+          "value": 877.3
+        },
+        {
+          "year": 2016,
+          "value": 900.3
+        },
+        {
+          "year": 2017,
+          "value": 938.1
+        },
+        {
+          "year": 2018,
+          "value": 986.6
+        },
+        {
+          "year": 2019,
+          "value": 1024.8
+        },
+        {
+          "year": 2020,
+          "value": 969.1
+        },
+        {
+          "year": 2021,
+          "value": 1083.8
+        },
+        {
+          "year": 2022,
+          "value": 1359.8
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        },
+        {
+          "year": 2025,
+          "value": null
+        }
+      ],
+      "source": "Destatis – Umsatzsteuerstatistik (Veranlagungen), GENESIS-Tabelle 73321-0002",
+      "sourceUrl": "https://genesis.destatis.de/datenbank/online/statistic/73321/table/73321-0002",
+      "note": "Steuerbarer Umsatz in Mrd. EUR, Berichtsjahre 2015–2022; keine Steuereinnahme, sondern Bemessungsgrundlage. Restgröße: WZ D, E, M, N, O, P, R, S (Total minus benannte Abschnitte); Abschnitt O (Öffentliche Verwaltung) ist in der Veranlagungsstatistik nicht belegt (Status '-'). 2023–2025 noch nicht veröffentlicht. Abruf 26.12.2026."
     }
   ]
 }

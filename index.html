@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f7f8fa">
   <title>Wirtschaft im Vergleich: Deutschland &amp; Schweiz — 10 Jahre in Zahlen</title>
-  <meta name="description" content="Kennzahlen 2015–2025 für Deutschland und die Schweiz: Wachstum, Inflation, Arbeitsmarkt, Geldpolitik, Staatshaushalt, Sektoren, Standort &amp; Strukturwandel und Außenhandel.">
+  <meta name="description" content="Kennzahlen 2015–2025 für Deutschland und die Schweiz: Wachstum, Inflation, Arbeitsmarkt, Geldpolitik, Staatshaushalt, Sektoren, Standort &amp; Strukturwandel, Außenhandel, Beschäftigung nach Branche und Steuern.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f7f8fa'/%3E%3Crect x='7' y='15' width='7' height='10' fill='%231f3a6e'/%3E%3Crect x='18' y='8' width='7' height='17' fill='%23b4232a'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
@@ -218,6 +218,99 @@
       <p class="footnote">Ausfuhren von Waren und Dienstleistungen in % des nominalen BIP; Rechnerische Grösse, keine amtlich veröffentlichte Quote. Deutschland: VGR-Abgrenzung. Schweiz: VGR (P.6), eine der höchsten Quoten der Welt; 2025 überwiegend durch Goldlieferungen in die USA erhöht.</p>
     </section>
 
+    <section aria-labelledby="h-waren">
+      <h2 id="h-waren">Außenhandel: Waren</h2>
+      <p class="explain">Anteile der wichtigsten Warengruppen an den Warenausfuhren und -einfuhren. Die Schweiz gliedert nach CPA-Warengruppen, Deutschland nach SITC-Gruppen; die Gruppen sind nur angenähert vergleichbar. Die Schweizer Metallgruppe wird von Gold dominiert.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Ausfuhren Schweiz</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-trade-export-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Warengruppen an den Warenausfuhren der Schweiz 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Ausfuhren Deutschland</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-trade-export-de" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Warengruppen an den Warenausfuhren Deutschlands 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Einfuhren Schweiz</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-trade-import-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Warengruppen an den Wareneinfuhren der Schweiz 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Einfuhren Deutschland</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-trade-import-de" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Warengruppen an den Wareneinfuhren Deutschlands 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Handelsbilanz (Waren)</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-trade-balance" role="img" aria-label="Liniendiagramm: Handelsbilanz der Waren (Ausfuhr minus Einfuhr) für Deutschland in Mrd. EUR und die Schweiz in Mrd. CHF 2015 bis 2025"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Anteile in % der gesamten Warenaus- bzw. -einfuhren (Wert); die Gruppen summieren sich mit der Restgrösse «Übrige» auf 100 %. Schweiz: CPA-Warengruppen (BFS/BAZG, Tabelle je-d-06.05.05). Deutschland: SITC-Gruppen (Destatis, 1-/2-Steller 51000BJ410/51000BJ420, Totale 51000-0001; Abruf über DBnomics). Die Abgrenzungen unterscheiden sich: Deutschland fasst Chemie als SITC 5 (alle chemischen Erzeugnisse), Maschinen als SITC 71–77, Fahrzeuge als SITC 78–79, Metalle als SITC 67–69 plus Gold (SITC 97) und Lebensmittel als SITC 0+1+4; die Schweiz nutzt CPA-Gruppen (Chemie und Pharma, Maschinen/Elektronik/Apparate, Fahrzeuge, Metalle inkl. Gold, Uhren separat). Gold dominiert die schweizerische Metallgruppe; 2025 gingen grosse Goldlieferungen in die USA. Handelsbilanz: Ausfuhr minus Einfuhr von Waren in Mrd. CHF bzw. Mrd. EUR; nur Waren, keine Dienstleistungen; die Niveaus sind wegen Währung und Abgrenzung nicht vergleichbar. Die Schweizer Handelsbilanz basiert auf dem Gesamttotal inkl. Gold/Edelmetalle; das BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 statt 37,8 Mrd. CHF). Abruf 26.12.2026.</p>
+    </section>
+
+    <section aria-labelledby="h-branchen">
+      <h2 id="h-branchen">Beschäftigung nach Branche</h2>
+      <p class="explain">Anteile der Wirtschaftsabschnitte an allen Erwerbstätigen. Die Schweiz nutzt die Erwerbstätigenstatistik (NOGA 2008, Inlandkonzept), Deutschland die Erwerbstätigenrechnung (WZ 2008, Inlandskonzept).</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Schweiz</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-employment-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Wirtschaftsabschnitte an den Erwerbstätigen der Schweiz 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Deutschland</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-employment-de" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Wirtschaftsabschnitte an den Erwerbstätigen Deutschlands 2015 bis 2025"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Anteile in % der Erwerbstätigen (Jahresdurchschnitt). Schweiz: BFS-Erwerbstätigenstatistik (Inlandkonzept), Abschnitte B–C zusammengefasst; Deutschland: Destatis-Erwerbstätigenrechnung (Inlandskonzept), Abschnitte B+C. Handel und Verkehr = G–H, Gastgewerbe = I, Information und Kommunikation = J, Finanzen und Versicherungen = K, Gesundheit und Sozialwesen = Q, Öffentliche Verwaltung = O; Übrige = Rest (u. a. Landwirtschaft A, Energie/Wasser D–E, Grundstücke L, Unternehmensdienstleistungen M–N, Erziehung P, Kunst R, sonstige Dienstleistungen S, private Haushalte T). Die bestehenden Erwerbstätigenanteile nach Sektoren bleiben unverändert. 2025: Schweiz 5,362 Mio., Deutschland 45,878 Mio. Erwerbstätige. Abruf 26.12.2026.</p>
+    </section>
+
+    <section aria-labelledby="h-steuern">
+      <h2 id="h-steuern">Steuern nach Sektor</h2>
+      <p class="explain">Aufkommen der direkten Bundessteuer in der Schweiz und steuerbare Umsätze der Mehrwertsteuer bzw. Umsatzsteuer nach Branchen. Die Umsätze sind Bemessungsgrundlagen, keine Steuereinnahmen; Deutschland veröffentlicht kein Branchen-Steueraufkommen.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Schweiz: direkte Bundessteuer (Gesamtaufkommen)</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-tax-dbst-ch" role="img" aria-label="Liniendiagramm: Bruttoertrag der direkten Bundessteuer der Schweiz 2015 bis 2025 in Mrd. CHF"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Steuerbare Umsätze insgesamt: Schweiz und Deutschland</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-vat-turnover" role="img" aria-label="Liniendiagramm: Steuerbare Umsätze der Schweiz in Mrd. CHF 2015 bis 2024 und Deutschlands in Mrd. EUR 2015 bis 2022"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Direkte Bundessteuer Schweiz: Die ESTV schlüsselt die direkte Bundessteuer nur nach Jahren, Gesellschaftsformen und Kantonen auf; eine Branchenuntergliederung existiert nur in den gedruckten Berichten zu den Steuerperioden 1987/88–1993/94 (ASW), nicht für 2015–2025. Gezeigt ist deshalb das Gesamtaufkommen 2015–2025 (Bruttoertrag gemäss Staatsrechnung, inkl. Kantonsanteile). Deutschland: kein Branchen-Steueraufkommen verfügbar (Destatis veröffentlicht keine jährliche Gewinn-/Einkommensteuer-Reihe nach Branchen).</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Steuerbare Umsätze nach Branchen: Schweiz</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-vat-sectors-ch" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Branchen an den steuerbaren Umsätzen der Schweiz 2015 bis 2024 in Prozent"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Steuerbare Umsätze nach Branchen: Deutschland</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-vat-sectors-de" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Branchen an den steuerbaren Umsätzen Deutschlands 2015 bis 2022 in Prozent"></canvas>
+          </div>
+        </div>
+      </div>
+      <p class="footnote">Steuerbare Umsätze sind Bemessungsgrundlagen, keine Steuereinnahmen; die Balkencharts zeigen Anteile der neun Branchengruppen (Summe 100 %, rundungsbedingt). Schweiz: ESTV-MWST-Statistik mit neuester Publikation je Berichtsjahr (T 4.4; 2024 aus T 4.1 aggregiert), 2015–2024 in Mrd. CHF, 2025 fehlt. 2015 stammt aus der Publikation 2018 (alte Datenbank), Bruch 2015→2016; für 2022 sind in T 4.1 K, O, P und T geheim gehalten, die Werte stammen aus dem T-4.4-Aggregat K+LN bzw. OPQTUZ. Gruppen Schweiz: A; B+C; F; G+H; I; J; K+L+N; M; D+E+R+S+O+P+Q+T+U+Z. Deutschland: Destatis-Umsatzsteuerstatistik (Veranlagungen) 73321-0002, 2015–2022 in Mrd. EUR, Verzug rund vier Jahre (2022 publiziert 20.10.2026; 2023–2025 fehlen). Bruch 2021: Steuerfreie Bank- und Versicherungsumsätze werden ab 2021 einbezogen; K springt 2020→2021 von 87,9 auf 801,3 Mrd. EUR, K+L von 288,6 auf 1 016,4 Mrd. EUR. Gruppen Deutschland: A; B+C; F; G+H; I; J; K+L; Q; D+E+M+N+O+P+R+S (O nicht belegt). Unterschiedliche Währungen, Abgrenzungen und Perioden: Niveaus nicht vergleichen. Abruf 26.12.2026.</p>
+    </section>
+
     <section class="reading" aria-labelledby="h-lesen">
       <h2 id="h-lesen">Wie die Zahlen zu lesen sind</h2>
       <ul>
@@ -230,6 +323,9 @@
         <li><strong>2025 ist vorläufig:</strong> Viele Werte sind erste Schätzungen und können revidiert werden. Für die Schweizer Sektoren fehlen 2025 noch die Daten.</li>
         <li><strong>Nominal vs. real:</strong> Die nominale Kurve steigt durch die Inflation, die reale zeigt den Stillstand. Deutschland stagniert real seit 2023 und liegt 2025 je Einwohner mit 40&nbsp;240 EUR unter dem Stand von 2019 (40&nbsp;540 EUR), rund 0,7 % kumuliert darunter.</li>
         <li><strong>Kaufkraftstandards (KKS):</strong> Beide Länder stammen aus derselben Eurostat-Tabelle, PPP-Basis EU27_2020. Die Werte für die Schweiz und Deutschland fehlen 2025 noch.</li>
+        <li><strong>Außenhandel: Waren (SITC vs. CPA):</strong> Die Schweiz gliedert nach CPA-Warengruppen (BFS/BAZG), Deutschland nach SITC-Gruppen (Destatis, 1-/2-Steller 51000BJ410/51000BJ420, Totale 51000-0001). Die Gruppen sind nur angenähert vergleichbar: Deutschland fasst Chemie als SITC 5, Maschinen als 71–77, Fahrzeuge als 78–79, Metalle als 67–69 plus Gold (SITC 97) und Lebensmittel als 0+1+4; die Schweiz nutzt eigene CPA-Gruppen mit separaten Uhren. Gold dominiert die schweizerische Metallgruppe; 2025 gab es grosse Goldlieferungen in die USA. Die Handelsbilanz ist Ausfuhr minus Einfuhr von Waren in Mrd. CHF bzw. Mrd. EUR; Niveaus sind nicht vergleichbar. Die Schweizer Handelsbilanz nutzt das Gesamttotal inkl. Gold/Edelmetalle; das BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 statt 37,8 Mrd. CHF).</li>
+        <li><strong>Beschäftigung nach Branche:</strong> Anteile an allen Erwerbstätigen (Jahresdurchschnitt) nach NOGA 2008 (Schweiz, Erwerbstätigenstatistik Inlandkonzept) bzw. WZ 2008 (Deutschland, Erwerbstätigenrechnung). Die Gruppen sind gleich zugeschnitten: Industrie = B–C (CH) bzw. B+C (DE), Handel und Verkehr = G–H, Gastgewerbe = I, Information und Kommunikation = J, Finanzen und Versicherungen = K, Gesundheit und Sozialwesen = Q, Öffentliche Verwaltung = O; Übrige enthält u. a. Landwirtschaft, Energie, Grundstücke und Unternehmensdienstleistungen. Die bestehenden Erwerbstätigenanteile nach Sektoren bleiben unverändert.</li>
+        <li><strong>Steuern nach Sektor:</strong> Die ESTV schlüsselt die direkte Bundessteuer nur nach Jahren, Gesellschaftsformen und Kantonen auf; eine Branchenuntergliederung existiert nur in den gedruckten Berichten zu den Steuerperioden 1987/88–1993/94 (ASW), nicht für 2015–2025. Gezeigt ist daher das Gesamtaufkommen. Deutschland hat kein Branchen-Steueraufkommen. Steuerbare Umsätze sind Bemessungsgrundlagen, keine Steuereinnahmen: Schweiz MWST-Statistik mit neuester Publikation je Berichtsjahr T 4.4 (2015–2024, Mrd. CHF; 2015 alte Datenbank/Bruch 2015→2016, 2022 K, O, P und T in T 4.1 geheim, T-4.4-Aggregate), Deutschland Umsatzsteuerstatistik Veranlagungen 73321-0002 (2015–2022, Mrd. EUR, Verzug rund vier Jahre; Bruch 2021 durch Einbezug steuerfreier Bank-/Versicherungsumsätze). Unterschiedliche Währungen, Abgrenzungen und Berichtsperioden: Niveaus nicht vergleichen, nur Verläufe; 2025 fehlt.</li>
       </ul>
     </section>
   </main>
@@ -237,7 +333,7 @@
   <footer class="site-footer" id="quellen">
     <div class="wrap">
       <h2>Quellen</h2>
-      <p class="footer-lede">Alle Werte wurden am 6. Dezember 2026 bei den genannten Primärquellen abgerufen. Die vollständigen Definitionen und Hinweise stehen in den Quelldateien.</p>
+      <p class="footer-lede">Die bestehenden Werte wurden am 6. und 7. Dezember 2026, die neuen Reihen zu Außenhandel, Beschäftigung und Steuern am 26. Dezember 2026 bei den genannten Primärquellen abgerufen. Die vollständigen Definitionen und Hinweise stehen in den Quelldateien.</p>
 
       <details class="source" data-src="data/de-quellen.md">
         <summary>Deutschland: Quellen und Definitionen</summary>
