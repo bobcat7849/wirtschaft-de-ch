@@ -249,7 +249,12 @@
 
     <section aria-labelledby="h-branchen">
       <h2 id="h-branchen">Beschäftigung nach Branche</h2>
-      <p class="explain">Anteile der Wirtschaftsabschnitte an allen Erwerbstätigen. Die Schweiz nutzt die Erwerbstätigenstatistik (NOGA 2008, Inlandkonzept), Deutschland die Erwerbstätigenrechnung (WZ 2008, Inlandskonzept).</p>
+      <p class="explain">Anteile der Wirtschaftsabschnitte an allen Erwerbstätigen. Die Schweiz nutzt die Erwerbstätigenstatistik (NOGA 2008, Inlandkonzept), Deutschland die Erwerbstätigenrechnung (WZ 2008, Inlandskonzept). Der Regler wählt das Jahr für den Vergleich unten.</p>
+      <div class="year-picker">
+        <label for="employment-year">Jahr für den Branchenvergleich:</label>
+        <input type="range" id="employment-year" min="2015" max="2025" step="1" value="2025">
+        <output id="employment-year-label" for="employment-year">2025</output>
+      </div>
       <div class="chart-grid">
         <div class="chart-card">
           <h3 class="chart-title">Schweiz</h3>
@@ -263,6 +268,13 @@
             <canvas id="chart-employment-de" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Wirtschaftsabschnitte an den Erwerbstätigen Deutschlands 2015 bis 2025"></canvas>
           </div>
         </div>
+      </div>
+      <div class="chart-card">
+        <h3 class="chart-title">Branchenvergleich im gewählten Jahr</h3>
+        <div class="chart-box">
+          <canvas id="chart-employment-compare" role="img" aria-label="Balkendiagramm: Anteile der Wirtschaftsabschnitte an den Erwerbstätigen im über den Regler gewählten Jahr, je Branche zwei Balken für die Schweiz und Deutschland"></canvas>
+        </div>
+        <p class="footnote">Je Branche zwei Balken: Schweiz (rot) und Deutschland (blau) im über den Regler oben gewählten Jahr, Voreinstellung 2025. Die Anteile beziehen sich jeweils auf die Gesamtzahl der Erwerbstätigen des Landes; die Branchengruppierungen der beiden Statistiken sind eng, aber nicht identisch abgegrenzt.</p>
       </div>
       <p class="footnote">Anteile in % der Erwerbstätigen (Jahresdurchschnitt). Schweiz: BFS-Erwerbstätigenstatistik (Inlandkonzept), Abschnitte B–C zusammengefasst; Deutschland: Destatis-Erwerbstätigenrechnung (Inlandskonzept), Abschnitte B+C. Handel und Verkehr = G–H, Gastgewerbe = I, Information und Kommunikation = J, Finanzen und Versicherungen = K, Gesundheit und Sozialwesen = Q, Öffentliche Verwaltung = O; Übrige = Rest (u. a. Landwirtschaft A, Energie/Wasser D–E, Grundstücke L, Unternehmensdienstleistungen M–N, Erziehung P, Kunst R, sonstige Dienstleistungen S, private Haushalte T). Die bestehenden Erwerbstätigenanteile nach Sektoren bleiben unverändert. 2025: Schweiz 5,362 Mio., Deutschland 45,878 Mio. Erwerbstätige. Abruf 26.12.2026.</p>
     </section>

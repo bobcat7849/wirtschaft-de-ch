@@ -275,6 +275,31 @@ h2 {
   margin-top: 12px;
 }
 
+.year-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+  font-size: 0.94rem;
+  color: var(--text);
+}
+
+.year-picker label {
+  font-weight: 600;
+}
+
+.year-picker input[type="range"] {
+  width: 240px;
+  accent-color: var(--de);
+}
+
+.year-picker output {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  min-width: 4ch;
+}
+
 /* Reading notes */
 
 .reading {

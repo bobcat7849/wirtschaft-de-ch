@@ -512,7 +512,7 @@ function lineChart(canvasId, datasets, options) {
   });
 }
 
-function barChart(canvasId, datasets, options) {
+function barChart(canvasId, datasets, options, labels = YEARS.map(String)) {
   const canvas = document.getElementById(canvasId);
   if (!canvas) {
     throw new Error(`Canvas #${canvasId} fehlt`);
@@ -520,7 +520,7 @@ function barChart(canvasId, datasets, options) {
   return new Chart(canvas, {
     type: "bar",
     data: {
-      labels: YEARS.map(String),
+      labels,
       datasets
     },
     options
@@ -676,6 +676,13 @@ function buildCharts() {
     max: 101
   }));
 
+  const employmentCompareChart = barChart("chart-employment-compare", [
+    employmentCompareDataset("ch", EMPLOYMENT_GROUPS.ch),
+    employmentCompareDataset("de", EMPLOYMENT_GROUPS.de)
+  ], employmentCompareOptions(), EMPLOYMENT_GROUPS.ch.map(([, label]) => label));
+
+  wireEmploymentYearPicker(employmentCompareChart);
+
   lineChart("chart-tax-dbst-ch", [
     lineDataset("ch", "tax-dbst-ch", "Direkte Bundessteuer (Bruttoertrag)", { unit: "Mrd. CHF" })
   ], lineOptions({ yTitle: "Mrd. CHF", unit: "Mrd. CHF", decimals: 2 }));
@@ -733,6 +740,89 @@ function stackedShareDatasets(country, groups, colors) {
       barPercentage: 0.9,
       unit: item.unit
     };
+  });
+}
+
+function employmentCompareDataset(country, groups) {
+  return {
+    label: state[country].name,
+    data: groups.map(([id]) => valueFor(indicator(country, id), 2025)),
+    backgroundColor: COLOR[country],
+    borderColor: COLOR[country],
+    borderWidth: 0,
+    borderRadius: 3,
+    maxBarThickness: 18,
+    categoryPercentage: 0.78,
+    barPercentage: 0.9,
+    unit: "%"
+  };
+}
+
+function employmentCompareOptions() {
+  return {
+    responsive: true,
+    maintainAspectRatio: false,
+    indexAxis: "y",
+    interaction: { mode: "index", intersect: false },
+    plugins: {
+      legend: { position: "bottom" },
+      tooltip: {
+        filter: (item) => item.parsed.x !== null && item.parsed.x !== undefined,
+        callbacks: {
+          title: (items) => (items.length ? String(items[0].label) : ""),
+          label: (context) => `${context.dataset.label}: ${fmt(context.parsed.x, 1)} %`
+        }
+      }
+    },
+    scales: {
+      x: {
+        beginAtZero: true,
+        grid: {
+          color: (context) => (context.tick && context.tick.value === 0 ? COLOR.zero : COLOR.grid),
+          drawTicks: false
+        },
+        border: { display: false },
+        ticks: {
+          color: COLOR.muted,
+          font: { size: 11 },
+          padding: 6,
+          callback: axisLabel
+        },
+        title: {
+          display: true,
+          text: "% der Erwerbstätigen",
+          color: COLOR.muted,
+          font: { size: 11 }
+        }
+      },
+      y: {
+        grid: { display: false },
+        border: { display: false },
+        ticks: {
+          color: COLOR.text,
+          font: { size: 11 }
+        }
+      }
+    }
+  };
+}
+
+function wireEmploymentYearPicker(chart) {
+  const picker = document.getElementById("employment-year");
+  const label = document.getElementById("employment-year-label");
+  if (!picker) {
+    return;
+  }
+  picker.addEventListener("input", () => {
+    const year = Number(picker.value);
+    if (label) {
+      label.textContent = String(year);
+    }
+    // datasets[0] = ch, datasets[1] = de — Reihenfolge wie in buildCharts
+    ["ch", "de"].forEach((country, index) => {
+      chart.data.datasets[index].data = EMPLOYMENT_GROUPS[country].map(([id]) => valueFor(indicator(country, id), year));
+    });
+    chart.update();
   });
 }
 
