@@ -208,14 +208,22 @@
 
     <section aria-labelledby="h-handel">
       <h2 id="h-handel">Außenhandel</h2>
-      <p class="explain">Exportquote in Prozent des BIP. Die Schweizer Quote ist durch Goldlieferungen in die USA 2025 stark erhöht.</p>
-      <div class="chart-card">
-        <h3 class="chart-title">Exportquote</h3>
-        <div class="chart-box">
-          <canvas id="chart-export-quote" role="img" aria-label="Liniendiagramm: Exportquote in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
+      <p class="explain">Exportquote in Prozent des BIP und Handelsbilanz der Waren. Die Schweizer Quote ist durch Goldlieferungen in die USA 2025 stark erhöht.</p>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3 class="chart-title">Exportquote</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-export-quote" role="img" aria-label="Liniendiagramm: Exportquote in Prozent des BIP für Deutschland und die Schweiz 2015 bis 2025"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-title">Handelsbilanz (Waren)</h3>
+          <div class="chart-box chart-box-sm">
+            <canvas id="chart-trade-balance" role="img" aria-label="Liniendiagramm: Handelsbilanz der Waren (Ausfuhr minus Einfuhr) für Deutschland in Mrd. EUR und die Schweiz in Mrd. CHF 2015 bis 2025"></canvas>
+          </div>
         </div>
       </div>
-      <p class="footnote">Ausfuhren von Waren und Dienstleistungen in % des nominalen BIP; Rechnerische Grösse, keine amtlich veröffentlichte Quote. Deutschland: VGR-Abgrenzung. Schweiz: VGR (P.6), eine der höchsten Quoten der Welt; 2025 überwiegend durch Goldlieferungen in die USA erhöht.</p>
+      <p class="footnote">Exportquote: Ausfuhren von Waren und Dienstleistungen in % des nominalen BIP; Rechnerische Grösse, keine amtlich veröffentlichte Quote. Deutschland: VGR-Abgrenzung. Schweiz: VGR (P.6), eine der höchsten Quoten der Welt; 2025 überwiegend durch Goldlieferungen in die USA erhöht. Handelsbilanz: Ausfuhr minus Einfuhr von Waren in Mrd. CHF bzw. Mrd. EUR; nur Waren, keine Dienstleistungen; die Niveaus sind wegen Währung und Abgrenzung nicht vergleichbar. Die Schweizer Handelsbilanz basiert auf dem Gesamttotal inkl. Gold/Edelmetalle; das BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 statt 37,8 Mrd. CHF).</p>
     </section>
 
     <section aria-labelledby="h-waren">
@@ -246,14 +254,8 @@
             <canvas id="chart-trade-import-de" role="img" aria-label="Gestapeltes Balkendiagramm: Anteile der Warengruppen an den Wareneinfuhren Deutschlands 2015 bis 2025"></canvas>
           </div>
         </div>
-        <div class="chart-card">
-          <h3 class="chart-title">Handelsbilanz (Waren)</h3>
-          <div class="chart-box chart-box-sm">
-            <canvas id="chart-trade-balance" role="img" aria-label="Liniendiagramm: Handelsbilanz der Waren (Ausfuhr minus Einfuhr) für Deutschland in Mrd. EUR und die Schweiz in Mrd. CHF 2015 bis 2025"></canvas>
-          </div>
-        </div>
       </div>
-      <p class="footnote">Anteile in % der gesamten Warenaus- bzw. -einfuhren (Wert); die Gruppen summieren sich mit der Restgrösse «Übrige» auf 100 %. Schweiz: CPA-Warengruppen (BFS/BAZG, Tabelle je-d-06.05.05). Deutschland: SITC-Gruppen (Destatis, 1-/2-Steller 51000BJ410/51000BJ420, Totale 51000-0001; Abruf über DBnomics). Die Abgrenzungen unterscheiden sich: Deutschland fasst Chemie als SITC 5 (alle chemischen Erzeugnisse), Maschinen als SITC 71–77, Fahrzeuge als SITC 78–79, Metalle als SITC 67–69 plus Gold (SITC 97) und Lebensmittel als SITC 0+1+4; die Schweiz nutzt CPA-Gruppen (Chemie und Pharma, Maschinen/Elektronik/Apparate, Fahrzeuge, Metalle inkl. Gold, Uhren separat). Gold dominiert die schweizerische Metallgruppe; 2025 gingen grosse Goldlieferungen in die USA. Handelsbilanz: Ausfuhr minus Einfuhr von Waren in Mrd. CHF bzw. Mrd. EUR; nur Waren, keine Dienstleistungen; die Niveaus sind wegen Währung und Abgrenzung nicht vergleichbar. Die Schweizer Handelsbilanz basiert auf dem Gesamttotal inkl. Gold/Edelmetalle; das BAZG-Konjunkturtotal ohne Gold/Edelmetalle weicht ab (2025: 54,0 statt 37,8 Mrd. CHF). Abruf 26.12.2026.</p>
+      <p class="footnote">Anteile in % der gesamten Warenaus- bzw. -einfuhren (Wert); die Gruppen summieren sich mit der Restgrösse «Übrige» auf 100 %. Schweiz: CPA-Warengruppen (BFS/BAZG, Tabelle je-d-06.05.05). Deutschland: SITC-Gruppen (Destatis, 1-/2-Steller 51000BJ410/51000BJ420, Totale 51000-0001; Abruf über DBnomics). Die Abgrenzungen unterscheiden sich: Deutschland fasst Chemie als SITC 5 (alle chemischen Erzeugnisse), Maschinen als SITC 71–77, Fahrzeuge als SITC 78–79, Metalle als SITC 67–69 plus Gold (SITC 97) und Lebensmittel als SITC 0+1+4; die Schweiz nutzt CPA-Gruppen (Chemie und Pharma, Maschinen/Elektronik/Apparate, Fahrzeuge, Metalle inkl. Gold, Uhren separat). Gold dominiert die schweizerische Metallgruppe; 2025 gingen grosse Goldlieferungen in die USA. Abruf 26.12.2026.</p>
     </section>
 
     <section aria-labelledby="h-branchen">
