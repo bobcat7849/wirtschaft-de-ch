@@ -585,8 +585,8 @@ function buildCharts() {
   ], lineOptions({ yTitle: "Index 2015 = 100", unit: "Index" }));
 
   const powerOptions = lineOptions({ yTitle: "ct/kWh bzw. Rp./kWh", unit: "ct/kWh", decimals: 2 });
-  powerOptions.plugins.legend.labels.usePointStyle = false;
-  powerOptions.plugins.legend.labels.boxWidth = 24;
+  // Legende mit Linien-Markern statt Punkten, damit der Strichunterschied sichtbar bleibt
+  powerOptions.plugins.legend.labels = { usePointStyle: false, boxWidth: 24 };
   lineChart("chart-power", [
     lineDataset("de", "electricity-price-household-vat-only", "Deutschland — Haushalte", { unit: "ct/kWh" }),
     lineDataset("ch", "electricity-price-household", "Schweiz — Haushalte", { unit: "Rp./kWh" }),
